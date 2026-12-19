@@ -1,0 +1,26 @@
+[
+ {
+  "shape": "Catalogue",
+  "theme": "almanac",
+  "axes": "mid/grotesk-sans/chromatic-magenta",
+  "hero": "Index",
+  "nav": "slab",
+  "footer": "colophon block",
+  "imagery": "the seven official game radars, product",
+  "photos": [],
+  "entry": "index.html",
+  "fingerprint": "Hanging|Asymmetric spans|Hairline|Unstyled link|Tightly cropped to the grid|None",
+  "sections": [
+   "Hero plates",
+   "Parts dl",
+   "Origin statement",
+   "Grenade table",
+   "Colophon"
+  ],
+  "signature": "seven tinted plates, one colour a map, Mirage set double-wide",
+  "waived": [],
+  "prompt": "Capa de um guia de estudo dos sete mapas do CS2 em portugues",
+  "date": "2026-12-19",
+  "mode": "build"
+ }
+]

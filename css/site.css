@@ -1,0 +1,202 @@
+/* Hallmark · shape: Catalogue (swap from Map / Diagram: the material is seven separate radars, not one system diagram) · genre: editorial · theme: Almanac (deal 2/3, seed capa-guia-estudo-dos-b3aa·3c25d0d2·2026-12-19·r0) · job: listen · draw: cadcc5
+ * hero: Index · nav: slab · footer: colophon block · imagery: the seven official game radars, product · signature: seven tinted plates, one colour a map, Mirage set double-wide
+ * axes: mid/grotesk-sans/chromatic-magenta · posture: restrained · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H4 E4 S5 R4 V4 · weakest: E, two plate rows wanted more height than the fold had; set the head and lede side by side so the second row lands inside 900 */
+@import url("./tokens.css");
+@import url("./base.css");
+
+:root {
+  --m-mirage: oklch(47% 0.12 255); --s-mirage: oklch(93% 0.014 255);
+  --m-ancient: oklch(47% 0.10 165); --s-ancient: oklch(93% 0.014 165);
+  --m-anubis: oklch(50% 0.11 205); --s-anubis: oklch(93% 0.014 205);
+  --m-cache: oklch(48% 0.09 130); --s-cache: oklch(93% 0.013 130);
+  --m-dust2: oklch(55% 0.11 70); --s-dust2: oklch(93.5% 0.016 70);
+  --m-inferno: oklch(50% 0.13 35); --s-inferno: oklch(93% 0.015 35);
+  --m-nuke: oklch(53% 0.11 100); --s-nuke: oklch(93% 0.015 100);
+  --d-mirage: oklch(33% 0.10 255); --d-ancient: oklch(33% 0.08 165); --d-anubis: oklch(34% 0.09 205);
+  --d-cache: oklch(33% 0.07 130); --d-dust2: oklch(36% 0.08 70); --d-inferno: oklch(34% 0.10 35); --d-nuke: oklch(35% 0.08 100);
+}
+
+body { color: var(--color-ink-2); }
+h1, h2, h3 { color: var(--color-ink); }
+a { color: inherit; text-decoration-color: var(--color-accent); text-underline-offset: 0.15em; }
+a:hover { text-decoration-thickness: 2px; }
+
+.skip { position: absolute; left: var(--space-md); top: calc(-1 * var(--space-3xl)); z-index: var(--z-toast); padding: var(--space-xs) var(--space-md); background: var(--color-ink); color: var(--color-paper); }
+.skip:focus-visible { top: var(--space-md); }
+
+/* the slab */
+.slab { background: var(--color-ink); color: var(--color-paper); }
+.slab .container { display: flex; align-items: center; gap: var(--space-xl); min-height: 64px; }
+.slab__mark { flex: none; font: var(--display-weight) var(--text-md)/1 var(--font-display); letter-spacing: var(--tracking-display); text-decoration: none; }
+.slab__maps { display: flex; gap: var(--space-lg); margin: 0; padding: 0; list-style: none; overflow-x: auto; overscroll-behavior-x: contain; }
+.slab__maps li { flex: none; }
+.slab__maps a { display: block; padding-block: var(--space-sm); font: 500 var(--text-sm)/1.2 var(--font-body); text-decoration-color: transparent; white-space: nowrap; transition: text-decoration-color var(--dur-short) var(--ease-out); }
+.slab__maps a:hover { text-decoration-color: var(--color-paper); }
+.slab__maps a:active { text-decoration-color: var(--color-paper); text-decoration-thickness: 2px; }
+.slab a:focus-visible { outline: 2px solid var(--color-paper); outline-offset: 2px; }
+
+/* the hero: the catalogue itself */
+.hero { padding-block: var(--space-xl) var(--space-2xl); }
+.hero__head { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--space-lg) var(--space-2xl); align-items: end; margin-bottom: var(--space-xl); }
+.hero__head h1 { max-width: 14ch; font-size: var(--text-display-s); }
+.hero__head .lead { color: var(--color-ink-2); }
+
+.plates { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--space-lg) var(--gap-columns); margin: 0; padding: 0; list-style: none; }
+.plates > li { display: flex; min-width: 0; }
+.plates > li:first-child { grid-column: span 2; }
+.plate { display: flex; flex: 1; min-width: 0; min-height: 264px; flex-direction: column; gap: var(--space-sm); padding: var(--space-lg); background: var(--sheet); border-top: 4px solid var(--key); text-decoration: none; transition: background-color var(--dur-short) var(--ease-out), transform var(--dur-micro) var(--ease-out); }
+.plate:hover { background: var(--color-sheet); }
+.plate:active { transform: translateY(1px); }
+.plate:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+.plate img { flex: none; width: 168px; height: auto; margin-inline: auto; }
+.plate h2 { max-width: none; font-size: var(--text-title); line-height: 1.15; }
+.plate p { font-size: var(--text-sm); color: var(--color-muted); }
+.plate__text { min-width: 0; margin-top: auto; }
+
+.plate--lead { flex-direction: row; align-items: center; gap: var(--space-xl); }
+.plate--lead img { width: 216px; margin-inline: 0; }
+.plate--lead .plate__text { flex: 1; margin-top: 0; }
+.plate--lead h2 { font-size: var(--text-2xl); }
+.plate--lead p { font-size: var(--text-md); color: var(--color-ink-2); }
+
+.plate--mirage { --key: var(--m-mirage); --sheet: var(--s-mirage); }
+.plate--ancient { --key: var(--m-ancient); --sheet: var(--s-ancient); }
+.plate--anubis { --key: var(--m-anubis); --sheet: var(--s-anubis); }
+.plate--cache { --key: var(--m-cache); --sheet: var(--s-cache); }
+.plate--dust2 { --key: var(--m-dust2); --sheet: var(--s-dust2); }
+.plate--inferno { --key: var(--m-inferno); --sheet: var(--s-inferno); }
+.plate--nuke { --key: var(--m-nuke); --sheet: var(--s-nuke); }
+
+/* what every map page holds */
+.parts { padding-block: var(--section-gap); }
+.parts .container { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 9fr); gap: var(--space-xl) var(--space-2xl); align-items: start; }
+.parts dl { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); margin: 0; }
+.parts dt { padding-block: var(--space-md); padding-right: var(--space-xl); border-top: var(--rule-hair) solid var(--color-rule); font: 500 var(--text-lg)/1.3 var(--font-body); color: var(--color-ink); }
+.parts dd { margin: 0; padding-block: var(--space-md); border-top: var(--rule-hair) solid var(--color-rule); color: var(--color-muted); }
+.parts dt:first-of-type, .parts dl > dt:first-of-type + dd { border-top: var(--rule-bar) solid var(--color-rule-2); }
+
+/* where it came from */
+.origin { padding-block: var(--section-gap-s); background: var(--color-paper-2); }
+.origin h2 { max-width: 22ch; font-size: var(--text-display-s); }
+.origin__note { margin-top: var(--space-lg); max-width: 46ch; }
+.origin__note a { text-decoration-thickness: 1px; }
+
+/* the grenade count, on the sheet */
+.count { padding-block: var(--section-gap-s); background: var(--color-sheet); border-top: var(--rule-bar) solid var(--color-ink); }
+.count__head { margin-bottom: var(--space-2xl); }
+.count table { width: 100%; border-collapse: collapse; }
+.count th { font: 500 var(--text-sm)/1.3 var(--font-body); color: var(--color-muted); text-align: left; padding: 0 var(--space-md) var(--space-sm) 0; border-bottom: var(--rule-bar) solid var(--color-rule-2); white-space: nowrap; }
+.count td { padding: var(--space-md) var(--space-md) var(--space-md) 0; border-top: var(--rule-hair) solid var(--color-rule); }
+.count th:last-child, .count td:last-child { padding-right: 0; }
+.count .map { width: 40%; font-weight: 500; color: var(--color-ink); }
+.count .num { width: 20%; font-family: var(--font-outlier); text-align: right; padding-right: var(--space-2xl); }
+.count tr.here .map, .count tr.here .num, .count tr.here td { color: var(--color-accent); }
+.count caption { caption-side: bottom; margin-top: var(--space-lg); font-size: var(--text-sm); color: var(--color-muted); text-align: left; }
+
+/* the colophon */
+.colophon { padding-block: var(--space-2xl); border-top: var(--rule-hair) solid var(--color-rule); }
+.colophon p { max-width: 72ch; font-size: var(--text-sm); color: var(--color-muted); }
+.colophon p + p { margin-top: var(--space-sm); }
+
+@media (max-width: 80rem) {
+  .plates { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 60rem) {
+  .hero__head { grid-template-columns: minmax(0, 1fr); align-items: start; }
+  .slab__maps a { font-size: var(--text-md); }
+  .parts .container, .parts dl { grid-template-columns: minmax(0, 1fr); }
+  .parts dt { padding-bottom: 0; }
+  .parts dd { padding-top: var(--space-2xs); border-top: 0; }
+  .parts dl > dt:first-of-type + dd { border-top: 0; }
+  .count .num { padding-right: var(--space-lg); }
+}
+@media (max-width: 40rem) {
+  .plates { grid-template-columns: minmax(0, 1fr); }
+  .plates > li:first-child { grid-column: span 1; }
+  .plate--lead { flex-direction: column; align-items: stretch; }
+  .plate--lead img { max-width: 168px; margin-inline: auto; }
+}
+
+/* ---------------------------------------------------------------
+   map pages: the same skeleton in seven colours
+   --------------------------------------------------------------- */
+.map { --key: var(--color-ink); --key-deep: var(--color-ink); --sheet: var(--color-sheet); }
+.m-mirage  { --key: var(--m-mirage);  --key-deep: var(--d-mirage);  --sheet: var(--s-mirage); }
+.m-ancient { --key: var(--m-ancient); --key-deep: var(--d-ancient); --sheet: var(--s-ancient); }
+.m-anubis  { --key: var(--m-anubis);  --key-deep: var(--d-anubis);  --sheet: var(--s-anubis); }
+.m-cache   { --key: var(--m-cache);   --key-deep: var(--d-cache);   --sheet: var(--s-cache); }
+.m-dust2   { --key: var(--m-dust2);   --key-deep: var(--d-dust2);   --sheet: var(--s-dust2); }
+.m-inferno { --key: var(--m-inferno); --key-deep: var(--d-inferno); --sheet: var(--s-inferno); }
+.m-nuke    { --key: var(--m-nuke);    --key-deep: var(--d-nuke);    --sheet: var(--s-nuke); }
+.map { --color-accent: var(--key-deep); --color-focus: var(--key-deep); }
+.map .slab { border-bottom: 4px solid var(--key); }
+.map .slab__maps a[aria-current] { text-decoration-color: var(--color-paper); text-decoration-thickness: 2px; }
+
+/* the map hero, in the map's own tint */
+.mhero { padding-block: var(--space-2xl); background: var(--sheet); }
+.mhero .container { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--space-xl) var(--space-2xl); align-items: center; }
+.mhero h1 { font-size: var(--text-display); }
+.mhero .lead { margin-top: var(--space-md); color: var(--color-ink-2); }
+.mhero__meta { margin-top: var(--space-lg); padding-top: var(--space-md); border-top: var(--rule-bar) solid var(--key); font-size: var(--text-sm); color: var(--color-muted); }
+.mhero figure { display: flex; gap: var(--space-lg); justify-content: center; margin: 0; }
+.mhero figure > span { display: flex; min-width: 0; flex: 1; flex-direction: column; gap: var(--space-sm); align-items: center; }
+.mhero img { width: 100%; max-width: 480px; height: auto; }
+.mhero figcaption, .mhero__floor { font-size: var(--text-sm); color: var(--color-muted); text-align: center; }
+
+/* the section index */
+.jump { border-bottom: var(--rule-hair) solid var(--color-rule); }
+.jump ul { display: flex; gap: var(--space-lg); margin: 0; padding: 0; list-style: none; overflow-x: auto; overscroll-behavior-x: contain; }
+.jump li { flex: none; }
+.jump a { display: block; padding-block: var(--space-md); font: 500 var(--text-sm)/1.2 var(--font-body); text-decoration-color: transparent; white-space: nowrap; transition: text-decoration-color var(--dur-short) var(--ease-out); }
+.jump a:hover, .jump a:active { text-decoration-color: var(--key-deep); }
+
+/* sections */
+.sec { padding-block: var(--section-gap); }
+.sec--sheet { padding-block: var(--section-gap-s); background: var(--color-sheet); border-top: var(--rule-bar) solid var(--key); }
+.sec--well { padding-block: var(--section-gap-s); background: var(--color-paper-2); }
+.sec__head { max-width: 46ch; margin-bottom: var(--space-2xl); }
+.sec h3 { margin-bottom: var(--space-md); font-size: var(--text-xl); }
+.sec h3 + * { margin-top: 0; }
+.sec > .container > * + h3, .sec .group + .group { margin-top: var(--space-2xl); }
+
+/* lists of advice */
+.rows { display: grid; gap: 0; margin: 0; padding: 0; list-style: none; max-width: 78ch; }
+.rows li { padding-block: var(--space-md); border-top: var(--rule-hair) solid var(--color-rule); }
+.rows li:first-child { border-top: var(--rule-bar) solid var(--color-rule-2); }
+.rows b { color: var(--color-ink); }
+
+/* two sides, side by side */
+.sides { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-2xl) var(--gap-columns); }
+
+/* callout and grenade tables */
+.grid-tables { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-2xl) var(--gap-columns); align-items: start; }
+.tbl { width: 100%; border-collapse: collapse; }
+.tbl th { font: 500 var(--text-sm)/1.3 var(--font-body); color: var(--color-muted); text-align: left; padding: 0 var(--space-md) var(--space-sm) 0; border-bottom: var(--rule-bar) solid var(--key); }
+.tbl td { padding: var(--space-sm) var(--space-md) var(--space-sm) 0; border-top: var(--rule-hair) solid var(--color-rule); vertical-align: top; }
+.tbl th:last-child, .tbl td:last-child { padding-right: 0; }
+.tbl tbody tr > td:first-child { font-weight: 500; color: var(--color-ink); white-space: nowrap; }
+.tbl--wide tbody tr > td:first-child { white-space: normal; }
+
+/* the Mirage grenade cards */
+.nades { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: var(--space-lg) var(--gap-columns); margin: 0; padding: 0; list-style: none; }
+.nade { padding: var(--space-lg); background: var(--color-sheet); border-top: var(--rule-bar) solid var(--key); }
+.nade h3 { margin-bottom: var(--space-2xs); font-size: var(--text-lg); }
+.nade .where { font-size: var(--text-sm); color: var(--color-muted); }
+.nade p { margin-top: var(--space-sm); font-size: var(--text-sm); }
+.nade b { color: var(--color-ink); }
+.nade time { font-family: var(--font-outlier); font-size: var(--text-sm); }
+.nade--key { border-top-color: var(--key-deep); border-top-width: 4px; }
+
+/* a caution */
+.warn { max-width: 72ch; margin-top: var(--space-lg); padding-left: var(--space-md); border-left: var(--rule-bar) solid var(--key); font-size: var(--text-sm); color: var(--color-muted); }
+
+@media (max-width: 60rem) {
+  .mhero .container { grid-template-columns: minmax(0, 1fr); }
+  .mhero figure { order: -1; }
+  .grid-tables, .sides { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 40rem) {
+  .mhero figure { flex-direction: column; }
+  .nades { grid-template-columns: minmax(0, 1fr); }
+}

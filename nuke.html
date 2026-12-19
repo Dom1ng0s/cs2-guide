@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nuke: guia de CS2</title>
+<meta name="description" content="A Nuke é vertical. O A fica em cima, o B fica embaixo, e os dois estão dentro do mesmo prédio. O TR escolhe entre interior (lobby → squeaky/hut para o A, o">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@500;600&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body class="map m-nuke">
+
+<a class="skip" href="#main">Ir para o conteúdo</a>
+
+<header class="slab">
+  <div class="container">
+    <a class="slab__mark" href="index.html">Guia de CS2</a>
+    <nav aria-label="Mapas">
+      <ul class="slab__maps">
+<li><a href="ancient.html">Ancient</a></li>
+<li><a href="anubis.html">Anubis</a></li>
+<li><a href="cache.html">Cache</a></li>
+<li><a href="dust2.html">Dust II</a></li>
+<li><a href="inferno.html">Inferno</a></li>
+<li><a href="mirage.html">Mirage</a></li>
+<li><a href="nuke.html" aria-current="page">Nuke</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="mhero">
+  <div class="container">
+    <div>
+      <h1>Nuke</h1>
+      <p class="lead">A Nuke é vertical. O A fica em cima, o B fica embaixo, e os dois estão dentro do mesmo prédio. O TR escolhe entre <b>interior</b> (lobby → squeaky/hut para o A, ou radio → trophy → control → ramp para o B) e <b>outside</b> (o pátio, que leva a secret e garage). Não existe round bom na Nuke sem decidir isso cedo e alternar entre os dois para o CT não empilhar.</p>
+      <p class="mhero__meta">dois bombs empilhados, um em cima do outro. Historicamente o mais CT-sided do pool.</p>
+    </div>
+    <figure><span><img src="dados/mapas/de_nuke_radar_psd.png" width="1024" height="1024" alt="" fetchpriority="high"><figcaption>Andar de cima, bomb A</figcaption></span>
+<span><img src="dados/mapas/de_nuke_lower_radar_psd.png" width="1024" height="1024" alt="" loading="lazy"><figcaption>Andar de baixo, bomb B</figcaption></span></figure>
+  </div>
+</section>
+
+<nav class="jump" aria-label="Seções desta página">
+  <div class="container">
+    <ul>
+<li><a href="#callouts">Callouts</a></li>
+<li><a href="#leia-antes-da-partida">Leia antes da partida</a></li>
+<li><a href="#setup-ct-padrao-212-com-torcao">Setup CT padrão</a></li>
+<li><a href="#estrategias-tr">Estratégias TR</a></li>
+<li><a href="#granadas-chave-conceito-sem-mira-exata">Granadas-chave</a></li>
+<li><a href="#notas">Notas</a></li>
+    </ul>
+  </div>
+</nav>
+
+<section id="callouts" class="sec">
+<div class="container">
+<div class="sec__head"><h2>Callouts</h2></div>
+
+<div class="group"><h3 id="outside-secret-garage">Outside, secret, garage</h3>
+<table class="tbl">
+<thead><tr>
+<th scope="col">Nome</th>
+<th scope="col">O que é</th>
+</tr></thead><tbody>
+<tr><td>Outside</td><td>O pátio enorme ao lado do prédio, entre silo, garage, secret e A main</td></tr>
+<tr><td>Secret</td><td>Escada do outside descendo para os túneis atrás do B</td></tr>
+<tr><td>Garage</td><td>Galpão do lado CT do pátio, perto do CT spawn. AWP olha o silo daqui</td></tr>
+<tr><td>CT Red</td><td>Contêiner vermelho do lado CT do pátio</td></tr>
+<tr><td>T Red</td><td>Contêiner vermelho do lado TR do pátio. Cobertura da travessia</td></tr>
+<tr><td>Lockers / Locker Room</td><td>Vestiário com janela para garage e CT red, ao lado de hell</td></tr>
+<tr><td>CT Box</td><td>Caixa perto do CT spawn, junto à escada para heaven</td></tr>
+<tr><td>CT Spawn</td><td>Spawn CT, ao lado da entrada de heaven</td></tr>
+</tbody></table></div>
+<div class="group"><h3 id="a-site-andar-de-cima">A site (andar de cima)</h3>
+<table class="tbl">
+<thead><tr>
+<th scope="col">Nome</th>
+<th scope="col">O que é</th>
+</tr></thead><tbody>
+<tr><td>A Site</td><td>O bomb de cima, dentro do salão do reator</td></tr>
+<tr><td>Hut</td><td>Casinha de metal que liga o lobby ao A. Alvo clássico de molotov do CT</td></tr>
+<tr><td>Hut Roof</td><td>O teto acima da entrada do hut</td></tr>
+<tr><td>Tetris</td><td>Caixas escalonadas em frente ao hut. Âncora próximo e cobertura de retake</td></tr>
+<tr><td>Sandbags</td><td>Sacos de areia entre lobby e hut. Cobertura do TR na entrada</td></tr>
+<tr><td>Mustang</td><td>Nicho elevado ao lado dos rafters, acima da saída do hut. Off-angle</td></tr>
+<tr><td>Bridge</td><td>Passarela ligando rafters a mustang, acima do A</td></tr>
+<tr><td>Main (A Main)</td><td>A porta larga que liga o A ao outside</td></tr>
+<tr><td>Crane</td><td>Ponte rolante acima do A, entre hut e a parede dos rafters</td></tr>
+<tr><td>Heaven</td><td>Passarela elevada que olha o A do lado CT. A posição defensiva mais forte</td></tr>
+<tr><td>Catwalk</td><td>Passarela elevada do CT acima do A, ao lado de heaven e hell</td></tr>
+<tr><td>Rafters</td><td>Passarela ao longo da parede do fundo do A, ligada a heaven</td></tr>
+</tbody></table></div>
+<div class="group"><h3 id="ramp">Ramp</h3>
+<table class="tbl">
+<thead><tr>
+<th scope="col">Nome</th>
+<th scope="col">O que é</th>
+</tr></thead><tbody>
+<tr><td>Ramp</td><td>Rampa comprida descendo de control em direção ao B</td></tr>
+<tr><td>Bottom Ramp</td><td>Base da rampa, onde ela abre para o B e para o big box</td></tr>
+<tr><td>Headshot</td><td>Caixa no fundo da rampa, ângulo na altura da cabeça subindo. AWP de CT</td></tr>
+<tr><td>Stack</td><td>Caixas no canto da rampa do lado da turn pike</td></tr>
+<tr><td>Boost</td><td>Caixas junto à entrada de control, para pular o corrimão</td></tr>
+<tr><td>Turn Pike</td><td>Salinha entre ramp e hell. Atalho de rotação e ponto de lurk</td></tr>
+<tr><td>Control</td><td>Sala que liga trophy ao topo da rampa</td></tr>
+</tbody></table></div>
+<div class="group"><h3 id="interior-do-lado-tr">Interior do lado TR</h3>
+<table class="tbl">
+<thead><tr>
+<th scope="col">Nome</th>
+<th scope="col">O que é</th>
+</tr></thead><tbody>
+<tr><td>T Spawn</td><td>Spawn TR no canto do pátio, com saída para o lobby ou em volta para o outside</td></tr>
+<tr><td>Lobby</td><td>Primeira sala interior vinda do TR spawn. Liga squeaky, radio e o caminho da rampa</td></tr>
+<tr><td>Squeaky</td><td>Sala com a porta que rangue, abrindo para o A. O som entrega a entrada</td></tr>
+<tr><td>Radio</td><td>Sala entre lobby e trophy, com máquinas de venda</td></tr>
+<tr><td>Vending</td><td>As máquinas de venda da sala radio. Referência no caminho da rampa</td></tr>
+<tr><td>Trophy</td><td>Sala dos troféus, entre radio e control</td></tr>
+<tr><td>T Roof / Roof</td><td>Teto acima do lobby, alcançado por escada perto do TR spawn</td></tr>
+<tr><td>Silo</td><td>O silo alto do lado TR do pátio, escalável do T roof</td></tr>
+</tbody></table></div>
+<div class="group"><h3 id="b-site-andar-de-baixo-vents-e-tuneis">B site (andar de baixo), vents e túneis</h3>
+<table class="tbl">
+<thead><tr>
+<th scope="col">Nome</th>
+<th scope="col">O que é</th>
+</tr></thead><tbody>
+<tr><td>B Site</td><td>O bomb de baixo, no subsolo do reator</td></tr>
+<tr><td>Big Box</td><td>Caixa grande acima da entrada da rampa no B. Referência de plant e hold</td></tr>
+<tr><td>Dark</td><td>Canto escuro junto à escada do B. Âncora clássico e pós-plant</td></tr>
+<tr><td>Doors</td><td>Portas duplas de túneis/window para o B</td></tr>
+<tr><td>Window / Observation</td><td>Sala com janela sobre o B, entre túneis e o site</td></tr>
+<tr><td>Decon</td><td>Sala de descontaminação, porta única ligando back vents/túneis ao B</td></tr>
+<tr><td>Back Vents</td><td>Trecho de duto entre decon e a área de túneis atrás do B</td></tr>
+<tr><td>Tunnels</td><td>Corredores atrás do B ligando secret, window e decon</td></tr>
+<tr><td>Vents</td><td>O sistema de dutos ligando A, secret e B. O atalho vertical da Nuke</td></tr>
+<tr><td>Hell</td><td>Área embaixo de heaven, ligando em direção aos vents e à turn pike</td></tr>
+</tbody></table>
+<p class="warn">Possíveis duplicatas de nome: Observation (oficial) x Window (comunidade); Locker Room x Lockers; Roof x T Roof.</p></div>
+</div>
+</section>
+
+<section id="leia-antes-da-partida" class="sec sec--sheet">
+<div class="container">
+<div class="sec__head"><h2>Leia antes da partida</h2></div>
+
+<div class="sides"><div class="group"><h3 id="de-ct">De CT</h3>
+<ul class="rows"><li>Você não precisa matar: precisa que o TR gaste tempo e granada. A Nuke é o mapa onde ficar vivo vale mais.</li><li>O jogador do outside é o alarme do time. Morrer cedo ali entrega o pátio e o secret juntos.</li><li>Molotov no hut mata o rush antes de ele existir. Tenha uma.</li><li>Heaven e hell são a mesma função: alterne. Quem fica parado em heaven morre para a smoke e a flash.</li><li>Retake do A vem de heaven e hut com flash. Do B, vem pelo drop de vents ou por doors/window, com flash da rampa.</li><li>Se ouvir os vents, não mande todo mundo: pode ser fake de A.</li></ul></div>
+<div class="group"><h3 id="de-tr">De TR</h3>
+<ul class="rows"><li>Alterne interior e outside entre os rounds. Se você repetir, o CT empilha e você não passa.</li><li>Travessia do pátio é em grupo, com uma parede dupla de smoke em garage e no corredor do CT red.</li><li>Execução de A é smoke em main e heaven, molotov no hut, flash no lobby, e entrar por squeaky e hut ao mesmo tempo.</li><li>O drop de vents só funciona com barulho por cima. Faça o fake de A valer.</li><li>Na rampa, o headshot é molotov obrigatória.</li><li>No pós-plant do B, alguém olha a escada do secret. Sempre.</li></ul></div></div>
+</div>
+</section>
+
+<section id="setup-ct-padrao-212-com-torcao" class="sec">
+<div class="container">
+<div class="sec__head"><h2>Setup CT padrão (2-1-2 "com torção")</h2></div>
+<ul class="rows"><li><b>Dois no A:</b> um em heaven/site, um em hut/squeaky.</li><li><b>Um na ramp.</b></li><li><b>Um no outside ou garage</b> (AWP em garage/CT red é o padrão).</li><li><b>Um flex entre B e secret.</b></li><li>O time segura pontos de informação (squeaky, ramp, lobby, janela do garage) e gasta granada para manter o TR fora do lobby e fora do pátio.</li></ul>
+</div>
+</section>
+
+<section id="estrategias-tr" class="sec sec--well">
+<div class="container">
+<div class="sec__head"><h2>Estratégias TR</h2></div>
+<ul class="rows"><li><b>Controle de outside:</b> parede dupla de smoke em garage e no corredor do CT red, travessia em grupo até secret e garage, flashes nos ângulos do lado do silo. Abre as entradas de secret e garage.</li><li><b>Execução padrão de A:</b> smoke em main e heaven, molotov no hut, flash no lobby, entrada por squeaky e hut juntos. Plant atrás do tetris; segure o retake das caixas do site e de squeaky.</li><li><b>Fake de A → drop de vents:</b> gasta toda a granada no A, dois corpos fazendo barulho no hut, o resto cai pelos vents no B.</li><li><b>Tomada de ramp → B:</b> limpar a rampa com flash de control, molotov no headshot, bater no B com smoke nas doors, pós-plant em dark e no fundo da rampa.</li><li><b>Outside → split de secret:</b> fechar garage e CT red com smoke, atravessar para secret, apertar o B por secret e ramp ao mesmo tempo.</li><li><b>Ordem de limpeza do A:</b> hut → sandbags → tetris → heaven → rafters → mustang.</li><li><b>Pós-plant do B:</b> dark, atrás do big box, fundo da rampa: e um olho na escada do secret.</li></ul>
+</div>
+</section>
+
+<section id="granadas-chave-conceito-sem-mira-exata" class="sec">
+<div class="container">
+<div class="sec__head"><h2>Granadas-chave (conceito; sem mira exata)</h2></div>
+<table class="tbl">
+<thead><tr>
+<th scope="col">Lado</th>
+<th scope="col">Tipo</th>
+<th scope="col">Alvo</th>
+<th scope="col">Para quê</th>
+</tr></thead><tbody>
+<tr><td>TR</td><td>Smoke</td><td>Heaven</td><td>Apaga o ângulo elevado sobre o A. Obrigatória</td></tr>
+<tr><td>TR</td><td>Smoke</td><td>Main</td><td>Fecha a entrada do outside no A</td></tr>
+<tr><td>TR</td><td>Smoke</td><td>Garage + CT Red</td><td>Parede dupla para atravessar o pátio</td></tr>
+<tr><td>TR</td><td>Smoke</td><td>Doors</td><td>Entrada no B</td></tr>
+<tr><td>TR</td><td>Molotov</td><td>Hut</td><td>Limpa o gargalo do hut</td></tr>
+<tr><td>TR</td><td>Molotov</td><td>Headshot</td><td>Tira a AWP do fundo da rampa</td></tr>
+<tr><td>TR</td><td>Flash</td><td>Lobby</td><td>Entrada no A</td></tr>
+<tr><td>TR</td><td>Flash</td><td>Control</td><td>Abre a descida da rampa</td></tr>
+<tr><td>CT</td><td>Molotov</td><td>Hut</td><td>Mata o rush de A antes de começar</td></tr>
+<tr><td>CT</td><td>Flash</td><td>Da rampa para o B</td><td>Abre o retake</td></tr>
+</tbody></table>
+</div>
+</section>
+
+<section id="notas" class="sec sec--sheet">
+<div class="container">
+<div class="sec__head"><h2>Notas</h2></div>
+<ul class="rows"><li>Contagem de callouts: csdb 48 (27 oficiais + 21 da comunidade), totalcsgo 41.</li><li>Nenhuma mudança de geometria da Nuke em 2025-2026 foi confirmada nas fontes lidas.</li><li>O radar da Nuke tem dois níveis; o guia precisa de um alternador entre andar de cima e de baixo.</li></ul>
+</div>
+</section>
+
+</main>
+
+<footer class="colophon">
+  <div class="container">
+    <p>Radar oficial do jogo, extraído dos arquivos. csdb.gg/maps/nuke, totalcsgo.com/callouts/nuke.</p>
+    <p> O jogo muda: teste cada granada e cada posição antes de levar para a partida.</p>
+  </div>
+</footer>
+
+</body>
+</html>
