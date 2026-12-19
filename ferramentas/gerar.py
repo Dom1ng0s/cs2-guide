@@ -23,6 +23,7 @@ def limpa(t):
     t = t.replace("\u26a0\ufe0f", "").replace("\u26a0", "")
     t = t.replace(" \u2014 ", ": ").replace("\u2014", ",")
     t = t.replace("\u2013", "-").replace("\u00d7", "x")
+    t = re.sub(r'"([^"]+)"', "\u201c\\1\u201d", t)
     return re.sub(r"\s{2,}", " ", t).strip()
 
 def esc(t):
@@ -206,11 +207,17 @@ def monta(mid):
     ideia = next((s for s in secoes if s["titulo"].startswith("Ideia central")), None)
     if ideia:
         secoes.remove(ideia)
-        lead = inline(ideia["blocos"][0][1])
+        bruto = ideia["blocos"][0][1]
+        corte = re.search(r"(?<=[.!?])\s+", bruto)
+        primeira, resto = (bruto[:corte.start()], bruto[corte.end():]) if corte else (bruto, "")
+        lead = inline(primeira)
+        resto = "<p>%s</p>" % inline(resto) if resto else ""
         desc = re.sub(r"<[^>]+>", "", lead)
     else:
-        lead = desc = ""
+        lead = desc = resto = ""
     carater = limpa(meta.get("caráter do mapa", meta.get("carater do mapa", "")))
+    if carater:
+        carater = carater[0].upper() + carater[1:]
 
     radares = [("de_nuke_radar_psd.png", "Andar de cima, bomb A"),
                ("de_nuke_lower_radar_psd.png", "Andar de baixo, bomb B")] if mid == "nuke" \
@@ -271,6 +278,7 @@ def monta(mid):
     <div>
       <h1>%(nome)s</h1>
       <p class="lead">%(lead)s</p>
+      %(resto)s
       <p class="mhero__meta">%(carater)s</p>
     </div>
     <figure>%(figs)s</figure>
@@ -299,7 +307,7 @@ def monta(mid):
 </body>
 </html>
 """ % dict(nome=esc(nome), mid=mid, desc=esc(desc[:155]), nav=nav(mid), lead=lead,
-           carater=esc(carater), figs="\n".join(figs), saltos=saltos,
+           carater=esc(carater), resto=resto, figs="\n".join(figs), saltos=saltos,
            corpo="\n\n".join(corpo), fontes=esc(fontes), status=esc(status))
 
 if __name__ == "__main__":

@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inferno: guia de CS2</title>
+<meta name="description" content="A Inferno não tem meio aberto: tem duas artérias estreitas.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@500;600&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body class="map m-inferno">
+
+<a class="skip" href="#main">Ir para o conteúdo</a>
+
+<header class="slab">
+  <div class="container">
+    <a class="slab__mark" href="index.html">Guia de CS2</a>
+    <nav aria-label="Mapas">
+      <ul class="slab__maps">
+        <li><a href="ancient.html">Ancient</a></li>
+        <li><a href="anubis.html">Anubis</a></li>
+        <li><a href="cache.html">Cache</a></li>
+        <li><a href="dust2.html">Dust II</a></li>
+        <li><a href="inferno.html">Inferno</a></li>
+        <li><a href="mirage.html">Mirage</a></li>
+        <li><a href="nuke.html">Nuke</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="mhero">
+  <div class="container">
+    <div>
+      <h1>Inferno</h1>
+      <p class="lead">A Inferno não tem meio aberto: tem duas artérias estreitas. <b>Banana</b> leva ao B, o complexo <b>Apartamentos + Meio</b> leva ao A. Quase todo round é decidido por quem gastou granada primeiro em uma das duas. O TR não entra em lugar nenhum "no seco".</p>
+      <p class="mhero__meta">o mais dependente de granada do pool. Corredores estreitos, nenhum meio aberto. Considerado CT-sided.</p>
+    </div>
+    <figure>
+      <span><img src="dados/mapas/de_inferno_radar_psd.png" width="1024" height="1024" alt="" fetchpriority="high"></span>
+    </figure>
+  </div>
+</section>
+
+<nav class="jump" aria-label="Seções desta página">
+  <div class="container">
+    <ul>
+      <li><a href="#callouts">Callouts</a></li>
+      <li><a href="#leia-antes-da-partida">Leia antes da partida</a></li>
+      <li><a href="#setup-ct-padrao-2-2-1">Setup CT padrão</a></li>
+      <li><a href="#estrategias-tr">Estratégias TR</a></li>
+      <li><a href="#granadas-chave-conceito-sem-mira-exata">Granadas</a></li>
+      <li><a href="#pos-plant">Pós-plant</a></li>
+      <li><a href="#notas">Notas</a></li>
+    </ul>
+  </div>
+</nav>
+
+<section id="callouts" class="sec">
+  <div class="container">
+    <div class="sec__head"><h2>Callouts</h2></div>
+    <div class="grid-tables">
+      <div class="group">
+        <h3 id="lado-a-site-apartamentos-pit-cemiterio">Lado A (site, apartamentos, pit, cemitério)</h3>
+        <table class="tbl tbl--wide">
+        <thead><tr>
+        <th scope="col">Nome</th>
+        <th scope="col">O que é</th>
+        </tr></thead>
+        <tbody>
+        <tr><td>A Site</td><td>A praça do bomb A, abaixo da varanda</td></tr>
+        <tr><td>Pit</td><td>Fosso na borda do A, abaixo da varanda. Âncora clássico e pós-plant do TR</td></tr>
+        <tr><td>Dosia</td><td>O canto mais fundo do pit, batizado por uma granada famosa</td></tr>
+        <tr><td>Cemetery</td><td>Trecho murado no fundo do pit, de frente para a varanda</td></tr>
+        <tr><td>Graveyard</td><td>Área cercada atrás do A, para o lado da biblioteca. Cobertura de retake</td></tr>
+        <tr><td>Library (biblioteca)</td><td>Sala que olha o A Long e o site. Crossfire e ângulo de AWP</td></tr>
+        <tr><td>Kitchen (cozinha)</td><td>Sala ao lado da biblioteca, mais perto do CT. Caminho de rotação</td></tr>
+        <tr><td>Close Left</td><td>Primeira caixa à esquerda ao entrar pelo short/truck</td></tr>
+        <tr><td>Back Site</td><td>Fundo do A, para o lado do graveyard</td></tr>
+        <tr><td>Truck</td><td>O caminhão do A Short. Serve de boost para a varanda e de cobertura</td></tr>
+        <tr><td>Patio</td><td>Trecho coberto do A Short que olha para o top mid</td></tr>
+        <tr><td>A Short</td><td>Caminho do top mid, passando pelo truck, até o A</td></tr>
+        <tr><td>A Long</td><td>Pista do meio, passando por arco e biblioteca, até o A</td></tr>
+        <tr><td>Long Corner</td><td>Canto do A Long oposto à biblioteca. Quase sempre pede molotov</td></tr>
+        <tr><td>Arch (arco)</td><td>Arco entre A Long e speedway/CT. Smoke obrigatória na execução de A</td></tr>
+        <tr><td>CT Apps</td><td>Apartamentos do lado CT, acima do second mid: window, boiler, stairs</td></tr>
+        <tr><td>Window</td><td>Janela do CT Apps que olha o second mid</td></tr>
+        <tr><td>Boiler</td><td>Porta do CT Apps para o top mid. Pivô da defesa do lado A</td></tr>
+        <tr><td>Stairs</td><td>Escada do second mid para os apartamentos do CT</td></tr>
+        <tr><td>Close Apps</td><td>Corredor no fim do CT Apps que sai na varanda, acima do pit</td></tr>
+        <tr><td>Balcony (CT)</td><td>Varanda acima do pit. O TR cai dela para o A</td></tr>
+        </tbody>
+        </table>
+      </div>
+      <div class="group">
+        <h3 id="banana-e-b">Banana e B</h3>
+        <table class="tbl tbl--wide">
+        <thead><tr>
+        <th scope="col">Nome</th>
+        <th scope="col">O que é</th>
+        </tr></thead>
+        <tbody>
+        <tr><td>Banana</td><td>A curva do lado TR até o B. A pista mais disputada do mapa</td></tr>
+        <tr><td>Car</td><td>Carro queimado no topo da banana. Ponto de molotov dos dois lados</td></tr>
+        <tr><td>Sandbags</td><td>Pilha de sacos no meio da banana. Hold de CT e esconderijo de TR</td></tr>
+        <tr><td>Logs</td><td>Toras no pé da banana, lado TR</td></tr>
+        <tr><td>1st</td><td>Primeiro vão da fileira de caixas entrando pela banana</td></tr>
+        <tr><td>2nd</td><td>Segundo vão, ao lado do quad, virado para a fonte</td></tr>
+        <tr><td>Quad</td><td>Pilha de caixas no fundo do B</td></tr>
+        <tr><td>New Box</td><td>Caixa na frente do B. Plant padrão e cobertura de pós-plant</td></tr>
+        <tr><td>Fountain</td><td>A fonte no meio do B, divide o site em duas metades</td></tr>
+        <tr><td>Dark</td><td>Canto escuro no fundo-esquerda do B</td></tr>
+        <tr><td>Coffins</td><td>Sarcófagos no fundo do B, para o lado CT</td></tr>
+        <tr><td>Grill</td><td>Grade logo fora do B, do lado CT. Alvo comum de wallbang</td></tr>
+        <tr><td>CT (B)</td><td>A abertura do CT spawn para dentro do B. O TR tem de smokar</td></tr>
+        <tr><td>Tree</td><td>Canto escuro perto da árvore, o mais próximo do CT</td></tr>
+        <tr><td>Construction</td><td>Prédio inacabado ao lado do B. Onde o CT se posiciona e monta retake</td></tr>
+        <tr><td>Garden</td><td>Faixa verde entre construction e B</td></tr>
+        <tr><td>Speedway</td><td>Passagem do arco em direção ao B/construction. Rota principal de rotação</td></tr>
+        <tr><td>Well</td><td>Poço perto do CT spawn, no caminho do B</td></tr>
+        <tr><td>Terrace</td><td>Terraço florido ao lado do CT spawn</td></tr>
+        </tbody>
+        </table>
+      </div>
+      <div class="group">
+        <h3 id="meio-second-mid-e-lado-tr">Meio, second mid e lado TR</h3>
+        <table class="tbl tbl--wide">
+        <thead><tr>
+        <th scope="col">Nome</th>
+        <th scope="col">O que é</th>
+        </tr></thead>
+        <tbody>
+        <tr><td>Mid</td><td>O meio, entre T ramp e boiler/top mid</td></tr>
+        <tr><td>Top Mid</td><td>Ponta CT do corredor do meio, em direção ao arco</td></tr>
+        <tr><td>Lower / Bottom Mid</td><td>Ponta TR do corredor, perto do underpass e da T ramp</td></tr>
+        <tr><td>Bench</td><td>Banco na lateral do meio. Referência de lurk</td></tr>
+        <tr><td>Underpass</td><td>Túnel baixo (agachado) ligando mid e second mid. Rota de flanco</td></tr>
+        <tr><td>Second Mid</td><td>Pista paralela entre os apartamentos TR e o mid</td></tr>
+        <tr><td>Second Mid Door</td><td>Porta do T Apps para o second mid</td></tr>
+        <tr><td>T Ramp</td><td>Rampa do TR spawn para o meio. Duelo de AWP clássico</td></tr>
+        <tr><td>Ledge</td><td>Ponto elevado atrás da T ramp, olha o top mid de longe</td></tr>
+        <tr><td>T Apartments</td><td>Prédio ao longo do second mid, por onde o TR sobe para a varanda</td></tr>
+        <tr><td>Living Room</td><td>Sala de cima do T Apps, entre bridge e varanda</td></tr>
+        <tr><td>Bridge</td><td>Ligação interna entre living room e T Apps, de frente para a window</td></tr>
+        <tr><td>Balcony (TR)</td><td>Varanda do T Apps sobre o second mid. Ponto de flash</td></tr>
+        <tr><td>Back Alley</td><td>Último trecho do T Apps em direção às stairs do CT Apps</td></tr>
+        </tbody>
+        </table>
+      </div>
+    </div>
+    <p class="warn"><b>Balcony</b> e <b>Truck</b> têm dois significados cada. Balcony pode ser a varanda do TR (second mid) ou a varanda do CT acima do pit. Truck pode ser o do A Short ou um caminhão fora do construction.</p>
+  </div>
+</section>
+
+<section id="leia-antes-da-partida" class="sec sec--sheet">
+  <div class="container">
+    <div class="sec__head"><h2>Leia antes da partida</h2></div>
+    <div class="sides">
+      <div class="group">
+        <h3 id="de-ct">De CT</h3>
+        <ul class="rows">
+        <li>Banana não se segura com bala, se segura com fogo. Molotov cedo no car ou nos logs, smoke para partir o push, e recue quando acabar a granada.</li>
+        <li>Guarde uma molotov para o segundo push da banana. Quase sempre vem.</li>
+        <li>O jogador dos apartamentos decide o ritmo do round. Agressivo em boiler/window dá informação e pick; morrer ali entrega o A de graça.</li>
+        <li>Smoke no arco corta sua rotação tanto quanto a do TR. Pense antes.</li>
+        <li>No retake, guarde uma smoke e uma flash e entre por duas direções. Pré-mire pit (A) ou new box (B).</li>
+        <li>Rotação na Inferno é curta e coberta. Sair cedo custa menos do que em outros mapas.</li>
+        </ul>
+      </div>
+      <div class="group">
+        <h3 id="de-tr">De TR</h3>
+        <ul class="rows">
+        <li>Não atravesse o second mid no seco. A window vê tudo. Flash da bridge ou smoke na window primeiro.</li>
+        <li>Não caia da varanda no seco. O pit mata quem cai sem flash.</li>
+        <li>Smoke no arco em toda execução de A. Sem ela, o site não fecha.</li>
+        <li>No B, smoke no CT é tão obrigatória quanto a do arco no A.</li>
+        <li>Default lento funciona: segure banana, mid e presença nos apartamentos sem se comprometer, force a granada do CT e bata no site que ficou sem.</li>
+        <li>Quem soltou a granada anuncia. A execução anda no tempo da smoke, não no tempo de quem está com pressa.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="setup-ct-padrao-2-2-1" class="sec">
+  <div class="container">
+    <div class="sec__head"><h2>Setup CT padrão (2-2-1)</h2></div>
+    <ul class="rows">
+    <li><b>Dois no B:</b> um no site (coffins / new box / dark) e um apoiando a banana de sandbags ou do car.</li>
+    <li><b>Dois no A:</b> um âncora no pit ou no site, e um nos apartamentos (boiler ou close apps).</li>
+    <li><b>Um flex</b> entre arco, biblioteca e speedway, rotaciona primeiro.</li>
+    <li><b>AWP:</b> banana é o ângulo clássico. Biblioteca cobre A Short e a saída dos apartamentos.</li>
+    <li><b>Âncoras:</b> pit e biblioteca no A; coffins e new box no B.</li>
+    <li><b>Apoio:</b> o CT (B), atrás, é a posição de recuo e de retake.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="estrategias-tr" class="sec sec--well">
+  <div class="container">
+    <div class="sec__head"><h2>Estratégias TR</h2></div>
+    <ul class="rows">
+    <li><b>Default:</b> dois brigam pela banana com granada, dois vão pelo second mid em direção aos apartamentos, um segura o mid olhando boiler. A bomba vai para onde o CT gastou granada primeiro.</li>
+    <li><b>Controle de banana → execução no B:</b> tome a banana com molotov/smoke e trocas; smoke no CT; molotov em dark e coffins; flash por cima dos sandbags; entrem juntos; plant no new box e se espalhem para o retake. Opcional: HE no new box e segunda smoke em direção ao construction.</li>
+    <li><b>Execução no A (split pelos apartamentos):</b> dois limpam os apartamentos até a varanda, dois empurram top mid/short passando pelo truck. Smoke no arco e na biblioteca, molotov no pit, flash da varanda para cair. Entrem pelos dois níveis ao mesmo tempo. Pós-plant: pit mais um nos apartamentos.</li>
+    <li><b>Default lento → hit tardio:</b> pressão nas três frentes sem se comprometer, forçando granada do CT, e batida nos últimos ~30 segundos.</li>
+    <li><b>Rush B:</b> cinco pela banana atrás de flashes, antes de o CT montar a granada. Melhor na pistol ou depois de ganhar um round de arma.</li>
+    </ul>
+    <div class="sides">
+      <div class="group">
+        <h3 id="ordem-de-limpeza">Ordem de limpeza</h3>
+        <ul class="rows">
+        <li><b>A:</b> A Short → pit → graveyard → close left → back site → biblioteca.</li>
+        <li><b>B:</b> sandbags → car → new box → coffins → dark → CT.</li>
+        </ul>
+      </div>
+      <div class="group">
+        <h3 id="duelos-que-decidem-o-round">Duelos que decidem o round</h3>
+        <ul class="rows">
+        <li>Car contra sandbags, na banana.</li>
+        <li>Window dos apartamentos contra quem atravessa o second mid.</li>
+        <li>Pit contra quem cai da varanda.</li>
+        <li>Lado do arco contra A Long: sem smoke no arco, o site não isola.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="granadas-chave-conceito-sem-mira-exata" class="sec">
+  <div class="container">
+    <div class="sec__head"><h2>Granadas-chave (conceito; sem mira exata)</h2></div>
+    <table class="tbl">
+    <thead><tr>
+    <th scope="col">Lado</th>
+    <th scope="col">Tipo</th>
+    <th scope="col">Alvo</th>
+    <th scope="col">Para quê</th>
+    </tr></thead>
+    <tbody>
+    <tr><td>TR</td><td>Smoke</td><td>Arch</td><td>Corta a rotação do A Long. Obrigatória em toda execução de A</td></tr>
+    <tr><td>TR</td><td>Smoke</td><td>Library</td><td>Junto com o arco, isola o site</td></tr>
+    <tr><td>TR</td><td>Smoke</td><td>CT (B)</td><td>Impede levar tiro do CT spawn durante a execução de B</td></tr>
+    <tr><td>TR</td><td>Smoke</td><td>Window</td><td>Antes de atravessar o second mid</td></tr>
+    <tr><td>TR</td><td>Smoke</td><td>Construction</td><td>Segunda smoke, atrasa o retake do B</td></tr>
+    <tr><td>TR</td><td>Molotov</td><td>Pit</td><td>Tira o âncora do A</td></tr>
+    <tr><td>TR</td><td>Molotov</td><td>Car / Logs</td><td>Abre o primeiro pedaço da banana</td></tr>
+    <tr><td>TR</td><td>Molotov</td><td>Dark e Coffins</td><td>Limpa os cantos do fundo do B</td></tr>
+    <tr><td>TR</td><td>Molotov</td><td>Long Corner</td><td>Limpa o canto do A Long</td></tr>
+    <tr><td>TR</td><td>Flash</td><td>Por cima dos sandbags</td><td>Entrada no B</td></tr>
+    <tr><td>TR</td><td>Flash</td><td>Da varanda</td><td>Para o time cair no A</td></tr>
+    <tr><td>TR</td><td>Flash</td><td>Da bridge</td><td>Antes de atravessar o second mid</td></tr>
+    <tr><td>TR</td><td>HE</td><td>New Box</td><td>Opcional, abre o plant</td></tr>
+    <tr><td>CT</td><td>Molotov</td><td>Car / Logs</td><td>Trava a banana no começo do round</td></tr>
+    <tr><td>CT</td><td>Smoke</td><td>Banana</td><td>Parte o push ao meio</td></tr>
+    <tr><td>CT</td><td>HE</td><td>Dosia</td><td>Pega quem está no canto fundo do pit no retake</td></tr>
+    </tbody>
+    </table>
+  </div>
+</section>
+
+<section id="pos-plant" class="sec sec--sheet">
+  <div class="container">
+    <div class="sec__head"><h2>Pós-plant</h2></div>
+    <ul class="rows">
+    <li><b>A:</b> plant padrão no pit; segure do pit e com um jogador nos apartamentos.</li>
+    <li><b>B:</b> plant no new box; um no new box/quad, um fundo em dark ou coffins, um recuando pela banana.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="notas" class="sec">
+  <div class="container">
+    <div class="sec__head"><h2>Notas</h2></div>
+    <ul class="rows">
+    <li>Nenhuma mudança de geometria da Inferno em 2025-2026 foi confirmada nas fontes lidas.</li>
+    <li>Contagem de callouts diverge: csdb lista 59, totalcsgo lista 61 (com duplicatas de nome).</li>
+    <li>As seções de estratégia do csdb são editoriais, não oficiais. Tratar como ponto de partida.</li>
+    </ul>
+  </div>
+</section>
+
+</main>
+
+<footer class="colophon">
+  <div class="container">
+    <p>Radar oficial do jogo, extraído dos arquivos. csdb.gg/maps/inferno, totalcsgo.com/callouts/inferno (ver notas no fim).</p>
+    <p>O jogo muda: teste cada granada e cada posição antes de levar para a partida.</p>
+  </div>
+</footer>
+
+</body>
+</html>
