@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cache: guia de CS2</title>
-<meta name="description" content="Três pistas paralelas e um meio que liga todas. Perder o meio não custa um site: custa os dois. A primeira prioridade de todo round é o meio.">
+<meta name="description" content="Três pistas paralelas e um meio que liga todas.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@500;600&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
@@ -19,13 +19,13 @@
     <a class="slab__mark" href="index.html">Guia de CS2</a>
     <nav aria-label="Mapas">
       <ul class="slab__maps">
-        <li><a href="ancient.html">Ancient</a></li>
-        <li><a href="anubis.html">Anubis</a></li>
-        <li><a href="cache.html" aria-current="page">Cache</a></li>
-        <li><a href="dust2.html">Dust II</a></li>
-        <li><a href="inferno.html">Inferno</a></li>
-        <li><a href="mirage.html">Mirage</a></li>
-        <li><a href="nuke.html">Nuke</a></li>
+<li><a href="ancient.html">Ancient</a></li>
+<li><a href="anubis.html">Anubis</a></li>
+<li><a href="cache.html" aria-current="page">Cache</a></li>
+<li><a href="dust2.html">Dust II</a></li>
+<li><a href="inferno.html">Inferno</a></li>
+<li><a href="mirage.html">Mirage</a></li>
+<li><a href="nuke.html">Nuke</a></li>
       </ul>
     </nav>
   </div>
@@ -37,357 +37,243 @@
   <div class="container">
     <div>
       <h1>Cache</h1>
-      <p class="lead">Três pistas paralelas e um meio que liga todas. Do meio, o TR chega no A pela <b>highway</b>, no B pelos <b>vents</b> e no lado CT pelo <b>connector (Z)</b>. Perder o meio não custa um site: custa os dois. Por isso a primeira prioridade de todo round, dos dois lados, é o meio.</p>
+      <p class="lead">Três pistas paralelas e um meio que liga todas.</p>
+      <p>Do meio, o TR chega no A pela <b>highway</b>, no B pelos <b>vents</b> e no lado CT pelo <b>connector (Z)</b>. Perder o meio não custa um site: custa os dois. Por isso a primeira prioridade de todo round, dos dois lados, é o meio.</p>
       <p class="mhero__meta">Três pistas paralelas (A, meio, B) com o meio como entroncamento. Um nível só, visual mais limpo e neutro que o original (o tom esverdeado saiu).</p>
     </div>
-    <figure>
-      <span><img src="dados/mapas/de_cache_radar_psd.png" width="1024" height="1024" alt="" fetchpriority="high"></span>
-    </figure>
+    <figure><span><img src="dados/mapas/de_cache_radar_psd.png" width="1024" height="1024" alt="" fetchpriority="high"></span></figure>
   </div>
 </section>
 
 <nav class="jump" aria-label="Seções desta página">
   <div class="container">
     <ul>
-      <li><a href="#callouts">Callouts</a></li>
-      <li><a href="#leia-antes-da-partida">Leia antes da partida</a></li>
-      <li><a href="#setup-ct-padrao-2-1-2">Setup CT padrão</a></li>
-      <li><a href="#estrategias-tr">Estratégias TR</a></li>
-      <li><a href="#granadas-chave-conceito-sem-mira-exata">Granadas</a></li>
-      <li><a href="#mudancas-do-remake-2026">Mudanças do remake (2026)</a></li>
-      <li><a href="#notas">Notas</a></li>
+<li><a href="#callouts">Callouts</a></li>
+<li><a href="#leia-antes-da-partida">Leia antes da partida</a></li>
+<li><a href="#setup-ct-padrao-212">Setup CT padrão</a></li>
+<li><a href="#estrategias-tr">Estratégias TR</a></li>
+<li><a href="#granadas-chave-conceito-sem-mira-exata">Granadas-chave</a></li>
+<li><a href="#mudancas-do-remake-2026">Mudanças do remake</a></li>
+<li><a href="#notas">Notas</a></li>
     </ul>
   </div>
 </nav>
 
 <section id="callouts" class="sec">
-  <div class="container">
-    <div class="sec__head"><h2>Callouts</h2></div>
-    <p class="warn"><b>Este é o mapa com mais divergência entre fontes.</b> Vários callouts aparecem em lugares diferentes dependendo do site. Marcados abaixo, vale conferir no jogo antes de publicar.</p>
-    <div class="grid-tables">
-      <div class="group">
-        <h3 id="a-site">A site</h3>
-        <table class="tbl tbl--wide">
-          <thead>
-            <tr>
-              <th scope="col">Nome</th>
-              <th scope="col">O que é</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr><td>A Site</td><td>O bomb A, entre quad, forklift e a entrada do main. Aberto, com caixas fundas</td></tr>
-            <tr><td>Quad</td><td>Pilha de quatro caixas no fundo do A. Cobertura principal e âncora de pós-plant</td></tr>
-            <tr><td>Forklift</td><td>Empilhadeira no A. Cobertura da frente do site (uma fonte a coloca na entrada do main, sob a balcony)</td></tr>
-            <tr><td>Corner / NBK</td><td>Canto entre a porta do squeaky e o quad. Hold de curta distância</td></tr>
-            <tr><td>Balcony</td><td>Plataforma de metal acima do forklift, olhando o site</td></tr>
-            <tr><td>Electrical Box / E-Box / Elektro</td><td>Chão entre truck, highway e o A, do lado CT. A aproximação do CT e o caminho do retake</td></tr>
-            <tr><td>Truck (CT)</td><td>Caminhão entre elektro e os CT halls</td></tr>
-            <tr><td>Highway</td><td>Subida estreita ligando o meio ao A. Rotação do CT e ângulo forte de AWP</td></tr>
-            <tr><td>Cubby</td><td>Nicho abaixo do boost, colado no A main (uma fonte coloca no meio)</td></tr>
-            <tr><td>A Default</td><td>Plant padrão do A, protegido pelas caixas, visível para quem segura do main</td></tr>
-          </tbody>
-        </table>
-      </div>
+<div class="container">
+<div class="sec__head"><h2>Callouts</h2></div>
 
-      <div class="group">
-        <h3 id="a-main-a-long-lado-tr">A main / A long (lado TR)</h3>
-        <table class="tbl tbl--wide">
-          <thead>
-            <tr>
-              <th scope="col">Nome</th>
-              <th scope="col">O que é</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr><td>A Main</td><td>A entrada larga do A vinda do lado TR</td></tr>
-            <tr><td>A Long</td><td>Pista até squeaky e A main (csdb: vem do T spawn/garage; skinsmonkey: vem do outside A)</td></tr>
-            <tr><td>Lockers</td><td>Trecho de armários do A main, visível do site. Limpar antes do push</td></tr>
-            <tr><td>Squeaky</td><td>Sala com a porta azul que rangue, abrindo no A. A segunda entrada, e o som entrega</td></tr>
-            <tr><td>A Halls</td><td>Corredores do lado TR que alimentam squeaky e A main</td></tr>
-            <tr><td>A Boost</td><td>Posição de boost na boca do A, entre squeaky e A main</td></tr>
-            <tr><td>Shroud (Boost Boxes)</td><td>Caixas de canto entre squeaky e A main (csdb: hold do TR; skinsmonkey: posição de CT). O boost para o shroud por cima da placa do squeaky <b>foi removido</b></td></tr>
-          </tbody>
-        </table>
-      </div>
-
-      <div class="group">
-        <h3 id="meio">Meio</h3>
-        <table class="tbl tbl--wide">
-          <thead>
-            <tr>
-              <th scope="col">Nome</th>
-              <th scope="col">O que é</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr><td>Mid</td><td>A pista central ligando garage, connector e highway. O eixo do mapa</td></tr>
-            <tr><td>Middle</td><td>Chão central entre cubby, boost e a subida das A stairs</td></tr>
-            <tr><td>A Stairs</td><td>Escada saindo do meio em direção ao A main</td></tr>
-            <tr><td>Mid Roof</td><td>Telhado entre vents e sandbags, olhando o meio</td></tr>
-            <tr><td>Boost</td><td>Telhado do lado TR só alcançável com boost de companheiro. Ponto famoso de pick sobre o meio</td></tr>
-            <tr><td>Vents</td><td>Sistema de dutos ligando o meio a checkers. A rota de split para o B depois do meio tomado</td></tr>
-            <tr><td>Sandbags</td><td>Pilha de sacos entre connector e mid roof. Cobertura do CT na briga de meio</td></tr>
-            <tr><td>White Box</td><td>Caixa branca do lado da highway. O ponto clássico de AWP do CT</td></tr>
-            <tr><td>Ledge</td><td>Borda elevada ao lado da white box, para off-angle</td></tr>
-            <tr><td>Ladder</td><td>Escada da highway para a balcony</td></tr>
-          </tbody>
-        </table>
-      </div>
-
-      <div class="group">
-        <h3 id="b-site">B site</h3>
-        <table class="tbl tbl--wide">
-          <thead>
-            <tr>
-              <th scope="col">Nome</th>
-              <th scope="col">O que é</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr><td>B Site</td><td>O bomb B, elevado, com entrada por B main e checkers e heaven olhando de cima</td></tr>
-            <tr><td>B Default</td><td>Plant padrão atrás das caixas da frente, cobrível do B main</td></tr>
-            <tr><td>New Boxes</td><td>Caixas cinzas altas do lado dos B halls (skinsmonkey coloca do lado do B main, acima do pit)</td></tr>
-            <tr><td>B Ramp</td><td>A rampa que sobe para a plataforma do plant</td></tr>
-            <tr><td>Pit</td><td>Depressão ao lado da rampa. Cobertura baixa de âncora e pós-plant</td></tr>
-            <tr><td>Spray (Back Site)</td><td>Área atrás das caixas no fundo do B</td></tr>
-            <tr><td>Close Left</td><td>Canto apertado à esquerda entrando pelo hell. Conferir em todo retake</td></tr>
-            <tr><td>Back Checkers</td><td>Espaço atrás das caixas no fundo do checkers</td></tr>
-            <tr><td>Blue</td><td>Área sob os rafters, junto à parede azul</td></tr>
-            <tr><td>Headshot</td><td>Ponto do lado hell/heaven com ângulo na altura da cabeça sobre o site</td></tr>
-            <tr><td>Heaven</td><td>Plataforma de madeira acima do B, vinda dos CT halls. O ângulo defensivo mais forte do B</td></tr>
-            <tr><td>Rafters</td><td>Passarela de metal elevada à qual o heaven leva</td></tr>
-          </tbody>
-        </table>
-      </div>
-
-      <div class="group">
-        <h3 id="b-main-b-halls-lado-tr">B main / B halls (lado TR)</h3>
-        <table class="tbl tbl--wide">
-          <thead>
-            <tr>
-              <th scope="col">Nome</th>
-              <th scope="col">O que é</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr><td>B Main</td><td>Área entre B halls, checkers e o site. A entrada principal do B</td></tr>
-            <tr><td>B Halls</td><td>Corredor interno entre T spawn, dumpster e B main</td></tr>
-            <tr><td>Sun Room</td><td>Sala com o mural do sol, saindo dos B halls. Janela usada para granada no site (as janelas ao lado viraram vãos abertos)</td></tr>
-            <tr><td>Toxic</td><td>Canto dos barris amarelos no fundo do sun room</td></tr>
-            <tr><td>Checkers</td><td>Sala de piso xadrez ligando vents e B main. O pivô das brigas do lado B</td></tr>
-            <tr><td>B Main Boxes</td><td>Caixas perto da entrada do checkers onde o CT se esconde</td></tr>
-            <tr><td>Dumpster</td><td>Sala ligando garage aos B halls. Elo entre a pista do meio e a do B</td></tr>
-            <tr><td>Outside B</td><td>Chão aberto do lado TR fora do B, no caminho do T spawn para os B halls</td></tr>
-          </tbody>
-        </table>
-      </div>
-
-      <div class="group">
-        <h3 id="lado-ct">Lado CT</h3>
-        <table class="tbl tbl--wide">
-          <thead>
-            <tr>
-              <th scope="col">Nome</th>
-              <th scope="col">O que é</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr><td>CT Spawn</td><td>Spawn CT, atrás dos CT halls e do connector</td></tr>
-            <tr><td>CT Halls</td><td>O grande conector entre truck e hell. A "rodovia" do CT</td></tr>
-            <tr><td>Connector / "Z"</td><td>Sala ligando meio, CT halls e spawn. O hub central de rotação</td></tr>
-            <tr><td>CT Lane</td><td>Pista do CT spawn em direção ao connector e à metade B</td></tr>
-            <tr><td>Back Hall</td><td>Corredor atrás do lado CT, fora da vista dos dois sites</td></tr>
-            <tr><td>Bus Stop</td><td>Ponto de ônibus na rua fora do CT spawn. Referência de rotação</td></tr>
-            <tr><td>Hell</td><td>Área no nível do chão abaixo do heaven. A metade de baixo da pinça de retake no B</td></tr>
-            <tr><td>Tree Room / Tree</td><td>Sala com a árvore grande no fundo do hell. Ponto de partida do retake</td></tr>
-            <tr><td>Wood</td><td>Caixas de madeira no hell perto do heaven</td></tr>
-          </tbody>
-        </table>
-      </div>
-
-      <div class="group">
-        <h3 id="lado-tr">Lado TR</h3>
-        <table class="tbl tbl--wide">
-          <thead>
-            <tr>
-              <th scope="col">Nome</th>
-              <th scope="col">O que é</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr><td>T Spawn</td><td>Spawn TR, com rotas para A long, garage/mid e B halls</td></tr>
-            <tr><td>T Yard</td><td>O pátio saindo do spawn onde as rotas A e B se separam</td></tr>
-            <tr><td>T Truck</td><td>Caminhão entre o T spawn e o A long. Referência e boost</td></tr>
-            <tr><td>Outside A</td><td>Chão aberto do TR fora do A, entre o T truck e a aproximação do A main</td></tr>
-            <tr><td>Garage</td><td>Prédio grande entre o T spawn e o meio. A chave do TR para o meio</td></tr>
-            <tr><td>Red / T Red</td><td>Contêiner vermelho dentro do garage, escalável para ângulos no meio</td></tr>
-            <tr><td>T Boxes</td><td>Grupo de caixas entre o T spawn e os B halls (uma fonte diz que não há caixas de verdade ali)</td></tr>
-          </tbody>
-        </table>
-      </div>
-    </div>
-  </div>
+<div class="group"><h3 id="a-site">A site</h3>
+<table class="tbl tbl--wide">
+<thead><tr>
+<th scope="col">Nome</th>
+<th scope="col">O que é</th>
+</tr></thead><tbody>
+<tr><td>A Site</td><td>O bomb A, entre quad, forklift e a entrada do main. Aberto, com caixas fundas</td></tr>
+<tr><td>Quad</td><td>Pilha de quatro caixas no fundo do A. Cobertura principal e âncora de pós-plant</td></tr>
+<tr><td>Forklift</td><td>Empilhadeira no A. Cobertura da frente do site (uma fonte a coloca na entrada do main, sob a balcony)</td></tr>
+<tr><td>Corner / NBK</td><td>Canto entre a porta do squeaky e o quad. Hold de curta distância</td></tr>
+<tr><td>Balcony</td><td>Plataforma de metal acima do forklift, olhando o site</td></tr>
+<tr><td>Electrical Box / E-Box / Elektro</td><td>Chão entre truck, highway e o A, do lado CT. A aproximação do CT e o caminho do retake</td></tr>
+<tr><td>Truck (CT)</td><td>Caminhão entre elektro e os CT halls</td></tr>
+<tr><td>Highway</td><td>Subida estreita ligando o meio ao A. Rotação do CT e ângulo forte de AWP</td></tr>
+<tr><td>Cubby</td><td>Nicho abaixo do boost, colado no A main (uma fonte coloca no meio)</td></tr>
+<tr><td>A Default</td><td>Plant padrão do A, protegido pelas caixas, visível para quem segura do main</td></tr>
+</tbody></table></div>
+<div class="group"><h3 id="a-main-a-long-lado-tr">A main / A long (lado TR)</h3>
+<table class="tbl tbl--wide">
+<thead><tr>
+<th scope="col">Nome</th>
+<th scope="col">O que é</th>
+</tr></thead><tbody>
+<tr><td>A Main</td><td>A entrada larga do A vinda do lado TR</td></tr>
+<tr><td>A Long</td><td>Pista até squeaky e A main (csdb: vem do T spawn/garage; skinsmonkey: vem do outside A)</td></tr>
+<tr><td>Lockers</td><td>Trecho de armários do A main, visível do site. Limpar antes do push</td></tr>
+<tr><td>Squeaky</td><td>Sala com a porta azul que rangue, abrindo no A. A segunda entrada: e o som entrega</td></tr>
+<tr><td>A Halls</td><td>Corredores do lado TR que alimentam squeaky e A main</td></tr>
+<tr><td>A Boost</td><td>Posição de boost na boca do A, entre squeaky e A main</td></tr>
+<tr><td>Shroud (Boost Boxes)</td><td>Caixas de canto entre squeaky e A main (csdb: hold do TR; skinsmonkey: posição de CT). O boost para o shroud por cima da placa do squeaky <b>foi removido</b></td></tr>
+</tbody></table></div>
+<div class="group"><h3 id="meio">Meio</h3>
+<table class="tbl tbl--wide">
+<thead><tr>
+<th scope="col">Nome</th>
+<th scope="col">O que é</th>
+</tr></thead><tbody>
+<tr><td>Mid</td><td>A pista central ligando garage, connector e highway. O eixo do mapa</td></tr>
+<tr><td>Middle</td><td>Chão central entre cubby, boost e a subida das A stairs</td></tr>
+<tr><td>A Stairs</td><td>Escada saindo do meio em direção ao A main</td></tr>
+<tr><td>Mid Roof</td><td>Telhado entre vents e sandbags, olhando o meio</td></tr>
+<tr><td>Boost</td><td>Telhado do lado TR só alcançável com boost de companheiro. Ponto famoso de pick sobre o meio</td></tr>
+<tr><td>Vents</td><td>Sistema de dutos ligando o meio a checkers. A rota de split para o B depois do meio tomado</td></tr>
+<tr><td>Sandbags</td><td>Pilha de sacos entre connector e mid roof. Cobertura do CT na briga de meio</td></tr>
+<tr><td>White Box</td><td>Caixa branca do lado da highway. O ponto clássico de AWP do CT</td></tr>
+<tr><td>Ledge</td><td>Borda elevada ao lado da white box, para off-angle</td></tr>
+<tr><td>Ladder</td><td>Escada da highway para a balcony</td></tr>
+</tbody></table></div>
+<div class="group"><h3 id="b-site">B site</h3>
+<table class="tbl tbl--wide">
+<thead><tr>
+<th scope="col">Nome</th>
+<th scope="col">O que é</th>
+</tr></thead><tbody>
+<tr><td>B Site</td><td>O bomb B, elevado, com entrada por B main e checkers e heaven olhando de cima</td></tr>
+<tr><td>B Default</td><td>Plant padrão atrás das caixas da frente, cobrível do B main</td></tr>
+<tr><td>New Boxes</td><td>Caixas cinzas altas do lado dos B halls (skinsmonkey coloca do lado do B main, acima do pit)</td></tr>
+<tr><td>B Ramp</td><td>A rampa que sobe para a plataforma do plant</td></tr>
+<tr><td>Pit</td><td>Depressão ao lado da rampa. Cobertura baixa de âncora e pós-plant</td></tr>
+<tr><td>Spray (Back Site)</td><td>Área atrás das caixas no fundo do B</td></tr>
+<tr><td>Close Left</td><td>Canto apertado à esquerda entrando pelo hell. Conferir em todo retake</td></tr>
+<tr><td>Back Checkers</td><td>Espaço atrás das caixas no fundo do checkers</td></tr>
+<tr><td>Blue</td><td>Área sob os rafters, junto à parede azul</td></tr>
+<tr><td>Headshot</td><td>Ponto do lado hell/heaven com ângulo na altura da cabeça sobre o site</td></tr>
+<tr><td>Heaven</td><td>Plataforma de madeira acima do B, vinda dos CT halls. O ângulo defensivo mais forte do B</td></tr>
+<tr><td>Rafters</td><td>Passarela de metal elevada à qual o heaven leva</td></tr>
+</tbody></table></div>
+<div class="group"><h3 id="b-main-b-halls-lado-tr">B main / B halls (lado TR)</h3>
+<table class="tbl tbl--wide">
+<thead><tr>
+<th scope="col">Nome</th>
+<th scope="col">O que é</th>
+</tr></thead><tbody>
+<tr><td>B Main</td><td>Área entre B halls, checkers e o site. A entrada principal do B</td></tr>
+<tr><td>B Halls</td><td>Corredor interno entre T spawn, dumpster e B main</td></tr>
+<tr><td>Sun Room</td><td>Sala com o mural do sol, saindo dos B halls. Janela usada para granada no site (as janelas ao lado viraram vãos abertos)</td></tr>
+<tr><td>Toxic</td><td>Canto dos barris amarelos no fundo do sun room</td></tr>
+<tr><td>Checkers</td><td>Sala de piso xadrez ligando vents e B main. O pivô das brigas do lado B</td></tr>
+<tr><td>B Main Boxes</td><td>Caixas perto da entrada do checkers onde o CT se esconde</td></tr>
+<tr><td>Dumpster</td><td>Sala ligando garage aos B halls. Elo entre a pista do meio e a do B</td></tr>
+<tr><td>Outside B</td><td>Chão aberto do lado TR fora do B, no caminho do T spawn para os B halls</td></tr>
+</tbody></table></div>
+<div class="group"><h3 id="lado-ct">Lado CT</h3>
+<table class="tbl tbl--wide">
+<thead><tr>
+<th scope="col">Nome</th>
+<th scope="col">O que é</th>
+</tr></thead><tbody>
+<tr><td>CT Spawn</td><td>Spawn CT, atrás dos CT halls e do connector</td></tr>
+<tr><td>CT Halls</td><td>O grande conector entre truck e hell. A “rodovia” do CT</td></tr>
+<tr><td>Connector / “Z”</td><td>Sala ligando meio, CT halls e spawn. O hub central de rotação</td></tr>
+<tr><td>CT Lane</td><td>Pista do CT spawn em direção ao connector e à metade B</td></tr>
+<tr><td>Back Hall</td><td>Corredor atrás do lado CT, fora da vista dos dois sites</td></tr>
+<tr><td>Bus Stop</td><td>Ponto de ônibus na rua fora do CT spawn. Referência de rotação</td></tr>
+<tr><td>Hell</td><td>Área no nível do chão abaixo do heaven. A metade de baixo da pinça de retake no B</td></tr>
+<tr><td>Tree Room / Tree</td><td>Sala com a árvore grande no fundo do hell. Ponto de partida do retake</td></tr>
+<tr><td>Wood</td><td>Caixas de madeira no hell perto do heaven</td></tr>
+</tbody></table></div>
+<div class="group"><h3 id="lado-tr">Lado TR</h3>
+<table class="tbl tbl--wide">
+<thead><tr>
+<th scope="col">Nome</th>
+<th scope="col">O que é</th>
+</tr></thead><tbody>
+<tr><td>T Spawn</td><td>Spawn TR, com rotas para A long, garage/mid e B halls</td></tr>
+<tr><td>T Yard</td><td>O pátio saindo do spawn onde as rotas A e B se separam</td></tr>
+<tr><td>T Truck</td><td>Caminhão entre o T spawn e o A long. Referência e boost</td></tr>
+<tr><td>Outside A</td><td>Chão aberto do TR fora do A, entre o T truck e a aproximação do A main</td></tr>
+<tr><td>Garage</td><td>Prédio grande entre o T spawn e o meio. A chave do TR para o meio</td></tr>
+<tr><td>Red / T Red</td><td>Contêiner vermelho dentro do garage, escalável para ângulos no meio</td></tr>
+<tr><td>T Boxes</td><td>Grupo de caixas entre o T spawn e os B halls (uma fonte diz que não há caixas de verdade ali)</td></tr>
+</tbody></table></div>
+</div>
 </section>
 
 <section id="leia-antes-da-partida" class="sec sec--sheet">
-  <div class="container">
-    <div class="sec__head"><h2>Leia antes da partida</h2></div>
-    <div class="sides">
-      <div class="group">
-        <h3 id="de-ct">De CT</h3>
-        <ul class="rows">
-          <li>O meio é a primeira prioridade. Segure white box ou sandbags com a AWP e chame os vents.</li>
-          <li>Molotov na saída do squeaky e smoke funda no main compram tempo no A sem ninguém morrer.</li>
-          <li>Sem smoke no heaven, ninguém sobe pelo B main. Ele é o seu seguro, não o entregue.</li>
-          <li>Granada nos B halls atrasa rush. Você não precisa ver o TR para atrasá-lo.</li>
-          <li>Rotações do CT são curtas. Ouviu batida cedo? Dá para empilhar.</li>
-          <li>A flash de cima do heaven é o abridor padrão do retake de B.</li>
-        </ul>
-      </div>
-      <div class="group">
-        <h3 id="de-tr">De TR</h3>
-        <ul class="rows">
-          <li>Ganhar o meio abre highway (A), vents (B) e picks do boost. Perder o meio fecha os três.</li>
-          <li>Para atravessar o meio: smoke em white box e connector.</li>
-          <li>Execução de A: smoke em highway e truck (as duas rotações), molotov no quad, flash por cima do main.</li>
-          <li>Execução de B: smoke em heaven é obrigatória; smoke no lado CT (hell e tree room) corta a rotação.</li>
-          <li>A batida no B é mais lenta que a do A por causa da subida para o site. Conte com isso no relógio.</li>
-          <li>Depois do plant no A, espalhe-se entre quad, shroud e main: uma flash não pode limpar todo mundo.</li>
-        </ul>
-      </div>
-    </div>
-  </div>
+<div class="container">
+<div class="sec__head"><h2>Leia antes da partida</h2></div>
+
+<div class="sides"><div class="group"><h3 id="de-ct">De CT</h3>
+<ul class="rows"><li>O meio é a primeira prioridade. Segure white box ou sandbags com a AWP e chame os vents.</li><li>Molotov na saída do squeaky e smoke funda no main compram tempo no A sem ninguém morrer.</li><li>Sem smoke no heaven, ninguém sobe pelo B main. Ele é o seu seguro: não o entregue.</li><li>Granada nos B halls atrasa rush. Você não precisa ver o TR para atrasá-lo.</li><li>Rotações do CT são curtas. Ouviu batida cedo? Dá para empilhar.</li><li>A flash de cima do heaven é o abridor padrão do retake de B.</li></ul></div>
+<div class="group"><h3 id="de-tr">De TR</h3>
+<ul class="rows"><li>Ganhar o meio abre highway (A), vents (B) e picks do boost. Perder o meio fecha os três.</li><li>Para atravessar o meio: smoke em white box e connector.</li><li>Execução de A: smoke em highway e truck (as duas rotações), molotov no quad, flash por cima do main.</li><li>Execução de B: smoke em heaven é obrigatória; smoke no lado CT (hell e tree room) corta a rotação.</li><li>A batida no B é mais lenta que a do A por causa da subida para o site. Conte com isso no relógio.</li><li>Depois do plant no A, espalhe-se entre quad, shroud e main: uma flash não pode limpar todo mundo.</li></ul></div></div>
+</div>
 </section>
 
-<section id="setup-ct-padrao-2-1-2" class="sec">
-  <div class="container">
-    <div class="sec__head"><h2>Setup CT padrão (2-1-2)</h2></div>
-    <ul class="rows">
-      <li><b>Dois no A:</b> um do lado squeaky/quad, um do lado truck/highway, de longe.</li>
-      <li><b>Um no meio:</b> white box ou sandbags, normalmente com AWP, chamando os vents.</li>
-      <li><b>Dois no B:</b> um no site (new boxes) e um do lado checkers/vents. O heaven é o apoio e o abridor do retake.</li>
-    </ul>
-    <p>Variações:</p>
-    <ul class="rows">
-      <li><b>AWP no meio (A2 / meio 1+1 / B1):</b> a AWP dá o primeiro tiro no meio; o rifle do meio e o jogador do B seguram o B juntos.</li>
-      <li><b>A agressivo (A3 / meio 1 / B1):</b> push com flash no A main por informação e recuo. Só contra default lento.</li>
-    </ul>
-  </div>
+<section id="setup-ct-padrao-212" class="sec">
+<div class="container">
+<div class="sec__head"><h2>Setup CT padrão (2-1-2)</h2></div>
+<ul class="rows"><li><b>Dois no A:</b> um do lado squeaky/quad, um do lado truck/highway, de longe.</li><li><b>Um no meio:</b> white box ou sandbags, normalmente com AWP, chamando os vents.</li><li><b>Dois no B:</b> um no site (new boxes) e um do lado checkers/vents. O heaven é o apoio e o abridor do retake.</li></ul>
+<p>Variações:</p>
+<ul class="rows"><li><b>AWP no meio (A2 / meio 1+1 / B1):</b> a AWP dá o primeiro tiro no meio; o rifle do meio e o jogador do B seguram o B juntos.</li><li><b>A agressivo (A3 / meio 1 / B1):</b> push com flash no A main por informação e recuo. Só contra default lento.</li></ul>
+</div>
 </section>
 
 <section id="estrategias-tr" class="sec sec--well">
-  <div class="container">
-    <div class="sec__head"><h2>Estratégias TR</h2></div>
+<div class="container">
+<div class="sec__head"><h2>Estratégias TR</h2></div>
 
-    <div class="group">
-      <h3 id="controle-de-meio-prioridade-de-todo-round">Controle de meio (prioridade de todo round)</h3>
-      <p>Smoke em white box e connector para atravessar. Use garage e red para olhar o meio. Um jogador no boost ou no mid roof dá informação. Fake na pista de fora e bata por highway ou vents.</p>
-    </div>
-
-    <div class="group">
-      <h3 id="execucao-no-a">Execução no A</h3>
-      <ol class="rows">
-        <li><b>1.</b> Três no A main e um no squeaky. Um no meio olhando a highway.</li>
-        <li><b>2.</b> Smoke na <b>highway</b> (corta a rotação do meio) e no <b>truck</b> (corta a rotação do spawn).</li>
-        <li><b>3.</b> Molotov no <b>quad</b> para tirar o âncora. Flash por cima do main, cegando forklift e o fundo do site.</li>
-        <li><b>4.</b> Main e squeaky entram juntos. Limpar forklift, depois corner (NBK) desde o squeaky.</li>
-        <li><b>5.</b> Plant default; hold de quad, shroud e main.</li>
-      </ol>
-      <p><em>Tempos aproximados sugeridos pela fonte:</em> reunir em 0:30-0:40, smokes em 0:45, molotov +1s, entrada +2s.</p>
-    </div>
-
-    <div class="group">
-      <h3 id="execucao-no-b">Execução no B</h3>
-      <ul class="rows">
-        <li><b>Squeeze B main + vents:</b> três no B main atrás das smokes de heaven e do lado CT, enquanto dois descem pelos vents para checkers e pinçam o âncora dos dois lados.</li>
-        <li><b>Rush rápido:</b> direto pelos B halls com onda de flash na entrada e smoke no heaven, antes de checkers e heaven estarem montados.</li>
-        <li><b>Versão padrão:</b> smoke no heaven, smoke no lado CT (hell e tree room), granada pela janela do sun room no site enquanto o grosso espera nos B halls, e a onda pelos vents em checkers quando o B main se compromete.</li>
-      </ul>
-    </div>
-
-    <div class="group">
-      <h3 id="defaults">Defaults</h3>
-      <ul class="rows">
-        <li>Dois para garage/mid, um para o A main pela parte externa do squeaky, dois para os B halls.</li>
-        <li><b>Garage take → mid split:</b> smoke na white box e flash do garage para tomar o meio, depois split para A (highway/connector) ou B (vents) conforme o CT reagir.</li>
-        <li>Cuidado com a chamada: "três no garage" e "três no outside A" são coisas diferentes. Garage leva ao meio; outside A só leva ao A.</li>
-      </ul>
-    </div>
-  </div>
+<div class="group"><h3 id="controle-de-meio-prioridade-de-todo-round">Controle de meio (prioridade de todo round)</h3>
+<p>Smoke em white box e connector para atravessar. Use garage e red para olhar o meio. Um jogador no boost ou no mid roof dá informação. Fake na pista de fora e bata por highway ou vents.</p></div>
+<div class="group"><h3 id="execucao-no-a">Execução no A</h3>
+<p>1. Três no A main e um no squeaky. Um no meio olhando a highway. 2. Smoke na <b>highway</b> (corta a rotação do meio) e no <b>truck</b> (corta a rotação do spawn). 3. Molotov no <b>quad</b> para tirar o âncora. Flash por cima do main, cegando forklift e o fundo do site. 4. Main e squeaky entram juntos. Limpar forklift, depois corner (NBK) desde o squeaky. 5. Plant default; hold de quad, shroud e main.</p>
+<p><i>Tempos aproximados sugeridos pela fonte:</i> reunir em 0:30-0:40, smokes em 0:45, molotov +1s, entrada +2s.</p></div>
+<div class="group"><h3 id="execucao-no-b">Execução no B</h3>
+<ul class="rows"><li><b>Squeeze B main + vents:</b> três no B main atrás das smokes de heaven e do lado CT, enquanto dois descem pelos vents para checkers e pinçam o âncora dos dois lados.</li><li><b>Rush rápido:</b> direto pelos B halls com onda de flash na entrada e smoke no heaven, antes de checkers e heaven estarem montados.</li><li><b>Versão padrão:</b> smoke no heaven, smoke no lado CT (hell e tree room), granada pela janela do sun room no site enquanto o grosso espera nos B halls, e a onda pelos vents em checkers quando o B main se compromete.</li></ul></div>
+<div class="group"><h3 id="defaults">Defaults</h3>
+<ul class="rows"><li>Dois para garage/mid, um para o A main pela parte externa do squeaky, dois para os B halls.</li><li><b>Garage take → mid split:</b> smoke na white box e flash do garage para tomar o meio, depois split para A (highway/connector) ou B (vents) conforme o CT reagir.</li><li>Cuidado com a chamada: “três no garage” e “três no outside A” são coisas diferentes. Garage leva ao meio; outside A só leva ao A.</li></ul></div>
+</div>
 </section>
 
 <section id="granadas-chave-conceito-sem-mira-exata" class="sec">
-  <div class="container">
-    <div class="sec__head"><h2>Granadas-chave (conceito; sem mira exata)</h2></div>
-    <table class="tbl tbl--wide">
-      <thead>
-        <tr>
-          <th scope="col">Lado</th>
-          <th scope="col">Tipo</th>
-          <th scope="col">Alvo</th>
-          <th scope="col">Para quê</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr><td>TR</td><td>Smoke</td><td>White Box</td><td>Apaga a AWP do CT no meio</td></tr>
-        <tr><td>TR</td><td>Smoke</td><td>Connector</td><td>Fecha a rotação pelo Z</td></tr>
-        <tr><td>TR</td><td>Smoke</td><td>Highway</td><td>Corta a rotação do meio na execução de A</td></tr>
-        <tr><td>TR</td><td>Smoke</td><td>Truck</td><td>Corta a rotação do CT spawn no A</td></tr>
-        <tr><td>TR</td><td>Smoke</td><td>Heaven</td><td>Obrigatória no B: sem ela, o B main é suicídio</td></tr>
-        <tr><td>TR</td><td>Smoke</td><td>Hell + Tree Room</td><td>Corta a rotação do CT no B</td></tr>
-        <tr><td>TR</td><td>Molotov</td><td>Quad</td><td>Desaloja o âncora do A</td></tr>
-        <tr><td>TR</td><td>Flash</td><td>Por cima do A main</td><td>Cega forklift e o fundo do site</td></tr>
-        <tr><td>TR</td><td>Flash</td><td>Entrada do B main</td><td>Abre o rush</td></tr>
-        <tr><td>TR</td><td>Granada</td><td>Janela do Sun Room</td><td>Utilidade direto no site do B</td></tr>
-        <tr><td>CT</td><td>Molotov</td><td>Saída do Squeaky</td><td>Compra tempo no A</td></tr>
-        <tr><td>CT</td><td>Smoke</td><td>Funda no A main</td><td>Atrasa a entrada</td></tr>
-        <tr><td>CT</td><td>Flash</td><td>De cima do heaven</td><td>Abridor padrão do retake de B</td></tr>
-      </tbody>
-    </table>
-  </div>
+<div class="container">
+<div class="sec__head"><h2>Granadas-chave (conceito; sem mira exata)</h2></div>
+<table class="tbl tbl--wide">
+<thead><tr>
+<th scope="col">Lado</th>
+<th scope="col">Tipo</th>
+<th scope="col">Alvo</th>
+<th scope="col">Para quê</th>
+</tr></thead><tbody>
+<tr><td>TR</td><td>Smoke</td><td>White Box</td><td>Apaga a AWP do CT no meio</td></tr>
+<tr><td>TR</td><td>Smoke</td><td>Connector</td><td>Fecha a rotação pelo Z</td></tr>
+<tr><td>TR</td><td>Smoke</td><td>Highway</td><td>Corta a rotação do meio na execução de A</td></tr>
+<tr><td>TR</td><td>Smoke</td><td>Truck</td><td>Corta a rotação do CT spawn no A</td></tr>
+<tr><td>TR</td><td>Smoke</td><td>Heaven</td><td>Obrigatória no B: sem ela, o B main é suicídio</td></tr>
+<tr><td>TR</td><td>Smoke</td><td>Hell + Tree Room</td><td>Corta a rotação do CT no B</td></tr>
+<tr><td>TR</td><td>Molotov</td><td>Quad</td><td>Desaloja o âncora do A</td></tr>
+<tr><td>TR</td><td>Flash</td><td>Por cima do A main</td><td>Cega forklift e o fundo do site</td></tr>
+<tr><td>TR</td><td>Flash</td><td>Entrada do B main</td><td>Abre o rush</td></tr>
+<tr><td>TR</td><td>Granada</td><td>Janela do Sun Room</td><td>Utilidade direto no site do B</td></tr>
+<tr><td>CT</td><td>Molotov</td><td>Saída do Squeaky</td><td>Compra tempo no A</td></tr>
+<tr><td>CT</td><td>Smoke</td><td>Funda no A main</td><td>Atrasa a entrada</td></tr>
+<tr><td>CT</td><td>Flash</td><td>De cima do heaven</td><td>Abridor padrão do retake de B</td></tr>
+</tbody></table>
+</div>
 </section>
 
 <section id="mudancas-do-remake-2026" class="sec sec--sheet">
-  <div class="container">
-    <div class="sec__head"><h2>Mudanças do remake (2026)</h2></div>
-    <table class="tbl tbl--wide">
-      <thead>
-        <tr>
-          <th scope="col">Data</th>
-          <th scope="col">O que mudou</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr><td>28/04/2026</td><td>"Return of Cache" adicionada ao CS2 (competitivo, casual, DM, retakes)</td></tr>
-        <tr><td>~29/04/2026</td><td>Partes da parede do meio do lado TR viraram janelas de vidro (wallbang mais eficaz); cano bloqueia o self-boost do lado esquerdo do B; self-boost para o shroud por cima da placa do squeaky removido; lâmpada ao lado do heaven no B removida; sem wallbang entre squeaky e quad pelo vidro (a AWP ainda passa pelo concreto abaixo)</td></tr>
-        <tr><td>29/04/2026</td><td>E-box do A e porta do checkers retrabalhados (fonte única)</td></tr>
-        <tr><td>14-15/05/2026</td><td>Buracos tapados, tipos de superfície corrigidos, grades em algumas janelas para bloquear tiro, ajustes de clipping</td></tr>
-        <tr><td>08/07/2026</td><td>Entrou na Active Duty (Premier Season 5), substituindo a Overpass. Mesma data: a Valve redesenhou alcance e dano da explosão da C4 em todos os mapas, posições de pós-plant que eram seguras na Cache antiga podem não ser mais</td></tr>
-        <tr><td>08/2026</td><td>Boost no outside A removido</td></tr>
-        <tr><td>09/09/2026</td><td>Wallbang no B corrigido e um spawn de CT faltante adicionado (fonte única)</td></tr>
-        <tr><td>22/09/2026</td><td>Correções de vãos e clipping em volta das portas azuis do meio</td></tr>
-      </tbody>
-    </table>
-  </div>
+<div class="container">
+<div class="sec__head"><h2>Mudanças do remake (2026)</h2></div>
+<table class="tbl tbl--wide">
+<thead><tr>
+<th scope="col">Data</th>
+<th scope="col">O que mudou</th>
+</tr></thead><tbody>
+<tr><td>28/04/2026</td><td>“Return of Cache” adicionada ao CS2 (competitivo, casual, DM, retakes)</td></tr>
+<tr><td>~29/04/2026</td><td>Partes da parede do meio do lado TR viraram janelas de vidro (wallbang mais eficaz); cano bloqueia o self-boost do lado esquerdo do B; self-boost para o shroud por cima da placa do squeaky removido; lâmpada ao lado do heaven no B removida; sem wallbang entre squeaky e quad pelo vidro (a AWP ainda passa pelo concreto abaixo)</td></tr>
+<tr><td>29/04/2026</td><td>E-box do A e porta do checkers retrabalhados (fonte única)</td></tr>
+<tr><td>14-15/05/2026</td><td>Buracos tapados, tipos de superfície corrigidos, grades em algumas janelas para bloquear tiro, ajustes de clipping</td></tr>
+<tr><td>08/07/2026</td><td>Entrou na Active Duty (Premier Season 5), substituindo a Overpass. Mesma data: a Valve redesenhou alcance e dano da explosão da C4 em todos os mapas: posições de pós-plant que eram seguras na Cache antiga podem não ser mais</td></tr>
+<tr><td>08/2026</td><td>Boost no outside A removido</td></tr>
+<tr><td>09/09/2026</td><td>Wallbang no B corrigido e um spawn de CT faltante adicionado (fonte única)</td></tr>
+<tr><td>22/09/2026</td><td>Correções de vãos e clipping em volta das portas azuis do meio</td></tr>
+</tbody></table>
+</div>
 </section>
 
 <section id="notas" class="sec">
-  <div class="container">
-    <div class="sec__head"><h2>Notas</h2></div>
-    <ul class="rows">
-      <li>Contagem de callouts: csdb 67 (43 oficiais + 24 da comunidade); skinsmonkey cobre 50.</li>
-      <li>As divergências marcadas são reais e numerosas. Como o mapa é novo, as fontes ainda não convergiram. <b>Recomendação: conferir os callouts marcados dentro do jogo antes de publicar.</b></li>
-      <li>Criadores: FMPONE e Volcano (uma fonte acrescenta penE). A Valve comprou os direitos em março de 2026.</li>
-    </ul>
-  </div>
+<div class="container">
+<div class="sec__head"><h2>Notas</h2></div>
+<ul class="rows"><li>Contagem de callouts: csdb 67 (43 oficiais + 24 da comunidade); skinsmonkey cobre 50.</li><li>As divergências marcadas com são reais e numerosas. Como o mapa é novo, as fontes ainda não convergiram. <b>Recomendação: conferir os callouts marcados dentro do jogo antes de publicar.</b></li><li>Criadores: FMPONE e Volcano (uma fonte acrescenta penE). A Valve comprou os direitos em março de 2026.</li></ul>
+</div>
 </section>
 
 </main>
 
 <footer class="colophon">
   <div class="container">
-    <p>Radar oficial do jogo, extraído dos arquivos. Fontes: csdb.gg/maps/cache, boostpirate.com/guides/cs2-cache-guide, skinsmonkey.com.</p>
-    <p>Mapa refeito. Lançado no CS2 em <b>28/04/2026</b> e entrou na Active Duty em <b>julho de 2026</b>, no lugar da Overpass. A Valve descreveu como "um clássico mapa de três pistas que recompensa estratégia e trabalho em equipe". O jogo muda: teste cada granada e cada posição antes de levar para a partida.</p>
+    <p>Radar oficial do jogo, extraído dos arquivos. csdb.gg/maps/cache, boostpirate.com/guides/cs2-cache-guide, skinsmonkey.com.</p>
+    <p>mapa refeito. Lançado no CS2 em **28/04/2026** e entrou na Active Duty em **julho de 2026**, no lugar da Overpass. A Valve descreveu como “um clássico mapa de três pistas que recompensa estratégia e trabalho em equipe”. O jogo muda: teste cada granada e cada posição antes de levar para a partida.</p>
   </div>
 </footer>
 

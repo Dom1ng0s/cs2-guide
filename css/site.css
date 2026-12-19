@@ -200,3 +200,7 @@ a:hover { text-decoration-thickness: 2px; }
   .mhero figure { flex-direction: column; }
   .nades { grid-template-columns: minmax(0, 1fr); }
 }
+
+/* a medida das tabelas longas de callout */
+.sec .group { max-width: 96ch; }
+.sides .group, .grid-tables .group { max-width: none; }

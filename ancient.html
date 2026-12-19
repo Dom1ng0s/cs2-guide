@@ -19,13 +19,13 @@
     <a class="slab__mark" href="index.html">Guia de CS2</a>
     <nav aria-label="Mapas">
       <ul class="slab__maps">
-        <li><a href="ancient.html">Ancient</a></li>
-        <li><a href="anubis.html">Anubis</a></li>
-        <li><a href="cache.html">Cache</a></li>
-        <li><a href="dust2.html">Dust II</a></li>
-        <li><a href="inferno.html">Inferno</a></li>
-        <li><a href="mirage.html">Mirage</a></li>
-        <li><a href="nuke.html">Nuke</a></li>
+<li><a href="ancient.html" aria-current="page">Ancient</a></li>
+<li><a href="anubis.html">Anubis</a></li>
+<li><a href="cache.html">Cache</a></li>
+<li><a href="dust2.html">Dust II</a></li>
+<li><a href="inferno.html">Inferno</a></li>
+<li><a href="mirage.html">Mirage</a></li>
+<li><a href="nuke.html">Nuke</a></li>
       </ul>
     </nav>
   </div>
@@ -37,227 +37,167 @@
   <div class="container">
     <div>
       <h1>Ancient</h1>
-      <p class="lead">A Ancient é compacta. O meio é pequeno e fica entre dois acessos aos bombs: o corredor do A Main/Long de um lado, e o complexo ramp/house que alimenta o B do outro. Cada gargalo (ramp, main, elbow) obriga o CT a gastar granada cedo, por isso o T-side vive de default lento e batida tardia.</p>
-      <p class="mhero__meta">ruínas astecas, um nível só, distâncias curtas, muitos pilares e portas. Pouca verticalidade.</p>
+      <p class="lead">A Ancient é compacta.</p>
+      <p>O meio é pequeno e fica entre dois acessos aos bombs: o corredor do A Main/Long de um lado, e o complexo ramp/house que alimenta o B do outro. Cada gargalo (ramp, main, elbow) obriga o CT a gastar granada cedo: por isso o T-side vive de default lento e batida tardia.</p>
+      <p class="mhero__meta">Ruínas astecas, um nível só, distâncias curtas, muitos pilares e portas. Pouca verticalidade.</p>
     </div>
-    <figure>
-      <span><img src="dados/mapas/de_ancient_radar_psd.png" width="1024" height="1024" alt="" fetchpriority="high"></span>
-    </figure>
+    <figure><span><img src="dados/mapas/de_ancient_radar_psd.png" width="1024" height="1024" alt="" fetchpriority="high"></span></figure>
   </div>
 </section>
 
 <nav class="jump" aria-label="Seções desta página">
   <div class="container">
     <ul>
-      <li><a href="#callouts">Callouts</a></li>
-      <li><a href="#leia-antes-da-partida">Leia antes da partida</a></li>
-      <li><a href="#setup-ct-padrao-2-1-2">Setup CT padrão</a></li>
-      <li><a href="#estrategias-tr">Estratégias TR</a></li>
-      <li><a href="#granadas-chave-conceito-sem-mira-exata">Granadas</a></li>
-      <li><a href="#notas">Notas</a></li>
+<li><a href="#callouts">Callouts</a></li>
+<li><a href="#leia-antes-da-partida">Leia antes da partida</a></li>
+<li><a href="#setup-ct-padrao-212">Setup CT padrão</a></li>
+<li><a href="#estrategias-tr">Estratégias TR</a></li>
+<li><a href="#granadas-chave-conceito-sem-mira-exata">Granadas-chave</a></li>
+<li><a href="#notas">Notas</a></li>
     </ul>
   </div>
 </nav>
 
 <section id="callouts" class="sec">
-  <div class="container">
-    <div class="sec__head"><h2>Callouts</h2></div>
-    <div class="grid-tables">
-      <div class="group">
-        <h3 id="lado-ct">Lado CT</h3>
-        <table class="tbl tbl--wide">
-        <thead><tr>
-        <th scope="col">Nome</th>
-        <th scope="col">O que é</th>
-        </tr></thead>
-        <tbody>
-        <tr><td>CT Spawn</td><td>Spawn CT ao norte; liga temple, CT lane, snipers nest e alley</td></tr>
-        <tr><td>Alley</td><td>Corredor do CT spawn para os back halls (e para o B)</td></tr>
-        <tr><td>Back Halls</td><td>Corredor entre alley e square, atrás do B</td></tr>
-        <tr><td>Temple</td><td>Passagem do CT spawn para o A, com hold longo sobre o main</td></tr>
-        <tr><td>CT Lane</td><td>Liga o CT spawn ao A. Uma das duas entradas rápidas do CT</td></tr>
-        <tr><td>Snipers Nest</td><td>Portas duplas com visão total do meio</td></tr>
-        <tr><td>Square</td><td>Estrutura grande entre back halls e B; dá duas rotas para dentro do B</td></tr>
-        </tbody>
-        </table>
-      </div>
-      <div class="group">
-        <h3 id="a-site">A site</h3>
-        <table class="tbl tbl--wide">
-        <thead><tr>
-        <th scope="col">Nome</th>
-        <th scope="col">O que é</th>
-        </tr></thead>
-        <tbody>
-        <tr><td>A Site</td><td>Região entre CT lane, short e big box</td></tr>
-        <tr><td>Triple Box</td><td>Três caixas no fundo do A. Plant seguro, âncora e cobertura de retake</td></tr>
-        <tr><td>Big Box</td><td>Caixa grande ao lado do A. Cobertura de entrada e proteção do plant</td></tr>
-        <tr><td>Single</td><td>Caixa mais estreita, perto do plat</td></tr>
-        <tr><td>Plat</td><td>Plataforma elevada no canto do A, olhando a zona de plant</td></tr>
-        <tr><td>Donut</td><td>Sala circular ao lado do A ligando em direção ao CT. Limpar ou smokar sempre</td></tr>
-        <tr><td>Boost</td><td>Ponto elevado à direita do long ao entrar pelo main</td></tr>
-        <tr><td>Short</td><td>Entrada do A vinda do meio, pelos tunnels</td></tr>
-        </tbody>
-        </table>
-      </div>
-      <div class="group">
-        <h3 id="a-main">A main</h3>
-        <table class="tbl tbl--wide">
-        <thead><tr>
-        <th scope="col">Nome</th>
-        <th scope="col">O que é</th>
-        </tr></thead>
-        <tbody>
-        <tr><td>Main Hall / A Main</td><td>O corredor em arco dos A halls até o site. Entrada principal do TR</td></tr>
-        <tr><td>Long</td><td>Trecho final do main, abrindo no A</td></tr>
-        <tr><td>A Halls</td><td>Corredor entre stairs e A main. Área de montagem e lurk do TR</td></tr>
-        <tr><td>Stairs</td><td>Degraus ligando split aos A halls</td></tr>
-        <tr><td>Outside</td><td>Chão aberto do lado TR entre o spawn e os corredores do A</td></tr>
-        </tbody>
-        </table>
-      </div>
-      <div class="group">
-        <h3 id="meio">Meio</h3>
-        <table class="tbl tbl--wide">
-        <thead><tr>
-        <th scope="col">Nome</th>
-        <th scope="col">O que é</th>
-        </tr></thead>
-        <tbody>
-        <tr><td>Mid</td><td>A área central entre elbow, doors e snipers nest. Hub de rotação</td></tr>
-        <tr><td>Top Mid</td><td>Escada e túnel ligando o meio às portas do snipers nest</td></tr>
-        <tr><td>Pit</td><td>Reentrância grande em frente aos tunnels. Cobertura para brigas e lurk</td></tr>
-        <tr><td>Tunnels</td><td>Passagem do meio para o short</td></tr>
-        <tr><td>Xbox</td><td>Par de caixas ao lado de heaven, no meio. Cobertura e boost</td></tr>
-        <tr><td>Elbow</td><td>Corredor em cotovelo ligando split ao meio. A porta do TR para o mid</td></tr>
-        <tr><td>Heaven</td><td>Ligação elevada entre T lower, lamp room e mid</td></tr>
-        <tr><td>Lamp Room</td><td>Sala iluminada ligando heaven a dark</td></tr>
-        <tr><td>Dark</td><td>Passagem escura entre lamp room e house</td></tr>
-        <tr><td>House</td><td>Estrutura ligando lamp room/dark ao B. Entrada estreita e difícil</td></tr>
-        <tr><td>Side Entrance</td><td>Entrada lateral do B vinda de house/dark</td></tr>
-        </tbody>
-        </table>
-      </div>
-      <div class="group">
-        <h3 id="b-site-e-lado-tr">B site e lado TR</h3>
-        <table class="tbl tbl--wide">
-        <thead><tr>
-        <th scope="col">Nome</th>
-        <th scope="col">O que é</th>
-        </tr></thead>
-        <tbody>
-        <tr><td>B Site</td><td>Região entre ramp, house e square</td></tr>
-        <tr><td>Pillar</td><td>Pilar de pedra e madeira no B. Cobertura central de âncora e pós-plant</td></tr>
-        <tr><td>Ramp</td><td>Rampa do T lower até o B. Entrada principal / rota de rush</td></tr>
-        <tr><td>T Lower</td><td>Região entre ramp e heaven, o ponto mais baixo entre os dois</td></tr>
-        <tr><td>T Side Upper</td><td>Terreno elevado do lado TR entre heaven e a pista da ramp</td></tr>
-        <tr><td>Doors</td><td>Portas duplas das ruins para o T lower</td></tr>
-        <tr><td>Ruins</td><td>Estruturas quebradas entre water e doors. Rota rápida para a ramp</td></tr>
-        <tr><td>T Spawn</td><td>Spawn TR ao sul; liga tunnel e split</td></tr>
-        <tr><td>Split</td><td>Cruzamento ligando o TR spawn a elbow e stairs</td></tr>
-        <tr><td>Tunnel</td><td>Passagem do TR spawn para o water (≠ "tunnels" do meio)</td></tr>
-        <tr><td>Water</td><td>Trecho de riacho entre tunnel e ruins</td></tr>
-        </tbody>
-        </table>
-      </div>
-    </div>
-    <p class="warn">Cuidado com <b>Tunnel</b> (TR spawn → water) e <b>Tunnels</b> (meio → short): nomes parecidos, lugares opostos.</p>
-  </div>
+<div class="container">
+<div class="sec__head"><h2>Callouts</h2></div>
+
+<div class="group"><h3 id="lado-ct">Lado CT</h3>
+<table class="tbl">
+<thead><tr>
+<th scope="col">Nome</th>
+<th scope="col">O que é</th>
+</tr></thead><tbody>
+<tr><td>CT Spawn</td><td>Spawn CT ao norte; liga temple, CT lane, snipers nest e alley</td></tr>
+<tr><td>Alley</td><td>Corredor do CT spawn para os back halls (e para o B)</td></tr>
+<tr><td>Back Halls</td><td>Corredor entre alley e square, atrás do B</td></tr>
+<tr><td>Temple</td><td>Passagem do CT spawn para o A, com hold longo sobre o main</td></tr>
+<tr><td>CT Lane</td><td>Liga o CT spawn ao A. Uma das duas entradas rápidas do CT</td></tr>
+<tr><td>Snipers Nest</td><td>Portas duplas com visão total do meio</td></tr>
+<tr><td>Square</td><td>Estrutura grande entre back halls e B; dá duas rotas para dentro do B</td></tr>
+</tbody></table></div>
+<div class="group"><h3 id="a-site">A site</h3>
+<table class="tbl">
+<thead><tr>
+<th scope="col">Nome</th>
+<th scope="col">O que é</th>
+</tr></thead><tbody>
+<tr><td>A Site</td><td>Região entre CT lane, short e big box</td></tr>
+<tr><td>Triple Box</td><td>Três caixas no fundo do A. Plant seguro, âncora e cobertura de retake</td></tr>
+<tr><td>Big Box</td><td>Caixa grande ao lado do A. Cobertura de entrada e proteção do plant</td></tr>
+<tr><td>Single</td><td>Caixa mais estreita, perto do plat</td></tr>
+<tr><td>Plat</td><td>Plataforma elevada no canto do A, olhando a zona de plant</td></tr>
+<tr><td>Donut</td><td>Sala circular ao lado do A ligando em direção ao CT. Limpar ou smokar sempre</td></tr>
+<tr><td>Boost</td><td>Ponto elevado à direita do long ao entrar pelo main</td></tr>
+<tr><td>Short</td><td>Entrada do A vinda do meio, pelos tunnels</td></tr>
+</tbody></table></div>
+<div class="group"><h3 id="a-main">A main</h3>
+<table class="tbl">
+<thead><tr>
+<th scope="col">Nome</th>
+<th scope="col">O que é</th>
+</tr></thead><tbody>
+<tr><td>Main Hall / A Main</td><td>O corredor em arco dos A halls até o site. Entrada principal do TR</td></tr>
+<tr><td>Long</td><td>Trecho final do main, abrindo no A</td></tr>
+<tr><td>A Halls</td><td>Corredor entre stairs e A main. Área de montagem e lurk do TR</td></tr>
+<tr><td>Stairs</td><td>Degraus ligando split aos A halls</td></tr>
+<tr><td>Outside</td><td>Chão aberto do lado TR entre o spawn e os corredores do A</td></tr>
+</tbody></table></div>
+<div class="group"><h3 id="meio">Meio</h3>
+<table class="tbl">
+<thead><tr>
+<th scope="col">Nome</th>
+<th scope="col">O que é</th>
+</tr></thead><tbody>
+<tr><td>Mid</td><td>A área central entre elbow, doors e snipers nest. Hub de rotação</td></tr>
+<tr><td>Top Mid</td><td>Escada e túnel ligando o meio às portas do snipers nest</td></tr>
+<tr><td>Pit</td><td>Reentrância grande em frente aos tunnels. Cobertura para brigas e lurk</td></tr>
+<tr><td>Tunnels</td><td>Passagem do meio para o short</td></tr>
+<tr><td>Xbox</td><td>Par de caixas ao lado de heaven, no meio. Cobertura e boost</td></tr>
+<tr><td>Elbow</td><td>Corredor em cotovelo ligando split ao meio. A porta do TR para o mid</td></tr>
+<tr><td>Heaven</td><td>Ligação elevada entre T lower, lamp room e mid</td></tr>
+<tr><td>Lamp Room</td><td>Sala iluminada ligando heaven a dark</td></tr>
+<tr><td>Dark</td><td>Passagem escura entre lamp room e house</td></tr>
+<tr><td>House</td><td>Estrutura ligando lamp room/dark ao B. Entrada estreita e difícil</td></tr>
+<tr><td>Side Entrance</td><td>Entrada lateral do B vinda de house/dark</td></tr>
+</tbody></table></div>
+<div class="group"><h3 id="b-site-e-lado-tr">B site e lado TR</h3>
+<table class="tbl">
+<thead><tr>
+<th scope="col">Nome</th>
+<th scope="col">O que é</th>
+</tr></thead><tbody>
+<tr><td>B Site</td><td>Região entre ramp, house e square</td></tr>
+<tr><td>Pillar</td><td>Pilar de pedra e madeira no B. Cobertura central de âncora e pós-plant</td></tr>
+<tr><td>Ramp</td><td>Rampa do T lower até o B. Entrada principal / rota de rush</td></tr>
+<tr><td>T Lower</td><td>Região entre ramp e heaven, o ponto mais baixo entre os dois</td></tr>
+<tr><td>T Side Upper</td><td>Terreno elevado do lado TR entre heaven e a pista da ramp</td></tr>
+<tr><td>Doors</td><td>Portas duplas das ruins para o T lower</td></tr>
+<tr><td>Ruins</td><td>Estruturas quebradas entre water e doors. Rota rápida para a ramp</td></tr>
+<tr><td>T Spawn</td><td>Spawn TR ao sul; liga tunnel e split</td></tr>
+<tr><td>Split</td><td>Cruzamento ligando o TR spawn a elbow e stairs</td></tr>
+<tr><td>Tunnel</td><td>Passagem do TR spawn para o water (≠ “tunnels” do meio)</td></tr>
+<tr><td>Water</td><td>Trecho de riacho entre tunnel e ruins</td></tr>
+</tbody></table>
+<p class="warn">Cuidado com <b>Tunnel</b> (TR spawn → water) e <b>Tunnels</b> (meio → short): nomes parecidos, lugares opostos.</p></div>
+</div>
 </section>
 
 <section id="leia-antes-da-partida" class="sec sec--sheet">
-  <div class="container">
-    <div class="sec__head"><h2>Leia antes da partida</h2></div>
-    <div class="sides">
-      <div class="group">
-        <h3 id="de-ct">De CT</h3>
-        <ul class="rows">
-        <li>Toda entrada tem de ser vista por duas armas ao mesmo tempo. No A, um longe no main (de temple ou das caixas) e um cobrindo short/donut.</li>
-        <li>O erro mais caro é perder o CT lane. Cortar o CT lane transforma uma batida rápida no B num 3 contra 2 a seu favor.</li>
-        <li>Molotov no topo da ramp, cedo, mais smoke nos back halls: isso sozinho mata a tomada rápida de B.</li>
-        <li>O meio pode ser segurado só com granada: molotov no elbow no tempo certo e smoke nos tunnels. Aí o quinto homem gira entre back halls e A.</li>
-        <li>Rotação cedo, no primeiro contato: A → B pela alley.</li>
-        <li>No retake, caia atrás de pillar e square e jogue o tempo. O CT é favorito no retake da Ancient.</li>
-        </ul>
-      </div>
-      <div class="group">
-        <h3 id="de-tr">De TR</h3>
-        <ul class="rows">
-        <li>Entrar no meio sem granada é o erro mais comum do lado TR. Smoke nas portas do snipers nest, molotov nas posições próximas, e saia com alguém pronto para trocar.</li>
-        <li>Ganhar o meio abre tunnels/short para o A e o acesso à metade do B.</li>
-        <li>Default: presença em elbow/split, um lurk na ramp, controle do A main sem se expor. Junte informação, drene granada do CT e bata tarde.</li>
-        <li>Limpe ou smoke o donut em toda batida no A. Sem exceção.</li>
-        <li>A smoke no CT lane e no temple é o que faz a execução de A existir.</li>
-        <li>No B, plante atrás do pillar.</li>
-        </ul>
-      </div>
-    </div>
-  </div>
+<div class="container">
+<div class="sec__head"><h2>Leia antes da partida</h2></div>
+
+<div class="sides"><div class="group"><h3 id="de-ct">De CT</h3>
+<ul class="rows"><li>Toda entrada tem de ser vista por duas armas ao mesmo tempo. No A, um longe no main (de temple ou das caixas) e um cobrindo short/donut.</li><li>O erro mais caro é perder o CT lane. Cortar o CT lane transforma uma batida rápida no B num 3 contra 2 a seu favor.</li><li>Molotov no topo da ramp, cedo, mais smoke nos back halls: isso sozinho mata a tomada rápida de B.</li><li>O meio pode ser segurado só com granada: molotov no elbow no tempo certo e smoke nos tunnels. Aí o quinto homem gira entre back halls e A.</li><li>Rotação cedo, no primeiro contato: A → B pela alley.</li><li>No retake, caia atrás de pillar e square e jogue o tempo. O CT é favorito no retake da Ancient.</li></ul></div>
+<div class="group"><h3 id="de-tr">De TR</h3>
+<ul class="rows"><li>Entrar no meio sem granada é o erro mais comum do lado TR. Smoke nas portas do snipers nest, molotov nas posições próximas, e saia com alguém pronto para trocar.</li><li>Ganhar o meio abre tunnels/short para o A e o acesso à metade do B.</li><li>Default: presença em elbow/split, um lurk na ramp, controle do A main sem se expor. Junte informação, drene granada do CT e bata tarde.</li><li>Limpe ou smoke o donut em toda batida no A. Sem exceção.</li><li>A smoke no CT lane e no temple é o que faz a execução de A existir.</li><li>No B, plante atrás do pillar.</li></ul></div></div>
+</div>
 </section>
 
-<section id="setup-ct-padrao-2-1-2" class="sec">
-  <div class="container">
-    <div class="sec__head"><h2>Setup CT padrão (2-1-2)</h2></div>
-    <ul class="rows">
-    <li><b>Dois no A:</b> um âncora (donut, plat ou triple box) e um segurando o main de longe, de temple ou das caixas do site.</li>
-    <li><b>Um no meio:</b> snipers nest ou a região xbox/heaven.</li>
-    <li><b>Dois no B:</b> square (segura a entrada da ramp sem ficar nela) e pillar.</li>
-    <li><b>Back halls</b> é a rota de apoio e rotação para o B; <b>CT lane</b> é o hub de rotação do A.</li>
-    </ul>
-  </div>
+<section id="setup-ct-padrao-212" class="sec">
+<div class="container">
+<div class="sec__head"><h2>Setup CT padrão (2-1-2)</h2></div>
+<ul class="rows"><li><b>Dois no A:</b> um âncora (donut, plat ou triple box) e um segurando o main de longe, de temple ou das caixas do site.</li><li><b>Um no meio:</b> snipers nest ou a região xbox/heaven.</li><li><b>Dois no B:</b> square (segura a entrada da ramp sem ficar nela) e pillar.</li><li><b>Back halls</b> é a rota de apoio e rotação para o B; <b>CT lane</b> é o hub de rotação do A.</li></ul>
+</div>
 </section>
 
 <section id="estrategias-tr" class="sec sec--well">
-  <div class="container">
-    <div class="sec__head"><h2>Estratégias TR</h2></div>
-    <ul class="rows">
-    <li><b>Default:</b> segurar elbow/split, um lurk na ramp, controle do A main. Bater nos últimos 30 segundos.</li>
-    <li><b>Execução tardia no A:</b> smoke em CT lane e temple, molotov no plat, flash em main e short, entrada pelas duas portas ao mesmo tempo.</li>
-    <li><b>Tomada de meio → split no A:</b> ganhar elbow/mid com smoke nas doors, depois dividir entre short e main simultaneamente. O short flanqueia quem segura de temple.</li>
-    <li><b>Rush rápido de ramp no B:</b> direto do spawn, smoke nos back halls, molotov nos cantos de âncora, flash subindo a ramp, plant atrás do pillar.</li>
-    <li><b>Split house + ramp no B:</b> dois por heaven/lamp room para o house enquanto três sobem a ramp.</li>
-    <li><b>Ordem de limpeza do A:</b> A main → triple box → big box → plat → donut → heaven.</li>
-    </ul>
-  </div>
+<div class="container">
+<div class="sec__head"><h2>Estratégias TR</h2></div>
+<ul class="rows"><li><b>Default:</b> segurar elbow/split, um lurk na ramp, controle do A main. Bater nos últimos 30 segundos.</li><li><b>Execução tardia no A:</b> smoke em CT lane e temple, molotov no plat, flash em main e short, entrada pelas duas portas ao mesmo tempo.</li><li><b>Tomada de meio → split no A:</b> ganhar elbow/mid com smoke nas doors, depois dividir entre short e main simultaneamente. O short flanqueia quem segura de temple.</li><li><b>Rush rápido de ramp no B:</b> direto do spawn: smoke nos back halls, molotov nos cantos de âncora, flash subindo a ramp, plant atrás do pillar.</li><li><b>Split house + ramp no B:</b> dois por heaven/lamp room para o house enquanto três sobem a ramp.</li><li><b>Ordem de limpeza do A:</b> A main → triple box → big box → plat → donut → heaven.</li></ul>
+</div>
 </section>
 
 <section id="granadas-chave-conceito-sem-mira-exata" class="sec">
-  <div class="container">
-    <div class="sec__head"><h2>Granadas-chave (conceito; sem mira exata)</h2></div>
-    <table class="tbl">
-    <thead><tr>
-    <th scope="col">Lado</th>
-    <th scope="col">Tipo</th>
-    <th scope="col">Alvo</th>
-    <th scope="col">Para quê</th>
-    </tr></thead>
-    <tbody>
-    <tr><td>TR</td><td>Smoke</td><td>CT Lane</td><td>Corta a rotação na execução de A</td></tr>
-    <tr><td>TR</td><td>Smoke</td><td>Temple</td><td>Apaga o hold longo sobre o main</td></tr>
-    <tr><td>TR</td><td>Smoke</td><td>Snipers Nest (doors)</td><td>Prepara a tomada do meio</td></tr>
-    <tr><td>TR</td><td>Smoke</td><td>Back Halls</td><td>Corta a rotação no rush de B</td></tr>
-    <tr><td>TR</td><td>Molotov</td><td>Plat</td><td>Tira o ângulo elevado do A</td></tr>
-    <tr><td>TR</td><td>Molotov</td><td>Triple / Big Box</td><td>Desaloja o âncora do A</td></tr>
-    <tr><td>TR</td><td>Flash</td><td>Main + Short</td><td>Entrada dupla no A</td></tr>
-    <tr><td>TR</td><td>Flash</td><td>Subindo a ramp</td><td>Entrada no B</td></tr>
-    <tr><td>CT</td><td>Molotov</td><td>Topo da Ramp</td><td>Apaga a tomada rápida do B</td></tr>
-    <tr><td>CT</td><td>Molotov</td><td>Elbow</td><td>Trava a saída do TR para o meio</td></tr>
-    <tr><td>CT</td><td>Smoke</td><td>Tunnels</td><td>Fecha o acesso meio → short</td></tr>
-    </tbody>
-    </table>
-  </div>
+<div class="container">
+<div class="sec__head"><h2>Granadas-chave (conceito; sem mira exata)</h2></div>
+<table class="tbl">
+<thead><tr>
+<th scope="col">Lado</th>
+<th scope="col">Tipo</th>
+<th scope="col">Alvo</th>
+<th scope="col">Para quê</th>
+</tr></thead><tbody>
+<tr><td>TR</td><td>Smoke</td><td>CT Lane</td><td>Corta a rotação na execução de A</td></tr>
+<tr><td>TR</td><td>Smoke</td><td>Temple</td><td>Apaga o hold longo sobre o main</td></tr>
+<tr><td>TR</td><td>Smoke</td><td>Snipers Nest (doors)</td><td>Prepara a tomada do meio</td></tr>
+<tr><td>TR</td><td>Smoke</td><td>Back Halls</td><td>Corta a rotação no rush de B</td></tr>
+<tr><td>TR</td><td>Molotov</td><td>Plat</td><td>Tira o ângulo elevado do A</td></tr>
+<tr><td>TR</td><td>Molotov</td><td>Triple / Big Box</td><td>Desaloja o âncora do A</td></tr>
+<tr><td>TR</td><td>Flash</td><td>Main + Short</td><td>Entrada dupla no A</td></tr>
+<tr><td>TR</td><td>Flash</td><td>Subindo a ramp</td><td>Entrada no B</td></tr>
+<tr><td>CT</td><td>Molotov</td><td>Topo da Ramp</td><td>Apaga a tomada rápida do B</td></tr>
+<tr><td>CT</td><td>Molotov</td><td>Elbow</td><td>Trava a saída do TR para o meio</td></tr>
+<tr><td>CT</td><td>Smoke</td><td>Tunnels</td><td>Fecha o acesso meio → short</td></tr>
+</tbody></table>
+</div>
 </section>
 
 <section id="notas" class="sec sec--sheet">
-  <div class="container">
-    <div class="sec__head"><h2>Notas</h2></div>
-    <ul class="rows">
-    <li>Contagem de callouts: csdb 45 (17 oficiais + 28 da comunidade), totalcsgo 39.</li>
-    <li><b>Donut</b> só aparece no csdb; o totalcsgo não lista. Conferir no jogo.</li>
-    <li>A posição exata de <b>Heaven</b> é descrita de formas diferentes pelas duas fontes.</li>
-    <li>Nenhuma mudança de geometria confirmada em 2025-2026 nas fontes lidas.</li>
-    </ul>
-  </div>
+<div class="container">
+<div class="sec__head"><h2>Notas</h2></div>
+<ul class="rows"><li>Contagem de callouts: csdb 45 (17 oficiais + 28 da comunidade), totalcsgo 39.</li><li><b>Donut</b> só aparece no csdb; o totalcsgo não lista. Conferir no jogo.</li><li>A posição exata de <b>Heaven</b> é descrita de formas diferentes pelas duas fontes.</li><li>Nenhuma mudança de geometria confirmada em 2025-2026 nas fontes lidas.</li></ul>
+</div>
 </section>
 
 </main>
@@ -265,7 +205,7 @@
 <footer class="colophon">
   <div class="container">
     <p>Radar oficial do jogo, extraído dos arquivos. csdb.gg/maps/ancient, totalcsgo.com/callouts/ancient.</p>
-    <p>O jogo muda: teste cada granada e cada posição antes de levar para a partida.</p>
+    <p> O jogo muda: teste cada granada e cada posição antes de levar para a partida.</p>
   </div>
 </footer>
 

@@ -165,9 +165,7 @@ def h_secao(s, surface, largo=False):
     o.append(h_blocos(s["blocos"], largo))
     subs = s["subs"]
     if subs:
-        if all(so_tabelas(x) for x in subs):
-            o.append('<div class="grid-tables">' + "\n".join(h_sub(x, True) for x in subs) + "</div>")
-        elif len(subs) == 2 and not any(so_tabelas(x) for x in subs):
+        if len(subs) == 2 and not any(so_tabelas(x) for x in subs):
             o.append('<div class="sides">' + "\n".join(h_sub(x) for x in subs) + "</div>")
         else:
             o.append("\n".join(h_sub(x, largo) for x in subs))

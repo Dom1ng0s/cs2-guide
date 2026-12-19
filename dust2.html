@@ -19,13 +19,13 @@
     <a class="slab__mark" href="index.html">Guia de CS2</a>
     <nav aria-label="Mapas">
       <ul class="slab__maps">
-        <li><a href="ancient.html">Ancient</a></li>
-        <li><a href="anubis.html">Anubis</a></li>
-        <li><a href="cache.html">Cache</a></li>
-        <li><a href="dust2.html">Dust II</a></li>
-        <li><a href="inferno.html">Inferno</a></li>
-        <li><a href="mirage.html">Mirage</a></li>
-        <li><a href="nuke.html">Nuke</a></li>
+<li><a href="ancient.html">Ancient</a></li>
+<li><a href="anubis.html">Anubis</a></li>
+<li><a href="cache.html">Cache</a></li>
+<li><a href="dust2.html" aria-current="page">Dust II</a></li>
+<li><a href="inferno.html">Inferno</a></li>
+<li><a href="mirage.html">Mirage</a></li>
+<li><a href="nuke.html">Nuke</a></li>
       </ul>
     </nav>
   </div>
@@ -37,230 +37,171 @@
   <div class="container">
     <div>
       <h1>Dust II</h1>
-      <p class="lead">A Dust II é o mapa mais honesto do pool: três pistas, poucas rotas escondidas, e o meio liga as duas. Quem ganha o meio ameaça o B pela porta e o A pelo catwalk ao mesmo tempo. O round quase sempre começa com um duelo de AWP na mid doors.</p>
-      <p class="mhero__meta">três pistas clássicas, pouca verticalidade, equilíbrio entre os lados. Depende menos de granada que Mirage ou Inferno.</p>
+      <p class="lead">A Dust II é o mapa mais honesto do pool: três pistas, poucas rotas escondidas, e o meio liga as duas.</p>
+      <p>Quem ganha o meio ameaça o B pela porta e o A pelo catwalk ao mesmo tempo. O round quase sempre começa com um duelo de AWP na mid doors.</p>
+      <p class="mhero__meta">Três pistas clássicas, pouca verticalidade, equilíbrio entre os lados. Depende menos de granada que Mirage ou Inferno.</p>
     </div>
-    <figure>
-      <span><img src="dados/mapas/de_dust2_radar_psd.png" width="1024" height="1024" alt="" fetchpriority="high"></span>
-    </figure>
+    <figure><span><img src="dados/mapas/de_dust2_radar_psd.png" width="1024" height="1024" alt="" fetchpriority="high"></span></figure>
   </div>
 </section>
 
 <nav class="jump" aria-label="Seções desta página">
   <div class="container">
     <ul>
-      <li><a href="#callouts">Callouts</a></li>
-      <li><a href="#leia-antes-da-partida">Leia antes da partida</a></li>
-      <li><a href="#setup-ct-padrao-2-1-2">Setup CT padrão</a></li>
-      <li><a href="#estrategias-tr">Estratégias TR</a></li>
-      <li><a href="#granadas-chave-conceito-sem-mira-exata">Granadas</a></li>
-      <li><a href="#pos-plant">Pós-plant</a></li>
-      <li><a href="#notas">Notas</a></li>
+<li><a href="#callouts">Callouts</a></li>
+<li><a href="#leia-antes-da-partida">Leia antes da partida</a></li>
+<li><a href="#setup-ct-padrao-212">Setup CT padrão</a></li>
+<li><a href="#estrategias-tr">Estratégias TR</a></li>
+<li><a href="#granadas-chave-conceito-sem-mira-exata">Granadas-chave</a></li>
+<li><a href="#pos-plant">Pós-plant</a></li>
+<li><a href="#notas">Notas</a></li>
     </ul>
   </div>
 </nav>
 
 <section id="callouts" class="sec">
-  <div class="container">
-    <div class="sec__head"><h2>Callouts</h2></div>
-    <div class="grid-tables">
-      <div class="group">
-        <h3 id="lado-a-long-short-site">Lado A (long, short, site)</h3>
-        <table class="tbl tbl--wide">
-        <thead><tr>
-        <th scope="col">Nome</th>
-        <th scope="col">O que é</th>
-        </tr></thead>
-        <tbody>
-        <tr><td>A Site</td><td>A plataforma elevada do bomb A</td></tr>
-        <tr><td>A Long</td><td>O corredor comprido das long doors até o A</td></tr>
-        <tr><td>A Ramp</td><td>Rampa do A Cross para cima da plataforma</td></tr>
-        <tr><td>Pit</td><td>Área rebaixada no fim do A Long, perto das portas. Hold de CT e pós-plant de TR</td></tr>
-        <tr><td>Side Pit (Side)</td><td>Chão entre o pit e as long doors. Ângulo baixo subindo o long</td></tr>
-        <tr><td>Pit Plat</td><td>Plataforma ao lado do pit, com ângulo elevado para o A</td></tr>
-        <tr><td>A Cross</td><td>Chão aberto entre o A Long e o site. Exposto ao site, ao CT e ao short</td></tr>
-        <tr><td>A Car</td><td>Carro no A Long perto do site. Cobre long e short, bom pós-plant</td></tr>
-        <tr><td>Long Corner</td><td>Canto do prédio mais perto das long doors</td></tr>
-        <tr><td>A Default</td><td>Borda da plataforma mais perto do A Long. Plant padrão</td></tr>
-        <tr><td>Goose</td><td>Canto fechado atrás da plataforma, com o grafite do ganso</td></tr>
-        <tr><td>Barrels</td><td>Barris atrás do A, ao lado do goose</td></tr>
-        <tr><td>Elevator</td><td>Canto da plataforma mais perto do CT spawn. Off-angle e boost de retake</td></tr>
-        <tr><td>A Ninja</td><td>Buraco atrás das caixas do lado do short, para defuse ninja</td></tr>
-        <tr><td>Short Boost</td><td>Caçambas fora do CT spawn, usadas para subir ao A Short</td></tr>
-        <tr><td>Extended A / Under A</td><td>Extensão baixa do site em direção ao CT spawn, rota de reentrada</td></tr>
-        <tr><td>Outside Long</td><td>Área aberta entre o TR spawn e as long doors</td></tr>
-        <tr><td>Long Doors</td><td>As portas duplas. A primeira briga do long</td></tr>
-        <tr><td>Blue</td><td>Contêiner azul em frente às long doors. Cobertura e boost do TR</td></tr>
-        </tbody>
-        </table>
-      </div>
-      <div class="group">
-        <h3 id="meio">Meio</h3>
-        <table class="tbl tbl--wide">
-        <thead><tr>
-        <th scope="col">Nome</th>
-        <th scope="col">O que é</th>
-        </tr></thead>
-        <tbody>
-        <tr><td>Mid</td><td>O corredor central, do top of mid até a mid doors</td></tr>
-        <tr><td>Top of Mid</td><td>Boca do meio do lado TR, perto das caixas do suicide</td></tr>
-        <tr><td>Suicide</td><td>A descida do TR spawn para o meio, de frente para a mid doors</td></tr>
-        <tr><td>Mid Doors</td><td>As portas no meio do corredor. O duelo de AWP do começo do round</td></tr>
-        <tr><td>Close Mid Doors</td><td>Canto logo atrás da mid doors, lado CT. Apelidado "Hiko"</td></tr>
-        <tr><td>Right Side Mid</td><td>Reentrância à direita do meio, olhando da mid doors para o TR</td></tr>
-        <tr><td>Palm</td><td>A palmeira perto do topo do meio, junto ao catwalk. Referência</td></tr>
-        <tr><td>Xbox</td><td>A caixa do meio, usada para subir ao catwalk e ao A Short</td></tr>
-        <tr><td>Catwalk</td><td>Passarela do topo do meio até as short stairs</td></tr>
-        <tr><td>A Short</td><td>A subida elevada do meio para o A</td></tr>
-        <tr><td>Short Stairs</td><td>A escada no fim do A Short, sem cobertura</td></tr>
-        <tr><td>CT Mid</td><td>Área entre mid doors, B doors e CT spawn</td></tr>
-        </tbody>
-        </table>
-      </div>
-      <div class="group">
-        <h3 id="lado-b-tuneis-site">Lado B (túneis, site)</h3>
-        <table class="tbl tbl--wide">
-        <thead><tr>
-        <th scope="col">Nome</th>
-        <th scope="col">O que é</th>
-        </tr></thead>
-        <tbody>
-        <tr><td>T Ramp</td><td>Rampa do TR spawn para o outside tunnels</td></tr>
-        <tr><td>Outside Tunnels</td><td>Área aberta entre a T ramp e a entrada dos upper tunnels</td></tr>
-        <tr><td>Upper Tunnels</td><td>Túnel principal do TR até o B, terminando no gargalo</td></tr>
-        <tr><td>Lower Tunnels</td><td>Túnel inferior, liga a área dos túneis ao meio</td></tr>
-        <tr><td>Tunnel Stairs</td><td>Escada que liga upper e lower tunnels</td></tr>
-        <tr><td>T Plat</td><td>Plataforma elevada ao lado do TR spawn, olha os túneis</td></tr>
-        <tr><td>B Site</td><td>O bomb B, fechado</td></tr>
-        <tr><td>B Default</td><td>Plant padrão do B, perto das caixas da frente, abaixo da window</td></tr>
-        <tr><td>Close</td><td>Canto imediato à esquerda saindo do túnel</td></tr>
-        <tr><td>B Car</td><td>Carro do B, à direita de quem sai do túnel</td></tr>
-        <tr><td>B Closet</td><td>Nicho ao lado do carro, na borda do site</td></tr>
-        <tr><td>Fence</td><td>Trecho de cerca com esconderijo no fundo</td></tr>
-        <tr><td>B Plat</td><td>Plataforma elevada perto da zona de plant, do lado oposto ao túnel</td></tr>
-        <tr><td>Back Plat</td><td>Ponta mais funda da B Plat</td></tr>
-        <tr><td>Big Box</td><td>Caixa grande do B, cobertura de retake e pós-plant</td></tr>
-        <tr><td>Double Stack</td><td>Duas caixas empilhadas no meio do site</td></tr>
-        <tr><td>B Back Site</td><td>Fundo do B atrás das caixas</td></tr>
-        <tr><td>B Doors</td><td>Portas duplas do CT Mid para o B</td></tr>
-        <tr><td>B Boxes</td><td>Caixas entre o CT Mid e as B doors</td></tr>
-        <tr><td>B Window</td><td>Buraco na parede olhando o B. Posição de apoio e retake</td></tr>
-        <tr><td>Scaffolding</td><td>Andaime do lado de fora do B, escalável</td></tr>
-        <tr><td>CT Spawn</td><td>Spawn CT, atrás do A; rotação por CT Mid e A Ramp</td></tr>
-        </tbody>
-        </table>
-      </div>
-    </div>
-    <p class="warn">Divergência nas fontes: <b>Xbox</b> (meio junto ao catwalk ou meio junto às portas), <b>B Window</b> (buraco visto do CT Mid ou buraco na parede do site), <b>Pit</b> e <b>Side Pit</b> (posições trocadas entre as duas fontes), <b>B Car / B Closet</b> (qual é qual).</p>
-  </div>
+<div class="container">
+<div class="sec__head"><h2>Callouts</h2></div>
+
+<div class="group"><h3 id="lado-a-long-short-site">Lado A (long, short, site)</h3>
+<table class="tbl">
+<thead><tr>
+<th scope="col">Nome</th>
+<th scope="col">O que é</th>
+</tr></thead><tbody>
+<tr><td>A Site</td><td>A plataforma elevada do bomb A</td></tr>
+<tr><td>A Long</td><td>O corredor comprido das long doors até o A</td></tr>
+<tr><td>A Ramp</td><td>Rampa do A Cross para cima da plataforma</td></tr>
+<tr><td>Pit</td><td>Área rebaixada no fim do A Long, perto das portas. Hold de CT e pós-plant de TR</td></tr>
+<tr><td>Side Pit (Side)</td><td>Chão entre o pit e as long doors. Ângulo baixo subindo o long</td></tr>
+<tr><td>Pit Plat</td><td>Plataforma ao lado do pit, com ângulo elevado para o A</td></tr>
+<tr><td>A Cross</td><td>Chão aberto entre o A Long e o site. Exposto ao site, ao CT e ao short</td></tr>
+<tr><td>A Car</td><td>Carro no A Long perto do site. Cobre long e short, bom pós-plant</td></tr>
+<tr><td>Long Corner</td><td>Canto do prédio mais perto das long doors</td></tr>
+<tr><td>A Default</td><td>Borda da plataforma mais perto do A Long. Plant padrão</td></tr>
+<tr><td>Goose</td><td>Canto fechado atrás da plataforma, com o grafite do ganso</td></tr>
+<tr><td>Barrels</td><td>Barris atrás do A, ao lado do goose</td></tr>
+<tr><td>Elevator</td><td>Canto da plataforma mais perto do CT spawn. Off-angle e boost de retake</td></tr>
+<tr><td>A Ninja</td><td>Buraco atrás das caixas do lado do short, para defuse ninja</td></tr>
+<tr><td>Short Boost</td><td>Caçambas fora do CT spawn, usadas para subir ao A Short</td></tr>
+<tr><td>Extended A / Under A</td><td>Extensão baixa do site em direção ao CT spawn, rota de reentrada</td></tr>
+<tr><td>Outside Long</td><td>Área aberta entre o TR spawn e as long doors</td></tr>
+<tr><td>Long Doors</td><td>As portas duplas. A primeira briga do long</td></tr>
+<tr><td>Blue</td><td>Contêiner azul em frente às long doors. Cobertura e boost do TR</td></tr>
+</tbody></table></div>
+<div class="group"><h3 id="meio">Meio</h3>
+<table class="tbl">
+<thead><tr>
+<th scope="col">Nome</th>
+<th scope="col">O que é</th>
+</tr></thead><tbody>
+<tr><td>Mid</td><td>O corredor central, do top of mid até a mid doors</td></tr>
+<tr><td>Top of Mid</td><td>Boca do meio do lado TR, perto das caixas do suicide</td></tr>
+<tr><td>Suicide</td><td>A descida do TR spawn para o meio, de frente para a mid doors</td></tr>
+<tr><td>Mid Doors</td><td>As portas no meio do corredor. O duelo de AWP do começo do round</td></tr>
+<tr><td>Close Mid Doors</td><td>Canto logo atrás da mid doors, lado CT. Apelidado “Hiko”</td></tr>
+<tr><td>Right Side Mid</td><td>Reentrância à direita do meio, olhando da mid doors para o TR</td></tr>
+<tr><td>Palm</td><td>A palmeira perto do topo do meio, junto ao catwalk. Referência</td></tr>
+<tr><td>Xbox</td><td>A caixa do meio, usada para subir ao catwalk e ao A Short</td></tr>
+<tr><td>Catwalk</td><td>Passarela do topo do meio até as short stairs</td></tr>
+<tr><td>A Short</td><td>A subida elevada do meio para o A</td></tr>
+<tr><td>Short Stairs</td><td>A escada no fim do A Short, sem cobertura</td></tr>
+<tr><td>CT Mid</td><td>Área entre mid doors, B doors e CT spawn</td></tr>
+</tbody></table></div>
+<div class="group"><h3 id="lado-b-tuneis-site">Lado B (túneis, site)</h3>
+<table class="tbl">
+<thead><tr>
+<th scope="col">Nome</th>
+<th scope="col">O que é</th>
+</tr></thead><tbody>
+<tr><td>T Ramp</td><td>Rampa do TR spawn para o outside tunnels</td></tr>
+<tr><td>Outside Tunnels</td><td>Área aberta entre a T ramp e a entrada dos upper tunnels</td></tr>
+<tr><td>Upper Tunnels</td><td>Túnel principal do TR até o B, terminando no gargalo</td></tr>
+<tr><td>Lower Tunnels</td><td>Túnel inferior, liga a área dos túneis ao meio</td></tr>
+<tr><td>Tunnel Stairs</td><td>Escada que liga upper e lower tunnels</td></tr>
+<tr><td>T Plat</td><td>Plataforma elevada ao lado do TR spawn, olha os túneis</td></tr>
+<tr><td>B Site</td><td>O bomb B, fechado</td></tr>
+<tr><td>B Default</td><td>Plant padrão do B, perto das caixas da frente, abaixo da window</td></tr>
+<tr><td>Close</td><td>Canto imediato à esquerda saindo do túnel</td></tr>
+<tr><td>B Car</td><td>Carro do B, à direita de quem sai do túnel</td></tr>
+<tr><td>B Closet</td><td>Nicho ao lado do carro, na borda do site</td></tr>
+<tr><td>Fence</td><td>Trecho de cerca com esconderijo no fundo</td></tr>
+<tr><td>B Plat</td><td>Plataforma elevada perto da zona de plant, do lado oposto ao túnel</td></tr>
+<tr><td>Back Plat</td><td>Ponta mais funda da B Plat</td></tr>
+<tr><td>Big Box</td><td>Caixa grande do B, cobertura de retake e pós-plant</td></tr>
+<tr><td>Double Stack</td><td>Duas caixas empilhadas no meio do site</td></tr>
+<tr><td>B Back Site</td><td>Fundo do B atrás das caixas</td></tr>
+<tr><td>B Doors</td><td>Portas duplas do CT Mid para o B</td></tr>
+<tr><td>B Boxes</td><td>Caixas entre o CT Mid e as B doors</td></tr>
+<tr><td>B Window</td><td>Buraco na parede olhando o B. Posição de apoio e retake</td></tr>
+<tr><td>Scaffolding</td><td>Andaime do lado de fora do B, escalável</td></tr>
+<tr><td>CT Spawn</td><td>Spawn CT, atrás do A; rotação por CT Mid e A Ramp</td></tr>
+</tbody></table>
+<p class="warn">Divergência nas fontes: <b>Xbox</b> (meio junto ao catwalk ou meio junto às portas), <b>B Window</b> (buraco visto do CT Mid ou buraco na parede do site), <b>Pit</b> e <b>Side Pit</b> (posições trocadas entre as duas fontes), <b>B Car / B Closet</b> (qual é qual).</p></div>
+</div>
 </section>
 
 <section id="leia-antes-da-partida" class="sec sec--sheet">
-  <div class="container">
-    <div class="sec__head"><h2>Leia antes da partida</h2></div>
-    <div class="sides">
-      <div class="group">
-        <h3 id="de-ct">De CT</h3>
-        <ul class="rows">
-        <li>Nunca perca long e short no mesmo round. Se o long cair, o short tem de estar em casa.</li>
-        <li>A AWP do meio dita o ritmo. Segurar a fresta da mid doors tira a informação do TR e ameaça o suicide.</li>
-        <li>No long: ou abre agressivo na porta com flash para pegar um pick cedo, ou joga passivo no pit/corner. Decida antes do round, não no meio.</li>
-        <li>No B: uma smoke na saída do túnel quebra o rush. Guarde-a.</li>
-        <li>Retake de B vem de window e doors, com flash por cima da parede.</li>
-        <li>O cross do CT spawn para o A é visto do long. Smoke ou espere.</li>
-        </ul>
-      </div>
-      <div class="group">
-        <h3 id="de-tr">De TR</h3>
-        <ul class="rows">
-        <li>O meio é a chave. Smoke na mid doors é a primeira granada do mapa.</li>
-        <li>Para subir o short, smoke no xbox. Sem ela, você sobe exposto a tudo.</li>
-        <li>Flash nas long doors antes de alguém sair. Sempre.</li>
-        <li>No rush B, as flashes por cima da saída do túnel valem mais que o número de jogadores.</li>
-        <li>Ganhou o meio? Decida rápido: catwalk para o A ou doors para o B. Parar no meio entrega a vantagem.</li>
-        <li>Smoke no cross do CT durante a batida no A: é ela que impede a rotação.</li>
-        </ul>
-      </div>
-    </div>
-  </div>
+<div class="container">
+<div class="sec__head"><h2>Leia antes da partida</h2></div>
+
+<div class="sides"><div class="group"><h3 id="de-ct">De CT</h3>
+<ul class="rows"><li>Nunca perca long e short no mesmo round. Se o long cair, o short tem de estar em casa.</li><li>A AWP do meio dita o ritmo. Segurar a fresta da mid doors tira a informação do TR e ameaça o suicide.</li><li>No long: ou abre agressivo na porta com flash para pegar um pick cedo, ou joga passivo no pit/corner. Decida antes do round, não no meio.</li><li>No B: uma smoke na saída do túnel quebra o rush. Guarde-a.</li><li>Retake de B vem de window e doors, com flash por cima da parede.</li><li>O cross do CT spawn para o A é visto do long. Smoke ou espere.</li></ul></div>
+<div class="group"><h3 id="de-tr">De TR</h3>
+<ul class="rows"><li>O meio é a chave. Smoke na mid doors é a primeira granada do mapa.</li><li>Para subir o short, smoke no xbox. Sem ela, você sobe exposto a tudo.</li><li>Flash nas long doors antes de alguém sair. Sempre.</li><li>No rush B, as flashes por cima da saída do túnel valem mais que o número de jogadores.</li><li>Ganhou o meio? Decida rápido: catwalk para o A ou doors para o B. Parar no meio entrega a vantagem.</li><li>Smoke no cross do CT durante a batida no A: é ela que impede a rotação.</li></ul></div></div>
+</div>
 </section>
 
-<section id="setup-ct-padrao-2-1-2" class="sec">
-  <div class="container">
-    <div class="sec__head"><h2>Setup CT padrão (2-1-2)</h2></div>
-    <ul class="rows">
-    <li><b>A (2):</b> um no long (long corner, pit ou A car/goose) e um no short/goose.</li>
-    <li><b>Mid (1):</b> normalmente a AWP, na mid doors ou no CT Mid.</li>
-    <li><b>B (2):</b> um em window/doors, um no site ou na back plat.</li>
-    <li><b>Pontos de AWP comuns:</b> CT no A Long, CT na mid doors, CT nas B doors; do lado TR, outside long.</li>
-    </ul>
-  </div>
+<section id="setup-ct-padrao-212" class="sec">
+<div class="container">
+<div class="sec__head"><h2>Setup CT padrão (2-1-2)</h2></div>
+<ul class="rows"><li><b>A (2):</b> um no long (long corner, pit ou A car/goose) e um no short/goose.</li><li><b>Mid (1):</b> normalmente a AWP, na mid doors ou no CT Mid.</li><li><b>B (2):</b> um em window/doors, um no site ou na back plat.</li><li><b>Pontos de AWP comuns:</b> CT no A Long, CT na mid doors, CT nas B doors; do lado TR, outside long.</li></ul>
+</div>
 </section>
 
 <section id="estrategias-tr" class="sec sec--well">
-  <div class="container">
-    <div class="sec__head"><h2>Estratégias TR</h2></div>
-    <ul class="rows">
-    <li><b>Default:</b> dois no long, um ou dois nos túneis, um olhando o meio. A informação do jogador do meio escolhe o site.</li>
-    <li><b>Tomada de long → A:</b> flash pelas long doors, limpar corner e pit com alguém pronto para trocar, tomar pit e car, smoke no cross do CT e bater no A com um jogador atravessando o catwalk ao mesmo tempo. Pós-plant de pit/car.</li>
-    <li><b>Flood nos túneis (B):</b> cinco nos upper tunnels, smoke na window e flashes empilhadas por cima da saída. Plant rápido e setup em plat, car e de volta no túnel.</li>
-    <li><b>Split mid → B:</b> tomar o meio, smokar window e doors do CT Mid, e apertar o B por doors e túneis ao mesmo tempo. É a versão mais difícil e mais forte.</li>
-    <li><b>Tomada de short/catwalk:</b> um atravessa o short enquanto outro grupo bate no long. Em pistol e eco, o rush pelo short é comum.</li>
-    <li><b>Lock duplo de AWP no meio:</b> duas AWPs segurando suicide e top mid no começo do round.</li>
-    </ul>
-    <div class="group">
-      <h3 id="ordem-de-limpeza">Ordem de limpeza</h3>
-      <ul class="rows">
-      <li><b>A:</b> long corner → pit → A car → A default → goose → A ninja → A short.</li>
-      <li><b>B:</b> close → B car → big box → double stack → B window → B doors.</li>
-      </ul>
-    </div>
-  </div>
+<div class="container">
+<div class="sec__head"><h2>Estratégias TR</h2></div>
+<ul class="rows"><li><b>Default:</b> dois no long, um ou dois nos túneis, um olhando o meio. A informação do jogador do meio escolhe o site.</li><li><b>Tomada de long → A:</b> flash pelas long doors, limpar corner e pit com alguém pronto para trocar, tomar pit e car, smoke no cross do CT e bater no A com um jogador atravessando o catwalk ao mesmo tempo. Pós-plant de pit/car.</li><li><b>Flood nos túneis (B):</b> cinco nos upper tunnels, smoke na window e flashes empilhadas por cima da saída. Plant rápido e setup em plat, car e de volta no túnel.</li><li><b>Split mid → B:</b> tomar o meio, smokar window e doors do CT Mid, e apertar o B por doors e túneis ao mesmo tempo. É a versão mais difícil e mais forte.</li><li><b>Tomada de short/catwalk:</b> um atravessa o short enquanto outro grupo bate no long. Em pistol e eco, o rush pelo short é comum.</li><li><b>Lock duplo de AWP no meio:</b> duas AWPs segurando suicide e top mid no começo do round.</li></ul>
+<div class="group"><h3 id="ordem-de-limpeza">Ordem de limpeza</h3>
+<ul class="rows"><li><b>A:</b> long corner → pit → A car → A default → goose → A ninja → A short.</li><li><b>B:</b> close → B car → big box → double stack → B window → B doors.</li></ul></div>
+</div>
 </section>
 
 <section id="granadas-chave-conceito-sem-mira-exata" class="sec">
-  <div class="container">
-    <div class="sec__head"><h2>Granadas-chave (conceito; sem mira exata)</h2></div>
-    <table class="tbl">
-    <thead><tr>
-    <th scope="col">Lado</th>
-    <th scope="col">Tipo</th>
-    <th scope="col">Alvo</th>
-    <th scope="col">Para quê</th>
-    </tr></thead>
-    <tbody>
-    <tr><td>TR</td><td>Smoke</td><td>Mid Doors</td><td>Apaga a AWP do CT. A granada mais importante do mapa</td></tr>
-    <tr><td>TR</td><td>Smoke</td><td>Xbox</td><td>Libera a subida pelo catwalk/A Short</td></tr>
-    <tr><td>TR</td><td>Smoke</td><td>CT Cross</td><td>Bloqueia a rotação do spawn durante a batida no A</td></tr>
-    <tr><td>TR</td><td>Smoke</td><td>B Window / B Doors</td><td>Corta a rotação do CT no rush de B</td></tr>
-    <tr><td>TR</td><td>Flash</td><td>Long Doors</td><td>Antes de qualquer um sair</td></tr>
-    <tr><td>TR</td><td>Flash</td><td>Saída dos túneis</td><td>Torna a entrada no B possível</td></tr>
-    <tr><td>CT</td><td>Smoke</td><td>Saída dos túneis</td><td>Quebra o rush de B</td></tr>
-    <tr><td>CT</td><td>Flash</td><td>Por cima da parede da window</td><td>Abre o retake de B</td></tr>
-    </tbody>
-    </table>
-  </div>
+<div class="container">
+<div class="sec__head"><h2>Granadas-chave (conceito; sem mira exata)</h2></div>
+<table class="tbl">
+<thead><tr>
+<th scope="col">Lado</th>
+<th scope="col">Tipo</th>
+<th scope="col">Alvo</th>
+<th scope="col">Para quê</th>
+</tr></thead><tbody>
+<tr><td>TR</td><td>Smoke</td><td>Mid Doors</td><td>Apaga a AWP do CT. A granada mais importante do mapa</td></tr>
+<tr><td>TR</td><td>Smoke</td><td>Xbox</td><td>Libera a subida pelo catwalk/A Short</td></tr>
+<tr><td>TR</td><td>Smoke</td><td>CT Cross</td><td>Bloqueia a rotação do spawn durante a batida no A</td></tr>
+<tr><td>TR</td><td>Smoke</td><td>B Window / B Doors</td><td>Corta a rotação do CT no rush de B</td></tr>
+<tr><td>TR</td><td>Flash</td><td>Long Doors</td><td>Antes de qualquer um sair</td></tr>
+<tr><td>TR</td><td>Flash</td><td>Saída dos túneis</td><td>Torna a entrada no B possível</td></tr>
+<tr><td>CT</td><td>Smoke</td><td>Saída dos túneis</td><td>Quebra o rush de B</td></tr>
+<tr><td>CT</td><td>Flash</td><td>Por cima da parede da window</td><td>Abre o retake de B</td></tr>
+</tbody></table>
+</div>
 </section>
 
 <section id="pos-plant" class="sec sec--sheet">
-  <div class="container">
-    <div class="sec__head"><h2>Pós-plant</h2></div>
-    <ul class="rows">
-    <li><b>A:</b> plant default (segurado de pit, goose e long corner) ou plant no goose (segurado de pit, long corner e A car).</li>
-    <li><b>B:</b> plant default (segurado de close, big box e back plat) ou atrás do carro (segurado de close, big box e upper tunnels).</li>
-    </ul>
-  </div>
+<div class="container">
+<div class="sec__head"><h2>Pós-plant</h2></div>
+<ul class="rows"><li><b>A:</b> plant default (segurado de pit, goose e long corner) ou plant no goose (segurado de pit, long corner e A car).</li><li><b>B:</b> plant default (segurado de close, big box e back plat) ou atrás do carro (segurado de close, big box e upper tunnels).</li></ul>
+</div>
 </section>
 
 <section id="notas" class="sec">
-  <div class="container">
-    <div class="sec__head"><h2>Notas</h2></div>
-    <ul class="rows">
-    <li>Contagem de callouts: csdb 56, totalcsgo 51.</li>
-    <li>Equilíbrio: csdb diz levemente TR-sided; totalcsgo diz equilibrado.</li>
-    <li>Várias divergências de posição entre as duas fontes estão marcadas com acima, vale conferir no jogo antes de publicar.</li>
-    </ul>
-  </div>
+<div class="container">
+<div class="sec__head"><h2>Notas</h2></div>
+<ul class="rows"><li>Contagem de callouts: csdb 56, totalcsgo 51.</li><li>Equilíbrio: csdb diz levemente TR-sided; totalcsgo diz equilibrado.</li><li>Várias divergências de posição entre as duas fontes estão marcadas com acima: vale conferir no jogo antes de publicar.</li></ul>
+</div>
 </section>
 
 </main>
@@ -268,10 +209,9 @@
 <footer class="colophon">
   <div class="container">
     <p>Radar oficial do jogo, extraído dos arquivos. csdb.gg/maps/dust2, totalcsgo.com/callouts/dust2.</p>
-    <p>O jogo muda: teste cada granada e cada posição antes de levar para a partida.</p>
+    <p> O jogo muda: teste cada granada e cada posição antes de levar para a partida.</p>
   </div>
 </footer>
 
 </body>
 </html>
-

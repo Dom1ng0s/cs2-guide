@@ -109,7 +109,7 @@ Superfícies em ciclo, pela posição: 1 nada, 2 `sec--sheet`, 3 nada, 4 `sec--w
 
 Uma seção com `###` dentro:
 
-- **todos os `###` são tabelas** (é o caso de Callouts) → embrulhe tudo em `<div class="grid-tables">`, cada `###` vira `<div class="group"><h3 id="SLUG">Título</h3><table class="tbl tbl--wide">…</table></div>`
+- **todos os `###` são tabelas** (é o caso de Callouts) → cada um vira `<div class="group"><h3 id="SLUG">Título</h3><table class="tbl tbl--wide">…</table></div>`, um embaixo do outro, sem embrulho
 - **exatamente dois `###`, ambos listas** (é o caso de "Leia antes da partida", De CT e De TR) → `<div class="sides">` com dois `<div class="group">`
 - **qualquer outro caso** → os `<div class="group">` um atrás do outro, sem embrulho
 
