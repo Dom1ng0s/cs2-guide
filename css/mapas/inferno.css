@@ -1,0 +1,140 @@
+/* Hallmark · tema de mapa: Inferno · genre: editorial · atmosfera: vila de pedra no fim da tarde
+ * paleta: terracota do telhado, tijolo aparente, reboco calcário, oliveira, hera, ferro forjado
+ * assinatura: um ladrilho de hera de 44px que desce da borda das seções claras
+ * Dono deste arquivo: o subagente do mapa inferno. Mais ninguém escreve aqui.
+ * Carregado depois de css/site.css, só na página inferno.html.
+ * Todo efeito vale apenas dentro de .m-inferno, que está no <body> dessa página. */
+
+/* Os valores crus moram num bloco de tokens, como manda o linter da obra.
+ * Nenhum deles pinta nada sozinho: só o bloco .m-inferno abaixo os aplica, e
+ * este arquivo nunca é carregado por outra página. Os nomes são todos --inf-*,
+ * ninguém mais na obra lê esses nomes. */
+html:root {
+  --inf-paper: oklch(84% 0.015 48);
+  --inf-terracotta: oklch(58% 0.145 42);
+  --inf-roof: oklch(51% 0.140 38);
+  --inf-brick: oklch(36% 0.110 33);
+  --inf-stone: oklch(88% 0.014 78);
+  --inf-olive: oklch(45% 0.070 128);
+  --inf-ivy: oklch(41% 0.075 142);
+  --inf-ivy-2: oklch(52% 0.082 132);
+  --inf-iron: oklch(31% 0.014 55);
+  --inf-sheet: oklch(93% 0.018 48);
+  --inf-rule: oklch(71% 0.018 70);
+}
+
+.m-inferno {
+  background-color: var(--inf-paper);
+  /* as três do esqueleto, relidas em barro */
+  --key: var(--inf-roof);
+  --key-deep: var(--inf-brick);
+  --sheet: var(--inf-sheet);
+
+  /* fios: pedra calcária e ferro, no lugar do cinza azulado do resto da obra */
+  --color-rule: var(--inf-rule);
+  --color-rule-2: var(--inf-iron);
+
+  /* lavagens, todas derivadas dos tokens acima */
+  --inf-sun: color-mix(in oklab, var(--inf-terracotta) 26%, transparent);
+  --inf-wash: color-mix(in oklab, var(--inf-roof) 9%, transparent);
+  --inf-row: color-mix(in oklab, var(--inf-stone) 60%, transparent);
+  --inf-plaster: color-mix(in oklab, var(--inf-stone) 44%, transparent);
+  --inf-vine: color-mix(in oklab, var(--inf-olive) 72%, transparent);
+  --inf-ledge: color-mix(in oklab, var(--inf-stone) 50%, transparent);
+}
+
+/* ---------------------------------------------------------------
+   a hera
+   Quatro folhas e um ramo num ladrilho de 44px que se repete só na
+   horizontal. Desce da borda superior de cada seção clara e sobe da
+   borda inferior do herói, como hera que toma um muro.
+   --------------------------------------------------------------- */
+.m-inferno .sec--sheet {
+  background-color: var(--color-sheet);
+  background-image:
+    radial-gradient(4.5px 3px at 8px 5px, var(--inf-ivy) 0 96%, transparent 100%),
+    radial-gradient(4px 2.5px at 19px 13px, var(--inf-ivy-2) 0 96%, transparent 100%),
+    radial-gradient(4.5px 3px at 30px 5px, var(--inf-ivy-2) 0 96%, transparent 100%),
+    radial-gradient(4px 2.5px at 41px 13px, var(--inf-ivy) 0 96%, transparent 100%),
+    linear-gradient(to bottom, transparent 8px, var(--inf-vine) 8px 9px, transparent 9px);
+  background-size: 44px 18px;
+  background-repeat: repeat-x;
+  background-position: top left;
+}
+
+/* no herói a hera pende da borda de baixo, e a tarde entra pela direita */
+.m-inferno .mhero {
+  background-color: var(--sheet);
+  background-image:
+    radial-gradient(4.5px 3px at 8px 13px, var(--inf-ivy) 0 96%, transparent 100%),
+    radial-gradient(4px 2.5px at 19px 5px, var(--inf-ivy-2) 0 96%, transparent 100%),
+    radial-gradient(4.5px 3px at 30px 13px, var(--inf-ivy-2) 0 96%, transparent 100%),
+    radial-gradient(4px 2.5px at 41px 5px, var(--inf-ivy) 0 96%, transparent 100%),
+    linear-gradient(to bottom, transparent 9px, var(--inf-vine) 9px 10px, transparent 10px),
+    radial-gradient(130% 95% at 88% 0%, var(--inf-sun) 0%, transparent 62%),
+    linear-gradient(to bottom, transparent 55%, var(--inf-wash) 100%);
+  background-size: 44px 18px, 44px 18px, 44px 18px, 44px 18px, 44px 18px, auto, auto;
+  background-repeat: repeat-x, repeat-x, repeat-x, repeat-x, repeat-x, no-repeat, no-repeat;
+  background-position: bottom left, bottom left, bottom left, bottom left, bottom left, top right, top left;
+}
+
+/* o radar pousa numa pedra, em vez de flutuar no vazio */
+.m-inferno .mhero figure > span {
+  background-color: var(--inf-ledge);
+  box-shadow: 0 0 0 1px var(--color-rule);
+}
+
+/* ---------------------------------------------------------------
+   reboco
+   --------------------------------------------------------------- */
+.m-inferno .sec--well {
+  background-color: var(--color-paper-2);
+  background-image:
+    repeating-linear-gradient(104deg, var(--inf-plaster) 0 1px, transparent 1px 7px),
+    linear-gradient(to bottom, var(--inf-wash) 0%, transparent 220px);
+}
+
+/* o índice de seções, fechado por um fio de oliveira */
+.m-inferno .jump {
+  border-bottom-color: var(--inf-olive);
+}
+
+/* ---------------------------------------------------------------
+   as tabelas, com cara de pedra assentada: linha sim, linha não,
+   num tom de calcário quente. Nenhuma borda nova, só o assentamento.
+   --------------------------------------------------------------- */
+.m-inferno .tbl tbody tr:nth-child(even) td {
+  background-color: var(--inf-row);
+}
+.m-inferno .tbl th,
+.m-inferno .tbl tbody tr > td:first-child {
+  color: var(--inf-brick);
+}
+
+/* nas listas de conselho, a primeira linha é a verga de pedra da porta */
+.m-inferno .rows li:first-child {
+  border-top-color: var(--inf-roof);
+}
+
+/* ---------------------------------------------------------------
+   ferro forjado
+   O aviso e a linha de dados do herói fecham com fio duplo: grade
+   italiana tem sempre dois ferros, nunca um. É também o que a Inferno
+   é — duas artérias estreitas, nenhum meio aberto.
+   --------------------------------------------------------------- */
+.m-inferno .warn {
+  border-left-style: double;
+  border-left-width: 4px;
+  border-left-color: var(--inf-iron);
+}
+.m-inferno .mhero__meta {
+  border-top-style: double;
+  border-top-width: 3px;
+  border-top-color: var(--inf-roof);
+  color: var(--inf-brick);
+}
+
+/* o rodapé, na mesma pedra */
+.m-inferno .colophon {
+  border-top-color: var(--inf-olive);
+}

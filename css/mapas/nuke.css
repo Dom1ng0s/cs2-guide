@@ -1,0 +1,107 @@
+/* Hallmark · shape: Catalogue · genre: editorial · theme: Nuke, a usina (deal 2/3, seed nuke-aco-concreto·2026-12-19·r0) · job: listen · draw: cadcc5
+ * hero: a laje de concreto polido · nav: slab com brilho de chapa · imagery: os dois radares, cima em gelo e baixo em grafite
+ * signature: o fio das seções é uma faixa de chapa escovada; a fita de advertência só no .warn
+ * axes: mid/grotesk-sans/steel-blue · posture: restrained · contrast: pass · fold: pass · v2.0.0 */
+
+/* Nuke: usina nuclear. Azul de aço, prata, branco gelo, concreto, chapa, sinalização.
+ * Dono deste arquivo: o subagente do mapa nuke. Mais ninguém escreve aqui.
+ * Carregado depois de css/site.css, só na página nuke.html.
+ * Tudo aqui vale apenas dentro de .m-nuke, que está no <body> dessa página.
+ */
+
+/* As cores cruas moram num bloco de token, como o sloplint exige (porta 48); o
+ * tema todo é ligado dentro de .m-nuke, logo abaixo. Este arquivo só é carregado
+ * por nuke.html, e todo nome aqui começa por --n-, então nada vaza para outro mapa. */
+:root {
+  --nuk-paper: oklch(84% 0.010 238);
+  --n-key: oklch(50% 0.055 248);           /* aço: barra do menu, fio das seções, topo de cartão */
+  --n-key-deep: oklch(34% 0.050 250);      /* aço escuro: link, foco, título de bloco */
+  --n-sheet: oklch(94.5% 0.009 238);       /* branco gelo da sala de controle */
+  --n-ice: oklch(97% 0.007 235);           /* o brilho em cima da chapa */
+  --n-plate: oklch(89% 0.010 243);         /* chapa de aço */
+  --n-concrete: oklch(80.5% 0.011 245);    /* concreto do piso */
+  --n-seam: oklch(64% 0.014 246);          /* junta de concreto: 3:1 sobre o gelo, mais firme que o fio padrão */
+  --n-graphite: oklch(30% 0.016 248);      /* grafite: o fio forte, o andar de baixo */
+  --n-clear: oklch(94.5% 0.009 238 / 0);   /* o vazio entre duas linhas de textura */
+  --n-film: oklch(50% 0.055 248 / 0.06);   /* véu de aço sobre fundo claro */
+  --n-sheen: oklch(80% 0.020 240 / 0.14);  /* o reflexo na chapa escura */
+  --n-hazard: oklch(78% 0.150 92);         /* advertência: existe um bloco só para ela */
+  --n-hazard-ink: oklch(34% 0.045 92);
+}
+
+.m-nuke {
+  background-color: var(--nuk-paper);
+  /* as três cores base, agora frias: a Nuke é o único mapa que não esquenta */
+  --key: var(--n-key);
+  --key-deep: var(--n-key-deep);
+  --sheet: var(--n-sheet);
+}
+
+/* a barra do topo ganha o reflexo de uma chapa pintada */
+.m-nuke .slab {
+  background-image: linear-gradient(to bottom, var(--n-sheen) 0, var(--n-clear) 44%);
+}
+
+/* o herói é uma laje: gelo em cima, concreto embaixo, com as juntas à mostra */
+.m-nuke .mhero {
+  background-image:
+    repeating-linear-gradient(to bottom, var(--n-film) 0 1px, var(--n-clear) 1px 72px),
+    linear-gradient(to bottom, var(--n-ice) 0, var(--sheet) 46%, var(--n-concrete) 100%);
+}
+.m-nuke .mhero h1 { letter-spacing: -0.025em; text-wrap: balance; }
+.m-nuke .mhero__meta { color: var(--n-graphite); }
+
+/* os dois radares: o de cima emoldurado em gelo, o de baixo em grafite.
+   A Nuke é vertical, e os dois andares não têm a mesma luz. */
+.m-nuke .mhero figure > span:first-child img {
+  box-shadow: 0 0 0 1px var(--n-seam), 0 0 0 4px var(--n-ice);
+}
+.m-nuke .mhero figure > span:last-child img {
+  box-shadow: 0 0 0 1px var(--n-graphite), 0 0 0 4px var(--n-plate);
+}
+.m-nuke .mhero figure > span:first-child figcaption { color: var(--key-deep); }
+.m-nuke .mhero figure > span:last-child figcaption { color: var(--n-graphite); }
+
+/* o índice de seções, pendurado numa junta */
+.m-nuke .jump { border-bottom-color: var(--n-seam); }
+
+/* o fio grosso acima das seções vira uma faixa de chapa escovada */
+.m-nuke .sec--sheet {
+  background-color: var(--n-ice);
+  background-image: repeating-linear-gradient(90deg, var(--n-film) 0 1px, var(--n-clear) 1px 96px);
+  border-image: linear-gradient(90deg, var(--key-deep) 0, var(--n-seam) 16%, var(--key) 44%, var(--n-graphite) 100%) 1;
+}
+
+/* a seção funda é o piso de grade, visto de longe */
+.m-nuke .sec--well {
+  background-color: var(--n-concrete);
+  background-image: repeating-linear-gradient(135deg, var(--n-film) 0 2px, var(--n-clear) 2px 14px);
+}
+
+/* os títulos de bloco são placa de sinalização, não prosa */
+.m-nuke .sec h3 { color: var(--key-deep); letter-spacing: -0.005em; }
+
+/* as tabelas com cara de planilha técnica: cabeçalho gravado, linhas alternadas */
+.m-nuke .tbl th {
+  color: var(--key-deep);
+  font-weight: 500;
+}
+.m-nuke .tbl td { border-top-color: var(--n-seam); }
+.m-nuke .tbl tbody tr:nth-child(even) td { background-color: var(--n-film); }
+
+/* as listas de conselho: junta fina entre os itens, chapa em cima */
+.m-nuke .rows li { border-top-color: var(--n-seam); }
+.m-nuke .rows li:first-child { border-top-color: var(--key); }
+
+/* o único lugar onde o amarelo aparece: a fita de advertência */
+.m-nuke .warn {
+  border-left-color: var(--n-clear);
+  background-image: repeating-linear-gradient(135deg, var(--n-hazard) 0 4px, var(--n-hazard-ink) 4px 8px);
+  background-repeat: no-repeat;
+  background-size: 3px 100%;
+  background-position: left top;
+  color: var(--n-graphite);
+}
+
+/* o rodapé fecha na mesma junta */
+.m-nuke .colophon { border-top-color: var(--n-seam); }

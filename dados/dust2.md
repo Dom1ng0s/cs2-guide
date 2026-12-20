@@ -137,5 +137,5 @@ A Dust II é o mapa mais honesto do pool: três pistas, poucas rotas escondidas,
 
 - Contagem de callouts: csdb 56, totalcsgo 51.
 - Equilíbrio: csdb diz levemente TR-sided; totalcsgo diz equilibrado.
-- Várias divergências de posição entre as duas fontes estão marcadas com ⚠️ acima — vale conferir no jogo antes de publicar.
+- Várias divergências de posição entre as duas fontes estão apontadas nos avisos acima — vale conferir no jogo antes de publicar.
 - As calls estão em português, do jeito que se fala em pug e campeonato brasileiro. O nome em inglês vem entre parênteses, porque é o que você vê em guia, demo e transmissão. Alguns ficaram em inglês de propósito, como banana, pit, xbox e catwalk: ninguém traduz esses. Nome de lugar varia de grupo para grupo; combine com o seu time antes da partida.

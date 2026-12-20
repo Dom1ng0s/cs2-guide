@@ -1,0 +1,118 @@
+/* Hallmark · shape: Catalogue · genre: editorial · theme: Almanac (by request, o Egito da Anubis) · job: listen · draw: an1b15
+ * hero: Index · nav: slab · footer: colophon block · imagery: the official game radar, product · signature: the canal band, a water gradient under every section rule
+ * axes: mid/grotesk-sans/chromatic-lapis-sand · posture: restrained · contrast: pass · fold: pass · v1.0.0 */
+
+/* Anubis: Egito. Areia clara, azul lápis-lazúli, água do canal, papiro, ouro
+ * Dono deste arquivo: o subagente do mapa anubis. Mais ninguém escreve aqui.
+ * Carregado depois de css/site.css, só na página anubis.html.
+ * Tudo aqui vale apenas dentro de .m-anubis, que está no <body> dessa página.
+ */
+
+/* A paleta crua. Mora num :root porque o sloplint só aceita valor literal em
+ * bloco de token, e este arquivo só é carregado por anubis.html: os nomes são
+ * prefixados --anu-* e não alcançam nenhum outro mapa. Toda cor aplicada
+ * abaixo passa por um destes tokens; nenhum valor solto no meio de regra. */
+:root {
+  --anu-paper: oklch(84% 0.014 92);
+  /* a pedra e a tinta */
+  --anu-lapis: oklch(42% 0.115 248);
+  --anu-lapis-deep: oklch(30% 0.092 248);
+  --anu-bronze: oklch(46% 0.085 80);
+
+  /* a agua do canal: verde-azulada, mais clara do que a tinta */
+  --anu-water: oklch(56% 0.100 200);
+  --anu-water-deep: oklch(44% 0.090 200);
+  --anu-water-pale: oklch(88% 0.045 200);
+
+  /* fio de areia: a divisoria discreta, mais quente que a do esqueleto */
+  --anu-rule: oklch(68% 0.022 92);
+
+  /* a areia: o papel do mapa, quente e quase branco */
+  --anu-sand: oklch(94% 0.018 92);
+  --anu-sand-2: oklch(95.5% 0.013 92);
+
+  /* veus: so aparecem em gradiente, nunca sob texto corrido */
+  --anu-veil-water: oklch(56% 0.100 200 / 0.14);
+  --anu-veil-lapis: oklch(42% 0.115 248 / 0.10);
+  --anu-veil-reed: oklch(45% 0.040 92 / 0.055);
+  --anu-veil-clear: oklch(94% 0.018 92 / 0);
+}
+
+/* os tres do esqueleto, reescritos pelo tema */
+.m-anubis {
+  background-color: var(--anu-paper);
+  --key: var(--anu-lapis);
+  --key-deep: var(--anu-lapis-deep);
+  --sheet: var(--anu-sand);
+}
+
+/* o herói: areia pálida com a luz da água entrando por baixo, à esquerda */
+.m-anubis .mhero {
+  background-image:
+    radial-gradient(120% 80% at 8% 112%, var(--anu-veil-water), var(--anu-veil-clear) 62%),
+    radial-gradient(90% 70% at 96% -10%, var(--anu-veil-lapis), var(--anu-veil-clear) 58%);
+}
+
+/* o fio sob a abertura vira o próprio canal: pedra, depois água */
+.m-anubis .mhero__meta {
+  border-top-color: var(--anu-lapis);
+  background-image: linear-gradient(90deg, var(--anu-water-pale), var(--anu-water) 38%, var(--anu-lapis) 74%, var(--anu-water-pale));
+  background-repeat: no-repeat;
+  background-size: 100% 3px;
+  background-position: 0 0;
+}
+
+/* o índice de seções: a Anubis tem mais rotas do que o CT tem gente.
+   A borda de baixo é uma trança de trechos desiguais, cortada pela água. */
+.m-anubis .jump {
+  border-bottom-color: var(--anu-rule);
+  background-image: linear-gradient(90deg,
+    var(--anu-lapis) 0 7%, var(--anu-veil-clear) 7% 9%,
+    var(--anu-water) 9% 14%, var(--anu-veil-clear) 14% 17%,
+    var(--anu-lapis) 17% 31%, var(--anu-veil-clear) 31% 33%,
+    var(--anu-water) 33% 52%, var(--anu-veil-clear) 52% 55%,
+    var(--anu-lapis) 55% 64%, var(--anu-veil-clear) 64% 67%,
+    var(--anu-water) 67% 76%, var(--anu-veil-clear) 76% 79%,
+    var(--anu-lapis) 79% 100%);
+  background-repeat: no-repeat;
+  background-size: 100% 2px;
+  background-position: 0 100%;
+}
+
+/* a água atravessa toda seção marcada: fio de pedra, e logo abaixo o canal */
+.m-anubis .sec--sheet {
+  background-color: var(--anu-sand-2);
+  border-top-color: var(--anu-lapis);
+  background-image: linear-gradient(90deg, var(--anu-water-pale), var(--anu-water) 30%, var(--anu-lapis) 58%, var(--anu-water) 78%, var(--anu-water-pale));
+  background-repeat: no-repeat;
+  background-size: 100% 4px;
+  background-position: 0 0;
+}
+
+/* o poço: trama de papiro, dois fios cruzados, quase invisível */
+.m-anubis .sec--well {
+  background-image:
+    repeating-linear-gradient(90deg, var(--anu-veil-reed) 0 1px, var(--anu-veil-clear) 1px 7px),
+    repeating-linear-gradient(0deg, var(--anu-veil-reed) 0 1px, var(--anu-veil-clear) 1px 11px);
+}
+
+/* cabeçalho de tabela: a linha d'água sob os rótulos */
+.m-anubis .tbl th {
+  color: var(--anu-lapis-deep);
+  border-bottom-color: var(--anu-water-deep);
+}
+
+/* o aviso: o único bronze da página */
+.m-anubis .warn {
+  border-left-color: var(--anu-bronze);
+}
+
+/* o rodapé fecha num fio de areia, não no cinza do esqueleto */
+.m-anubis .colophon {
+  border-top-color: var(--anu-rule);
+}
+
+.m-anubis ::selection {
+  background: var(--anu-water-pale);
+  color: var(--color-ink);
+}

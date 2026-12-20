@@ -189,6 +189,6 @@ Smoke em white box e connector para atravessar. Use garage e red para olhar o me
 ## Notas
 
 - Contagem de callouts: csdb 67 (43 oficiais + 24 da comunidade); skinsmonkey cobre 50.
-- As divergências marcadas com ⚠️ são reais e numerosas. Como o mapa é novo, as fontes ainda não convergiram. **Recomendação: conferir os callouts marcados dentro do jogo antes de publicar.**
+- As divergências apontadas nos avisos acima são reais e numerosas. Como o mapa é novo, as fontes ainda não convergiram. **Recomendação: conferir os callouts marcados dentro do jogo antes de publicar.**
 - Criadores: FMPONE e Volcano (uma fonte acrescenta penE). A Valve comprou os direitos em março de 2026.
 - As calls estão em português, do jeito que se fala em pug e campeonato brasileiro. O nome em inglês vem entre parênteses, porque é o que você vê em guia, demo e transmissão. Alguns ficaram em inglês de propósito, como banana, pit, xbox e catwalk: ninguém traduz esses. Nome de lugar varia de grupo para grupo; combine com o seu time antes da partida.

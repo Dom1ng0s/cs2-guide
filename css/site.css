@@ -6,13 +6,13 @@
 @import url("./base.css");
 
 :root {
-  --m-mirage: oklch(47% 0.12 255); --s-mirage: oklch(93% 0.014 255);
-  --m-ancient: oklch(47% 0.10 165); --s-ancient: oklch(93% 0.014 165);
-  --m-anubis: oklch(50% 0.11 205); --s-anubis: oklch(93% 0.014 205);
-  --m-cache: oklch(48% 0.09 130); --s-cache: oklch(93% 0.013 130);
-  --m-dust2: oklch(55% 0.11 70); --s-dust2: oklch(93.5% 0.016 70);
-  --m-inferno: oklch(50% 0.13 35); --s-inferno: oklch(93% 0.015 35);
-  --m-nuke: oklch(53% 0.11 100); --s-nuke: oklch(93% 0.015 100);
+  --m-mirage: oklch(47% 0.12 255); --s-mirage: oklch(91% 0.010 72);
+  --m-ancient: oklch(43% 0.088 166); --s-ancient: oklch(90% 0.020 165);
+  --m-anubis: oklch(48% 0.095 200); --s-anubis: oklch(94% 0.018 92);
+  --m-cache: oklch(45% 0.055 142); --s-cache: oklch(91.5% 0.013 142);
+  --m-dust2: oklch(50% 0.12 68); --s-dust2: oklch(91.5% 0.032 76);
+  --m-inferno: oklch(51% 0.14 38); --s-inferno: oklch(93% 0.018 48);
+  --m-nuke: oklch(50% 0.055 248); --s-nuke: oklch(94.5% 0.009 238);
   --d-mirage: oklch(33% 0.10 255); --d-ancient: oklch(33% 0.08 165); --d-anubis: oklch(34% 0.09 205);
   --d-cache: oklch(33% 0.07 130); --d-dust2: oklch(36% 0.08 70); --d-inferno: oklch(34% 0.10 35); --d-nuke: oklch(35% 0.08 100);
 }

@@ -1,0 +1,115 @@
+/* Hallmark · map theme: Ancient · genre: editorial · axes: mid/grotesk-sans/jade-and-bronze
+ * Ancient: selva asteca. Verde-jade, bronze, pedra entalhada, musgo, glifo gravado.
+ * Dono deste arquivo: o subagente do mapa ancient. Mais ninguém escreve aqui.
+ * Carregado depois de css/site.css, só na página ancient.html.
+ * Tudo aqui vale apenas dentro de .m-ancient, que está no <body> dessa página.
+ *
+ * A leitura: a Ancient é fechada. Pedra úmida, sombra, e ouro só onde a luz
+ * entra. O herói recebe essa luz vinda de cima à direita; quanto mais fundo
+ * desce a página, mais sombreada ela fica, até a seção das estratégias TR,
+ * que é o cômodo escuro de onde sai a batida tardia.
+ *
+ * Nenhum valor de cor é literal: tudo sai dos tokens que já existem em
+ * tokens.css e site.css, misturado em oklab. O jade vem de --m-ancient, o
+ * bronze nasce do encontro entre o âmbar da Dust II e o oliva da Nuke.
+ */
+
+.m-ancient {
+  background-color: var(--anc-paper);
+  /* a pedra: jade úmido, mais fundo e menos saturado que o verde do catálogo */
+  --anc-jade: color-mix(in oklab, var(--m-ancient) 88%, var(--color-ink));
+  --anc-jade-deep: color-mix(in oklab, var(--d-ancient) 88%, var(--color-ink));
+  --anc-moss: color-mix(in oklab, var(--m-ancient) 70%, var(--color-ink));
+
+  /* dois bronzes, porque um só não serve nos dois fundos:
+     --anc-gold é claro e só aparece sobre a barra preta do topo;
+     --anc-gold-deep é escuro e é o único que encosta em papel, em fio e barra. */
+  --anc-gold-base: color-mix(in oklab, var(--m-dust2) 50%, var(--m-nuke));
+  --anc-gold: color-mix(in oklab, var(--anc-gold-base) 65%, var(--color-paper));
+  --anc-gold-deep: color-mix(in oklab, var(--anc-gold-base) 78%, var(--color-ink));
+
+  /* a folha do herói: jade lavado, um degrau mais escuro que o padrão */
+  --anc-sheet: color-mix(in oklab, var(--s-ancient) 93%, var(--m-ancient));
+  /* o cômodo fundo, onde a página escurece */
+  --anc-well: color-mix(in oklab, var(--color-paper-2) 92%, var(--m-ancient));
+  --anc-paper: color-mix(in oklab, var(--color-paper) 93%, var(--m-ancient));
+  /* o apagado, escurecido para o musgo não comer o texto */
+  --anc-muted: color-mix(in oklab, var(--anc-moss) 80%, var(--color-ink));
+
+  /* lavagens: luz que entra, sombra que fica, musgo que mancha */
+  --anc-light: color-mix(in oklab, var(--anc-gold) 26%, transparent);
+  --anc-shade: color-mix(in oklab, var(--anc-moss) 16%, transparent);
+  --anc-damp: color-mix(in oklab, var(--anc-moss) 9%, transparent);
+
+  /* os dentes do friso de glifo */
+  --anc-glyph: color-mix(in oklab, var(--anc-jade) 72%, transparent);
+  --anc-glyph-2: color-mix(in oklab, var(--anc-gold-deep) 58%, transparent);
+
+  --key: var(--anc-jade);
+  --key-deep: var(--anc-jade-deep);
+  --sheet: var(--anc-sheet);
+  --color-rule: color-mix(in oklab, var(--anc-moss) 32%, var(--color-rule));
+}
+
+/* compacta: a letra fecha um pouco, como o mapa */
+.m-ancient h1,
+.m-ancient h2 { letter-spacing: -0.032em; text-wrap: balance; }
+
+/* a barra preta do topo ganha o único bronze claro da página: um fio de luz
+   sobre os 4px de jade que o site.css já põe ali. */
+.m-ancient .slab { box-shadow: inset 0 -5px 0 0 var(--anc-gold); }
+.m-ancient .slab__mark { letter-spacing: 0.01em; }
+
+/* o herói: pedra molhada com a luz entrando de cima à direita */
+.m-ancient .mhero {
+  background-color: var(--anc-sheet);
+  background-image:
+    radial-gradient(130% 95% at 80% -14%, var(--anc-light) 0%, transparent 60%),
+    linear-gradient(188deg, transparent 38%, var(--anc-shade) 100%);
+}
+/* o fio mais importante da página é este, e por isso é de bronze */
+.m-ancient .mhero__meta { border-top-color: var(--anc-gold-deep); }
+.m-ancient .mhero figcaption,
+.m-ancient .mhero__floor { color: var(--anc-jade-deep); }
+
+/* o índice de seções: hairline de bronze no lugar do cinza */
+.m-ancient .jump { border-bottom-color: var(--anc-gold-deep); }
+
+/* O friso de glifo. Dois pentes de dentes desencontrados, puro gradiente:
+   o alto em jade, o baixo em bronze, pendurados na barra de topo da seção.
+   É o ornamento da página, e aparece só aqui, nas duas seções sobre a folha. */
+.m-ancient .sec--sheet {
+  background-color: var(--anc-sheet);
+  background-image:
+    repeating-linear-gradient(90deg, var(--anc-glyph) 0 4px, transparent 4px 16px),
+    repeating-linear-gradient(90deg, transparent 0 8px, var(--anc-glyph-2) 8px 12px, transparent 12px 16px),
+    linear-gradient(180deg, var(--anc-damp) 0%, transparent 220px);
+  background-repeat: repeat-x, repeat-x, no-repeat;
+  background-size: 16px 9px, 16px 5px, 100% 100%;
+  background-position: left top, left top, left top;
+  border-top-color: var(--anc-gold-deep);
+}
+
+/* o cômodo escuro: a seção das estratégias TR, musgo e sombra.
+   O texto apagado escurece junto, senão o musgo o come. */
+.m-ancient .sec--well {
+  --color-muted: var(--anc-muted);
+  background-color: var(--anc-well);
+  background-image:
+    radial-gradient(90% 70% at 12% 0%, var(--anc-damp) 0%, transparent 70%),
+    radial-gradient(70% 90% at 92% 100%, var(--anc-damp) 0%, transparent 72%);
+  border-top: var(--rule-bar) solid var(--anc-gold-deep);
+}
+
+/* tabelas: o cabeçalho senta sobre jade, as linhas sobre pedra lascada */
+.m-ancient .tbl th { color: var(--anc-jade-deep); border-bottom-color: var(--anc-jade); }
+.m-ancient .rows li:first-child { border-top-color: var(--anc-jade); }
+
+/* o aviso dos dois túneis é o que mais custa caro: fio de bronze */
+.m-ancient .warn {
+  border-left-color: var(--anc-gold-deep);
+  color: var(--anc-jade-deep);
+}
+
+/* o rodapé fecha com o mesmo bronze */
+.m-ancient .colophon { border-top-color: var(--anc-gold-deep); }

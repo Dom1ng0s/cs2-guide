@@ -1,0 +1,157 @@
+/* Hallmark · shape: Catalogue · genre: editorial · theme: Zellige (deal 1/3, seed mirage-marrocos·3c25d0d2·2026-12-19·r0) · job: listen · draw: m1r4ge
+ * hero: settled · nav: slab · footer: colophon block · imagery: the official game radar, product · signature: sand plaster lit from above, one blue thread, an octagram trellis in the TR courtyard
+ * axes: mid/grotesk-sans/warm-sand · posture: restrained · contrast: pass · fold: pass · v2.0.0 */
+
+/* Mirage: Marrocos. Areia quente, estuque, terracota, e o azul do prédio.
+ * Dono deste arquivo: o subagente do mapa mirage. Mais ninguém escreve aqui.
+ * Carregado depois de css/site.css, só na página mirage.html.
+ * Tudo aqui vale apenas dentro de .m-mirage, que está no <body> dessa página.
+ *
+ * A ideia: é meio-dia e o sol bate no estuque, então o papel inteiro vira areia.
+ * O azul não vira fundo em lugar nenhum: ele aparece só em fio, barra, link e
+ * nos 19 cartões essenciais de granada. O barro faz as separações.
+ *
+ * Nenhuma cor nova é inventada aqui. A areia sai do tom de areia que a obra já
+ * tinha (--m-dust2), o barro sai do tom de terracota (--m-inferno), e o azul é o
+ * da própria Mirage (--m-mirage, --d-mirage). Sete mapas, uma paleta só.
+ */
+
+.m-mirage {
+  /* estuque, do mais fundo ao mais claro */
+  --ground: color-mix(in oklab, var(--m-dust2) 22%, var(--color-accent-ink));
+  --courtyard: color-mix(in oklab, var(--m-dust2) 31%, var(--color-accent-ink));
+  --strip: color-mix(in oklab, var(--m-dust2) 19%, var(--color-accent-ink));
+  --sand: color-mix(in oklab, var(--m-dust2) 14%, var(--color-accent-ink));
+  --plaster: color-mix(in oklab, var(--m-dust2) 9%, var(--color-accent-ink));
+
+  /* o herói fica sobre a areia, e não sobre a folha azulada de fábrica */
+  --sheet: var(--sand);
+
+  /* ladrilho: a face comum, a face vidrada, o brilho e a moldura */
+  --tile-face: color-mix(in oklab, var(--m-dust2) 5%, var(--color-accent-ink));
+  --tile-key: color-mix(in oklab, var(--m-dust2) 7%, var(--color-accent-ink));
+  --tile-glaze: color-mix(in srgb, var(--color-accent-ink) 88%, transparent);
+  --tile-edge: color-mix(in srgb, var(--d-mirage) 42%, transparent);
+
+  /* barro: a barra dos 27 cartões comuns, o fio do aviso, o fecho do rodapé */
+  --clay-bar: color-mix(in oklab, var(--m-inferno) 76%, var(--d-inferno));
+
+  /* os fios da obra, aquecidos: mesma força, outra temperatura */
+  --color-rule: color-mix(in oklab, var(--m-inferno) 34%, var(--color-paper));
+  --color-rule-2: color-mix(in oklab, var(--d-inferno) 82%, var(--color-paper));
+
+  /* o sol de meio-dia e a sombra dura que ele deixa no rodapé da parede */
+  --sun-glow: color-mix(in srgb, var(--color-accent-ink) 80%, transparent);
+  --sun-wash: color-mix(in srgb, var(--color-accent-ink) 66%, transparent);
+  --shade: color-mix(in srgb, var(--m-dust2) 22%, transparent);
+
+  /* o azulejo: duas famílias de linha cruzadas desenham o octógono */
+  --tile-line: color-mix(in srgb, var(--m-mirage) 26%, transparent);
+  --tile-line-2: color-mix(in srgb, var(--m-inferno) 18%, transparent);
+  --well-wash: color-mix(in srgb, var(--courtyard) 84%, transparent);
+
+  /* a costura do meio, entre CT e TR */
+  --seam: color-mix(in srgb, var(--d-mirage) 40%, transparent);
+
+  /* o chão da página: areia, do topo ao rodapé */
+  background-color: var(--ground);
+}
+
+/* a barra preta do topo ganha barro embaixo do azul: as duas cores do mapa
+   juntas, nos oito pixels que separam o preto do estuque */
+.m-mirage .slab {
+  box-shadow: 0 4px 0 0 var(--clay-bar);
+}
+
+/* o herói: estuque com o sol entrando pelo alto, à direita, e sombra embaixo */
+.m-mirage .mhero {
+  background-image:
+    radial-gradient(90% 72% at 72% -12%, var(--sun-glow) 0%, transparent 62%),
+    linear-gradient(to bottom, transparent 56%, var(--shade) 100%);
+}
+
+/* o índice de seções: uma faixa de areia mais funda, fechada por barro */
+.m-mirage .jump {
+  background-color: var(--strip);
+  border-bottom-color: var(--clay-bar);
+}
+
+/* as seções claras são parede caiada: só o sol escorrendo do alto */
+.m-mirage .sec--sheet {
+  background-color: var(--plaster);
+  background-image: linear-gradient(to bottom, var(--sun-wash) 0%, transparent 224px);
+}
+
+/* o poço das jogadas de TR é o pátio, e aqui mora o azulejo.
+   Duas famílias de linha a 45 graus desenham a treliça; duas ortogonais,
+   deslocadas em meia célula, fecham o octógono. O banho radial de areia
+   clareia o centro, onde o texto está, e deixa o padrão vivo só nas bordas. */
+.m-mirage .sec--well {
+  background-color: var(--courtyard);
+  background-image:
+    radial-gradient(130% 86% at 50% 2%, var(--well-wash) 0%, transparent 68%),
+    repeating-linear-gradient(45deg, var(--tile-line) 0 1px, transparent 1px 26px),
+    repeating-linear-gradient(-45deg, var(--tile-line) 0 1px, transparent 1px 26px),
+    repeating-linear-gradient(to right, var(--tile-line-2) 0 1px, transparent 1px 26px),
+    repeating-linear-gradient(to bottom, var(--tile-line-2) 0 1px, transparent 1px 26px);
+  background-position: 0 0, 0 0, 0 0, 13px 0, 0 13px;
+}
+
+/* o meio: CT de um lado, TR do outro, e uma costura de pé no vão entre eles.
+   A linha cai dentro do --gap-columns, a quinze pixels de qualquer letra. */
+.m-mirage .sides {
+  background-image: linear-gradient(to bottom, transparent 0%, var(--seam) 7%, var(--seam) 93%, transparent 100%);
+  background-size: 2px 100%;
+  background-position: 50% 0;
+  background-repeat: no-repeat;
+}
+
+/* o aviso é quente: fio de barro, não de azul */
+.m-mirage .warn {
+  border-left-color: var(--clay-bar);
+}
+
+/* ---------------------------------------------------------------
+   os 46 cartões de granada, em ladrilho
+   27 comuns: face lisa, barra de barro, nenhuma moldura.
+   19 essenciais (.nade--key): vidrados, emoldurados em azul e com o
+   título em azul. A diferença é de material, nunca de tamanho: nada
+   sai do lugar, e os dezenove se contam de longe.
+   --------------------------------------------------------------- */
+.m-mirage .nade {
+  background-color: var(--tile-face);
+  border-top-color: var(--clay-bar);
+}
+
+.m-mirage .nade--key {
+  background-color: var(--tile-key);
+  background-image: linear-gradient(to bottom, var(--tile-glaze) 0%, transparent 38%);
+  border-top-color: var(--key-deep);
+  box-shadow: inset 0 0 0 1px var(--tile-edge);
+}
+
+.m-mirage .nade--key h3 {
+  color: var(--key-deep);
+}
+
+/* o link da minutagem, dentro do cartão */
+.m-mirage .nade a:active {
+  text-decoration-thickness: 2px;
+}
+
+.m-mirage .nade a:focus-visible {
+  outline: 2px solid var(--key-deep);
+  outline-offset: 2px;
+}
+
+/* o rodapé fecha em barro */
+.m-mirage .colophon {
+  border-top-color: var(--clay-bar);
+}
+
+@media (max-width: 60rem) {
+  /* .sides vira uma coluna só, e a costura do meio passaria dentro do texto */
+  .m-mirage .sides {
+    background-image: none;
+  }
+}

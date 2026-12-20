@@ -241,6 +241,8 @@ def monta(mid):
                        for s in secoes)
     fontes = limpa(meta.get("fontes", meta.get("origem do conteúdo", "")))
     status = limpa(meta.get("status", ""))
+    if status:
+        status = status[0].upper() + status[1:]
 
     return """<!DOCTYPE html>
 <html lang="pt-BR">
@@ -253,6 +255,7 @@ def monta(mid):
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@500;600&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/mapas/%(mid)s.css">
 </head>
 <body class="map m-%(mid)s">
 
@@ -306,7 +309,7 @@ def monta(mid):
 </html>
 """ % dict(nome=esc(nome), mid=mid, desc=esc(desc[:155]), nav=nav(mid), lead=lead,
            carater=esc(carater), resto=resto, figs="\n".join(figs), saltos=saltos,
-           corpo="\n\n".join(corpo), fontes=esc(fontes), status=esc(status))
+           corpo="\n\n".join(corpo), fontes=inline(fontes), status=inline(status))
 
 if __name__ == "__main__":
     alvos = sys.argv[1:] or [i for i, _, _ in MAPAS]

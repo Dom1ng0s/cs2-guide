@@ -59,7 +59,7 @@ Se você quiser a mesma profundidade da Mirage nos outros seis, o caminho é esc
 
 ## Ressalvas
 
-- **Cache é o mapa menos confiável.** É um remake de 2026 e as fontes discordam bastante sobre onde fica cada callout. Os pontos duvidosos estão marcados com ⚠️ no arquivo. Vale conferir dentro do jogo antes de publicar.
+- **Cache é o mapa menos confiável.** É um remake de 2026 e as fontes discordam bastante sobre onde fica cada callout. Os pontos duvidosos estão marcados com um aviso no arquivo. Vale conferir dentro do jogo antes de publicar.
 - Dust II e Ancient também têm alguns ⚠️ de divergência entre fontes.
 - As seções de estratégia das fontes são editoriais, não oficiais da Valve. São um bom ponto de partida, não a verdade do meta profissional.
 - Nenhuma mudança de geometria em 2025–2026 foi confirmada para Ancient, Anubis, Dust II, Inferno ou Nuke nas fontes lidas. Para a Cache há uma lista datada de mudanças.

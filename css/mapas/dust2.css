@@ -1,0 +1,141 @@
+/* Hallmark · Dust2: o deserto. Ocre, areia clara, arenito, sol lavado de meio-dia, poeira suspensa.
+ * Dono deste arquivo: o subagente do mapa dust2. Mais ninguém escreve aqui.
+ * Carregado depois de css/site.css, só na página dust2.html.
+ *
+ * A ideia: meio-dia. A luz cai de cima, a poeira fica no ar, e todo fio da
+ * página vira junta de alvenaria: a barra cortada em fiadas, como o muro de
+ * barro. Uma exceção de propósito, anotada abaixo: o fio do herói.
+ *
+ * Onde fica cada coisa: a paleta crua, inerte, mora em :root com o prefixo
+ * --d2- (nada a lê fora daqui, e este arquivo só é carregado por dust2.html);
+ * tudo que de fato pinta alguma coisa está dentro de .m-dust2.
+ */
+
+:root {
+  /* quatro degraus de areia, do chão de barro ao arenito lavado. Os degraus
+     ficam separados de propósito: areia sobre areia vira sopa. */
+  --d2-sand-well: oklch(81% 0.020 68);   /* o chão: a faixa mais funda */
+  --d2-sand-page: oklch(84.5% 0.016 72); /* o papel da página */
+  --d2-sand-hero: oklch(91.5% 0.032 76); /* a areia clara do herói */
+  --d2-sand-lit:  oklch(95% 0.016 82);   /* arenito batido de sol */
+
+  /* as cores de traço. Ocre para barra e fio grosso: 3,4:1 na faixa funda,
+     3,8:1 no papel, 3,1:1 contra o preto da lombada, tudo acima de 3:1.
+     Barro para link, foco e texto: 5,2:1 no pior fundo. Medido, não chutado. */
+  --d2-ochre: oklch(50% 0.120 68);
+  --d2-clay:  oklch(40% 0.075 58);
+  --d2-wood:  oklch(42% 0.062 48);       /* madeira do portão, lona, barril */
+
+  /* junta de alvenaria: o fio fino e o fio de abertura */
+  --d2-joint:      oklch(66% 0.026 62);
+  --d2-joint-deep: oklch(33% 0.034 55);
+
+  /* tinta quente: o cinza-azulado da obra puxado para o barro */
+  --d2-ink:   oklch(18% 0.022 55);
+  --d2-ink-2: oklch(26% 0.020 55);
+  --d2-mute:  oklch(40% 0.022 55);
+
+  /* o ar: a luz de cima, a poeira, a sombra rasa sob a lona */
+  --d2-void:  oklch(50% 0.120 68 / 0);
+  --d2-haze:  oklch(99% 0.022 88 / 0.62);
+  --d2-dust:  oklch(62% 0.050 70 / 0.055);
+  --d2-shade: oklch(86% 0.034 66 / 0.7);
+  --d2-course: oklch(79% 0.022 70 / 0.45);
+}
+
+.m-dust2 {
+  /* a fiada: a barra de 2px cortada em pedras. Período longo para a largura da
+     seção, curto para a largura de uma coluna de tabela. */
+  --d2-coursed:   repeating-linear-gradient(90deg, var(--d2-ochre) 0 104px, var(--d2-void) 104px 112px);
+  --d2-coursed-s: repeating-linear-gradient(90deg, var(--d2-ochre) 0 44px, var(--d2-void) 44px 50px);
+  --d2-coursed-d: repeating-linear-gradient(90deg, var(--d2-clay) 0 44px, var(--d2-void) 44px 50px);
+
+  /* as três chaves do esqueleto, vestidas */
+  --key: var(--d2-ochre);
+  --key-deep: var(--d2-clay);
+  --sheet: var(--d2-sand-hero);
+
+  /* e os tokens da obra, puxados do azul para a areia */
+  --color-paper: var(--d2-sand-page);
+  --color-paper-2: var(--d2-sand-well);
+  --color-paper-3: var(--d2-sand-well);
+  --color-sheet: var(--d2-sand-lit);
+  --color-ink: var(--d2-ink);
+  --color-ink-2: var(--d2-ink-2);
+  --color-muted: var(--d2-mute);
+  --color-rule: var(--d2-joint);
+  --color-rule-2: var(--d2-joint-deep);
+}
+
+/* O herói: meio-dia. A luz entra por cima e a poeira atravessa o quadro de
+   viés, fininha. A cor de fundo continua vindo de --sheet, do site.css. */
+.m-dust2 .mhero {
+  background-image:
+    radial-gradient(135% 100% at 50% -24%, var(--d2-haze), var(--d2-void) 68%),
+    repeating-linear-gradient(100deg, var(--d2-dust) 0 1px, var(--d2-void) 1px 5px);
+}
+
+/* O fio do herói fica inteiro, sem junta nenhuma: é o longo, a única pista do
+   mapa que vai de ponta a ponta sem nada atravessar. O resto da página é
+   cortado em fiadas. */
+.m-dust2 .mhero__meta {
+  border-top-color: var(--d2-ochre);
+}
+
+/* A barra grossa acima das seções vira fiada de pedra: a borda fica
+   transparente e no lugar dela entra a mesma barra de 2px, cortada. É fundo,
+   não ocupa espaço nenhum, não mexe em nada de layout. */
+.m-dust2 .sec--sheet {
+  border-top-color: var(--d2-void);
+  background-image: var(--d2-coursed);
+  background-repeat: no-repeat;
+  background-size: 100% var(--rule-bar);
+  background-position: left top;
+}
+
+/* A faixa funda é o chão de adobe: a fiada no topo e, abaixo, as camadas de
+   barro batido, num contraste baixo demais para disputar com o texto. */
+.m-dust2 .sec--well {
+  background-image:
+    var(--d2-coursed),
+    repeating-linear-gradient(180deg, var(--d2-course) 0 1px, var(--d2-void) 1px 56px);
+  background-repeat: no-repeat, repeat;
+  background-size: 100% var(--rule-bar), 100% 56px;
+  background-position: left top, left top;
+}
+
+/* O cabeçalho de tabela leva a mesma junta, em pedra curta: cada coluna
+   recomeça a fiada, do jeito que a alvenaria quebra a junta de uma carreira
+   para a outra. */
+.m-dust2 .tbl th {
+  border-bottom-color: var(--d2-void);
+  background-image: var(--d2-coursed-s);
+  background-repeat: no-repeat;
+  background-size: 100% var(--rule-bar);
+  background-position: left bottom;
+}
+
+/* Os callouts vêm em três blocos na ordem do mapa: lado A, meio, lado B. O do
+   meio é o que liga os dois bombs, então é o único com a junta funda no
+   cabeçalho. Se a ordem dos blocos mudar, o pior que acontece é outro bloco
+   ficar com o fio escuro. */
+.m-dust2 #callouts .group:nth-of-type(3) .tbl th {
+  background-image: var(--d2-coursed-d);
+}
+
+/* O aviso: tábua de madeira em pé, com a sombra rasa que ela joga no barro. */
+.m-dust2 .warn {
+  border-left-color: var(--d2-wood);
+  background-image: linear-gradient(90deg, var(--d2-shade), var(--d2-void) 22ch);
+}
+
+/* O índice de seções fica sobre a areia da página, com a junta embaixo. */
+.m-dust2 .jump {
+  border-bottom-color: var(--d2-joint);
+}
+
+/* A lombada preta do topo ganha o ocre inteiro, de ponta a ponta: é a linha do
+   horizonte da página, e o único lugar onde o ocre encosta no preto. */
+.m-dust2 .slab {
+  border-bottom-color: var(--d2-ochre);
+}

@@ -1,0 +1,155 @@
+/* Hallmark · map theme: Cache · genre: editorial · theme: Almanac · signature: concreto esverdeado, chapa ondulada, uma mancha de ferrugem no fio · v2.0.0 */
+/* Cache: industrial soviético. Concreto cinza, ferrugem, verde desbotado, listra de advertência, tela de alambrado
+ * Dono deste arquivo: o subagente do mapa cache. Mais ninguém escreve aqui.
+ * Carregado depois de css/site.css, só na página cache.html.
+ * Todo seletor que pinta algo mora dentro de .m-cache, que está no <body> dessa página.
+ * O bloco :root abaixo só declara valores crus, com nome próprio: este arquivo
+ * não é carregado por nenhuma outra página, e nada fora de .m-cache os consome.
+ *
+ * A ideia: abandono, não perigo. Tinta velha num galpão frio, chapa ondulada,
+ * uma mancha de ferrugem numa borda, alambrado visto de longe. Nada literal.
+ * O texto fica fora da textura: toda camada aqui mora no fundo e no fio.
+ */
+
+:root {
+  --cac-paper: oklch(84% 0.011 142);
+  /* as três cores base, repintadas: o verde sai do esmalte e vai para a tinta gasta */
+  --cache-key: oklch(45% 0.055 142);
+  --cache-key-deep: oklch(31% 0.048 142);
+  --cache-sheet: oklch(91.5% 0.013 142);
+
+  /* o vazio, para os fins de gradiente */
+  --cache-clear: oklch(91% 0.013 142 / 0);
+
+  /* chapa ondulada: duas nervuras, uma na sombra e uma na luz */
+  --cache-ridge: oklch(86% 0.012 142 / 0.5);
+  --cache-ridge-lit: oklch(97% 0.008 142 / 0.45);
+  --cache-slab-ridge: oklch(100% 0 0 / 0.045);
+
+  /* ferrugem: véu no fundo, traço cheio só no fio */
+  --cache-rust-veil: oklch(55% 0.120 48 / 0.10);
+  --cache-rust: oklch(47% 0.115 48);
+  --cache-rust-faint: oklch(50% 0.110 48 / 0.45);
+
+  /* a umidade esverdeada que escorre do canto de baixo */
+  --cache-damp: oklch(58% 0.035 178 / 0.10);
+
+  /* concreto e piso */
+  --cache-concrete: oklch(92% 0.011 142);
+  --cache-row: oklch(82% 0.012 142);
+  --cache-row-lit: oklch(89.5% 0.012 142);
+  --cache-rule: oklch(68% 0.020 142);
+
+  /* alambrado: malha de longe, quase um ruído */
+  --cache-mesh: oklch(58% 0.014 142 / 0.07);
+  --cache-mesh-2: oklch(58% 0.014 142 / 0.05);
+
+  /* listra de advertência, desbotada pelo sol */
+  --cache-hazard: oklch(74% 0.100 92);
+  --cache-hazard-dark: oklch(30% 0.030 92);
+}
+
+.m-cache {
+  background-color: var(--cac-paper);
+  --key: var(--cache-key);
+  --key-deep: var(--cache-key-deep);
+  --sheet: var(--cache-sheet);
+}
+
+/* a barra do topo vira chapa: nervura fina sobre o preto, sem tocar no texto */
+.m-cache .slab {
+  background-image: repeating-linear-gradient(
+    90deg,
+    var(--cache-slab-ridge) 0 1px,
+    var(--cache-clear) 1px 8px
+  );
+}
+
+/* o herói: concreto esverdeado, a ferrugem entrando por cima à direita
+   e a umidade subindo do canto de baixo à esquerda */
+.m-cache .mhero {
+  background-color: var(--sheet);
+  background-image:
+    radial-gradient(120% 95% at 100% 0%, var(--cache-rust-veil), var(--cache-clear) 58%),
+    radial-gradient(75% 65% at 0% 100%, var(--cache-damp), var(--cache-clear) 64%),
+    repeating-linear-gradient(
+      90deg,
+      var(--cache-ridge) 0 1px,
+      var(--cache-clear) 1px 7px,
+      var(--cache-ridge-lit) 7px 8px,
+      var(--cache-clear) 8px 14px
+    );
+}
+
+/* o índice de seções: fio de tinta velha no lugar do cinza neutro */
+.m-cache .jump { border-bottom-color: var(--cache-rule); }
+
+/* a folha clara das seções: mesmo concreto, nervura mais larga e mais fraca.
+   O fio grosso de cima é onde a ferrugem aparece, uma mancha só, fora do centro. */
+.m-cache .sec--sheet {
+  background-color: var(--cache-concrete);
+  background-image: repeating-linear-gradient(
+    90deg,
+    var(--cache-ridge) 0 1px,
+    var(--cache-clear) 1px 11px,
+    var(--cache-ridge-lit) 11px 12px,
+    var(--cache-clear) 12px 22px
+  );
+  border-image: linear-gradient(
+      90deg,
+      var(--key) 0 16%,
+      var(--cache-rust) 30%,
+      var(--cache-rust-faint) 38%,
+      var(--key) 52% 100%
+    ) 1;
+}
+
+/* o poço: alambrado. Duas diagonais que mal existem, só para o fundo não ser chapado. */
+.m-cache .sec--well {
+  background-image:
+    repeating-linear-gradient(45deg, var(--cache-mesh) 0 1px, var(--cache-clear) 1px 22px),
+    repeating-linear-gradient(-45deg, var(--cache-mesh-2) 0 1px, var(--cache-clear) 1px 22px);
+}
+
+/* fios e listas */
+.m-cache .rows li { border-top-color: var(--cache-rule); }
+.m-cache .rows li:first-child { border-top-color: var(--key); }
+
+/* as tabelas de callout são longas: banda de piso nas linhas pares para o olho
+   não escorregar de linha. Clara o bastante para o texto não sentir. */
+.m-cache .tbl td { border-top-color: var(--cache-rule); }
+.m-cache .tbl tbody tr:nth-child(even) td { background-color: var(--cache-row); }
+.m-cache .sec--sheet .tbl tbody tr:nth-child(even) td { background-color: var(--cache-row-lit); }
+.m-cache .tbl th { letter-spacing: 0.01em; }
+
+/* onde as fontes discordam.
+   A Cache é mapa refeito: a incerteza é conteúdo, não defeito. Então o aviso
+   ganha a listra de advertência no fio da esquerda e uma hachura de estêncil
+   na calha, e o texto sobe de --color-muted para o tom de corpo: para ser lido,
+   não para ser pulado. */
+.m-cache .warn {
+  color: var(--color-ink-2);
+  border-image: repeating-linear-gradient(
+      135deg,
+      var(--cache-hazard-dark) 0 4px,
+      var(--cache-hazard) 4px 8px
+    ) 1;
+  background-image: repeating-linear-gradient(
+    135deg,
+    var(--cache-mesh) 0 3px,
+    var(--cache-clear) 3px 7px
+  );
+  background-size: 9px 100%;
+  background-repeat: repeat-y;
+}
+.m-cache .warn b { color: var(--color-ink); }
+
+/* o rodapé fecha com a mesma ferrugem do fio do herói, agora escorrendo da esquerda */
+.m-cache .colophon {
+  border-image: linear-gradient(
+      90deg,
+      var(--cache-rust) 0 8%,
+      var(--cache-rust-faint) 20%,
+      var(--cache-rule) 42% 100%
+    ) 1;
+}
