@@ -36,36 +36,109 @@
 
 <section class="mhero">
   <div class="container">
-    <div>
+    <div class="mhero__texto">
       <h1>Anubis</h1>
       <p class="lead">A Anubis tem mais caminhos do que mãos para segurá-los.</p>
       <p>O meio é dividido em dois andares: bridge por cima, water/canal por baixo: e quem toma a água chega nos dois bombs. O CT não consegue segurar o meio passivamente: ou contesta cedo com granada, ou perde o mapa inteiro.</p>
       <p class="mhero__meta">Cidade-templo egípcia cortada por canais. Três pistas, mid com divisão vertical (bridge por cima, water por baixo). Muitas rotas: rotação e flanco pesam muito.</p>
     </div>
-    <figure><span><img src="dados/mapas/de_anubis_radar_psd.png" width="1024" height="1024" alt="" fetchpriority="high"></span></figure>
+<figure class="mhero__radar"><div class="radar"><img src="dados/mapas/de_anubis_radar_psd.png" width="1024" height="1024" alt="Radar oficial" fetchpriority="high"><a class="pin pin--a" href="#a" style="left:0.0%;top:0.0%"><span>A</span></a>
+<a class="pin pin--b" href="#b" style="left:0.0%;top:0.0%"><span>B</span></a>
+<a class="pin pin--meio" href="#meio" style="left:0.0%;top:0.0%"><span>Meio</span></a></div></figure>
   </div>
 </section>
 
-<nav class="jump" aria-label="Seções desta página">
+<nav class="jump" id="jump" aria-label="Seções desta página">
   <div class="container">
     <ul>
-<li><a href="#callouts">Callouts</a></li>
-<li><a href="#leia-antes-da-partida">Leia antes da partida</a></li>
-<li><a href="#setup-ct-padrao-212">Setup CT padrão</a></li>
-<li><a href="#estrategias-tr">Estratégias TR</a></li>
-<li><a href="#granadas-chave-conceito-sem-mira-exata">Granadas-chave</a></li>
-<li><a href="#pos-plant">Pós-plant</a></li>
-<li><a href="#notas">Notas</a></li>
+<li><a href="#video">O vídeo</a></li>
+<li><a href="#a">Bomb A</a></li>
+<li><a href="#b">Bomb B</a></li>
+<li><a href="#meio">Meio e rotas</a></li>
+<li><a href="#geral">Mapa inteiro</a></li>
+<li><a href="#granadas">Granadas</a></li>
     </ul>
   </div>
 </nav>
 
-<section id="callouts" class="sec">
-<div class="container">
-<div class="sec__head"><h2>Callouts</h2></div>
 
-<div class="group"><h3 id="a-site">A site</h3>
-<table class="tbl">
+<section id="video" class="sec sec--dark">
+  <div class="container">
+    <div class="sec__head">
+      <h2>O vídeo</h2>
+      <p class="lead">Dois vídeos ficam neste player: o guia do mapa e o das smokes.
+      Todo horário desta página — capítulo, tática ou granada — abre aqui, no segundo certo.</p>
+    </div>
+    <div class="teatro">
+      <div class="teatro__palco">
+        <div class="frame" id="palco"
+             data-guia="a_arPX9uHlw" data-smokes="588UtJa98F0"
+             data-guia-titulo="Como vencer de verdade no Anubis: guia do mapa" data-smokes-titulo="CS2 Anubis Smokes You NEED to Know in 2026">
+          <button type="button" class="frame__play seek" data-seg="0" data-src="guia">
+            <span class="frame__icon" aria-hidden="true"></span>
+            <span>Abrir o guia do mapa</span>
+          </button>
+          <p class="frame__nota">O player carrega do YouTube só quando você pede.</p>
+        </div>
+        <p class="teatro__creditos" id="creditos">
+          Guia: <a href="https://www.youtube.com/watch?v=a_arPX9uHlw">Como vencer de verdade no Anubis: guia do mapa</a>, de Tigerr.
+          Smokes: <a href="https://www.youtube.com/watch?v=588UtJa98F0">CS2 Anubis Smokes You NEED to Know in 2026</a>, de NartOutHere.
+        </p>
+      </div>
+      <div class="teatro__indice">
+        <div class="tabs" role="tablist" aria-label="Índice do vídeo">
+          <button type="button" role="tab" aria-selected="true" aria-controls="cap-guia" id="tab-guia">Guia do mapa</button>
+          <button type="button" role="tab" aria-selected="false" aria-controls="cap-smokes" id="tab-smokes">Smokes, uma a uma</button>
+        </div>
+        <ol class="caps" id="cap-guia" role="tabpanel" aria-labelledby="tab-guia">
+<li><button type="button" class="seek" data-seg="70" data-src="guia"><time>1:10</time><span>Meio: lado TR</span></button></li>
+<li><button type="button" class="seek" data-seg="499" data-src="guia"><time>8:19</time><span>Meio: lado CT</span></button></li>
+<li><button type="button" class="seek" data-seg="791" data-src="guia"><time>13:11</time><span>B: lado TR</span></button></li>
+<li><button type="button" class="seek" data-seg="974" data-src="guia"><time>16:14</time><span>B: lado CT</span></button></li>
+<li><button type="button" class="seek" data-seg="1128" data-src="guia"><time>18:48</time><span>A: lado TR</span></button></li>
+<li><button type="button" class="seek" data-seg="1327" data-src="guia"><time>22:07</time><span>A: lado CT</span></button></li>
+        </ol>
+        <ol class="caps" id="cap-smokes" role="tabpanel" aria-labelledby="tab-smokes" hidden>
+<li><button type="button" class="seek" data-seg="49" data-src="smokes"><time>0:49</time><span>Window</span></button></li>
+<li><button type="button" class="seek" data-seg="56" data-src="smokes"><time>0:56</time><span>House</span></button></li>
+<li><button type="button" class="seek" data-seg="69" data-src="smokes"><time>1:09</time><span>Camera do meio</span></button></li>
+<li><button type="button" class="seek" data-seg="80" data-src="smokes"><time>1:20</time><span>Temple do meio</span></button></li>
+<li><button type="button" class="seek" data-seg="89" data-src="smokes"><time>1:29</time><span>Cave</span></button></li>
+<li><button type="button" class="seek" data-seg="97" data-src="smokes"><time>1:37</time><span>Ebox</span></button></li>
+<li><button type="button" class="seek" data-seg="105" data-src="smokes"><time>1:45</time><span>Cave fundo</span></button></li>
+<li><button type="button" class="seek" data-seg="118" data-src="smokes"><time>1:58</time><span>Cave fundo (variante)</span></button></li>
+<li><button type="button" class="seek" data-seg="132" data-src="smokes"><time>2:12</time><span>Lurk do B main</span></button></li>
+<li><button type="button" class="seek" data-seg="140" data-src="smokes"><time>2:20</time><span>Lurk do B</span></button></li>
+<li><button type="button" class="seek" data-seg="147" data-src="smokes"><time>2:27</time><span>B esquerdo rapida</span></button></li>
+<li><button type="button" class="seek" data-seg="155" data-src="smokes"><time>2:35</time><span>B esquerdo</span></button></li>
+<li><button type="button" class="seek" data-seg="164" data-src="smokes"><time>2:44</time><span>B direito</span></button></li>
+<li><button type="button" class="seek" data-seg="175" data-src="smokes"><time>2:55</time><span>Parede de smokes do B, esquerda e direita</span></button></li>
+<li><button type="button" class="seek" data-seg="184" data-src="smokes"><time>3:04</time><span>Temple do B</span></button></li>
+<li><button type="button" class="seek" data-seg="191" data-src="smokes"><time>3:11</time><span>Temple</span></button></li>
+<li><button type="button" class="seek" data-seg="197" data-src="smokes"><time>3:17</time><span>CT</span></button></li>
+<li><button type="button" class="seek" data-seg="206" data-src="smokes"><time>3:26</time><span>CT (variante)</span></button></li>
+<li><button type="button" class="seek" data-seg="212" data-src="smokes"><time>3:32</time><span>A main a partir do spawn</span></button></li>
+<li><button type="button" class="seek" data-seg="217" data-src="smokes"><time>3:37</time><span>A main a partir da agua</span></button></li>
+<li><button type="button" class="seek" data-seg="226" data-src="smokes"><time>3:46</time><span>Heaven</span></button></li>
+<li><button type="button" class="seek" data-seg="236" data-src="smokes"><time>3:56</time><span>Heaven do A</span></button></li>
+<li><button type="button" class="seek" data-seg="244" data-src="smokes"><time>4:04</time><span>Camera do A a partir dos tapetes</span></button></li>
+<li><button type="button" class="seek" data-seg="251" data-src="smokes"><time>4:11</time><span>Camera do A a partir do main</span></button></li>
+<li><button type="button" class="seek" data-seg="257" data-src="smokes"><time>4:17</time><span>A main a partir do CT</span></button></li>
+<li><button type="button" class="seek" data-seg="262" data-src="smokes"><time>4:22</time><span>Bridge</span></button></li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section id="a" class="sec sec--area">
+  <div class="container">
+    <div class="sec__head">
+      <p class="eyebrow">Anubis</p>
+      <h2>Bomb A</h2>
+    </div>
+<div class="group-set"><h3 class="group-set__t">Como se fala</h3><div class="group"><h3>A site</h3><table class="tbl">
 <thead><tr>
 <th scope="col">Como se fala</th>
 <th scope="col">O que é</th>
@@ -79,8 +152,7 @@
 <tr><td>Túnel (Tunnel)</td><td>Corredor interno do CT spawn até o A heaven</td></tr>
 <tr><td>Escada do túnel (Tunnel Stairs)</td><td>Escada dentro do túnel do CT, subindo para o heaven</td></tr>
 </tbody></table></div>
-<div class="group"><h3 id="a-main-e-aproximacao">A main e aproximação</h3>
-<table class="tbl">
+<div class="group"><h3>A main e aproximação</h3><table class="tbl">
 <thead><tr>
 <th scope="col">Como se fala</th>
 <th scope="col">O que é</th>
@@ -92,9 +164,157 @@
 <tr><td>Cima do TR (T Side Upper)</td><td>Terreno elevado do TR na metade do A, acima do canal</td></tr>
 <tr><td>Escada do TR (T Stairs)</td><td>Escada do nível da rua do TR para o T side upper</td></tr>
 <tr><td>Cima do CT (CT Side Upper)</td><td>Terreno elevado saindo do CT spawn, acima do lower tunnel</td></tr>
+</tbody></table></div></div>
+<div class="sides"><div class="group group--ct"><h3>De CT</h3><ul class="rows"><li>A dupla do A segura main e connector de longe e usa o heaven pela altura; quando ficar em desvantagem, recua pelo tunnel.</li><li><b>Dois no A:</b> main e connector de longe, com o heaven dando altura.</li></ul></div>
+<div class="group group--tr"><h3>De TR</h3><ul class="rows"><li>Smoke no heaven do A é obrigatória em toda execução de A.</li><li><b>Execução completa de B:</b> smoke no sniper e na street, flash pelo gate, a dupla do palace entra como segunda onda. Plant no default; hold de gate, palace e back site.</li></ul></div></div>
+<div class="group"><h3>Granadas desta área</h3><ul class="nades"><li class="nade" data-lado="TR" data-tipo="Smoke" data-area="a" data-busca="temple do meio nartouthere mostra o lineup no video smoke tr">
+<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
+<h4>Temple do meio</h4>
+<p class="where">De: NartOutHere mostra o lineup no vídeo</p>
+<p class="nade__ver"><button type="button" class="seek" data-seg="80" data-src="smokes">Ver em <time>1:20</time></button></p>
+</li>
+<li class="nade" data-lado="TR" data-tipo="Smoke" data-area="a" data-busca="temple do b nartouthere mostra o lineup no video smoke tr">
+<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
+<h4>Temple do B</h4>
+<p class="where">De: NartOutHere mostra o lineup no vídeo</p>
+<p class="nade__ver"><button type="button" class="seek" data-seg="184" data-src="smokes">Ver em <time>3:04</time></button></p>
+</li>
+<li class="nade" data-lado="TR" data-tipo="Smoke" data-area="a" data-busca="temple nartouthere mostra o lineup no video smoke tr">
+<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
+<h4>Temple</h4>
+<p class="where">De: NartOutHere mostra o lineup no vídeo</p>
+<p class="nade__ver"><button type="button" class="seek" data-seg="191" data-src="smokes">Ver em <time>3:11</time></button></p>
+</li>
+<li class="nade" data-lado="TR" data-tipo="Smoke" data-area="a" data-busca="a main a partir do spawn nartouthere mostra o lineup no video smoke tr">
+<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
+<h4>A main a partir do spawn</h4>
+<p class="where">De: NartOutHere mostra o lineup no vídeo</p>
+<p class="nade__ver"><button type="button" class="seek" data-seg="212" data-src="smokes">Ver em <time>3:32</time></button></p>
+</li>
+<li class="nade" data-lado="TR" data-tipo="Smoke" data-area="a" data-busca="a main a partir da agua nartouthere mostra o lineup no video smoke tr">
+<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
+<h4>A main a partir da agua</h4>
+<p class="where">De: NartOutHere mostra o lineup no vídeo</p>
+<p class="nade__ver"><button type="button" class="seek" data-seg="217" data-src="smokes">Ver em <time>3:37</time></button></p>
+</li>
+<li class="nade" data-lado="TR" data-tipo="Smoke" data-area="a" data-busca="heaven nartouthere mostra o lineup no video smoke tr">
+<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
+<h4>Heaven</h4>
+<p class="where">De: NartOutHere mostra o lineup no vídeo</p>
+<p class="nade__ver"><button type="button" class="seek" data-seg="226" data-src="smokes">Ver em <time>3:46</time></button></p>
+</li>
+<li class="nade" data-lado="TR" data-tipo="Smoke" data-area="a" data-busca="heaven do a nartouthere mostra o lineup no video smoke tr">
+<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
+<h4>Heaven do A</h4>
+<p class="where">De: NartOutHere mostra o lineup no vídeo</p>
+<p class="nade__ver"><button type="button" class="seek" data-seg="236" data-src="smokes">Ver em <time>3:56</time></button></p>
+</li>
+<li class="nade" data-lado="TR" data-tipo="Smoke" data-area="a" data-busca="camera do a a partir dos tapetes nartouthere mostra o lineup no video smoke tr">
+<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
+<h4>Camera do A a partir dos tapetes</h4>
+<p class="where">De: NartOutHere mostra o lineup no vídeo</p>
+<p class="nade__ver"><button type="button" class="seek" data-seg="244" data-src="smokes">Ver em <time>4:04</time></button></p>
+</li>
+<li class="nade" data-lado="TR" data-tipo="Smoke" data-area="a" data-busca="camera do a a partir do main nartouthere mostra o lineup no video smoke tr">
+<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
+<h4>Camera do A a partir do main</h4>
+<p class="where">De: NartOutHere mostra o lineup no vídeo</p>
+<p class="nade__ver"><button type="button" class="seek" data-seg="251" data-src="smokes">Ver em <time>4:11</time></button></p>
+</li>
+<li class="nade" data-lado="TR" data-tipo="Smoke" data-area="a" data-busca="a main a partir do ct nartouthere mostra o lineup no video smoke tr">
+<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
+<h4>A main a partir do CT</h4>
+<p class="where">De: NartOutHere mostra o lineup no vídeo</p>
+<p class="nade__ver"><button type="button" class="seek" data-seg="257" data-src="smokes">Ver em <time>4:17</time></button></p>
+</li></ul></div>
+  </div>
+</section>
+
+
+<section id="b" class="sec sec--area">
+  <div class="container">
+    <div class="sec__head">
+      <p class="eyebrow">Anubis</p>
+      <h2>Bomb B</h2>
+    </div>
+<div class="group-set"><h3 class="group-set__t">Como se fala</h3><div class="group"><h3>B site</h3><table class="tbl">
+<thead><tr>
+<th scope="col">Como se fala</th>
+<th scope="col">O que é</th>
+</tr></thead><tbody>
+<tr><td>B (B Site)</td><td>Praça com pilares, entrada por B long/gate, palace e street</td></tr>
+<tr><td>Pilar (Pillar)</td><td>Pilar logo à direita entrando pelo long. Limpar antes de atravessar</td></tr>
+<tr><td>Fundo do B (Back of B / Back Site)</td><td>Fundo do B atrás dos pilares grandes</td></tr>
+<tr><td>Tijolos (Bricks)</td><td>Pilha de tijolos na borda norte do B. Cobertura dura virada para o gate</td></tr>
+<tr><td>Esquina (Corner)</td><td>Triângulo à esquerda entrando pelo long/gate. Off-angle clássico de âncora</td></tr>
+<tr><td>Plant comum do B (Default)</td><td>Plant mais comum, do lado do gate, escondido de quem está na street</td></tr>
+<tr><td>Ninja</td><td>Canto escondido ao lado do back site. Confira antes de plantar</td></tr>
+<tr><td>E Box</td><td>Nicho interno perto do pillar ligando middle ao B</td></tr>
+<tr><td>Ninho (Sniper / Snipers Nest)</td><td>Janela elevada olhando a entrada do B e o gate. O ângulo mais forte do B</td></tr>
 </tbody></table></div>
-<div class="group"><h3 id="meio-agua-e-canais">Meio, água e canais</h3>
-<table class="tbl">
+<div class="group"><h3>B main</h3><table class="tbl">
+<thead><tr>
+<th scope="col">Como se fala</th>
+<th scope="col">O que é</th>
+</tr></thead><tbody>
+<tr><td>Longo do B (B Long / Outside Long)</td><td>Rota a céu aberto das ruins até o B, terminando no gate</td></tr>
+<tr><td>Portão (Gate)</td><td>O arco grande do B long para dentro do B</td></tr>
+<tr><td>Hera (Ivy)</td><td>Nicho coberto de vegetação fora do gate. Cobertura para montar a batida</td></tr>
+<tr><td>Ruínas (Ruins)</td><td>Ruínas entre o TR spawn e o B long, ligando a top mid e ao B</td></tr>
+<tr><td>Céu das ruínas (Heaven)</td><td>Ponto elevado nas ruins olhando o B long. Pick do TR antes da batida</td></tr>
+<tr><td>Rua (Street)</td><td>Pista comprida abaixo do sniper, do CT spawn até o B</td></tr>
+<tr><td>Caverna</td><td>Caverna do CT spawn para o lado B do mapa</td></tr>
+</tbody></table></div></div>
+<div class="sides"><div class="group group--ct"><h3>De CT</h3><ul class="rows"><li>A dupla do B divide: um no site, atrás dos pilares ou no back site, e um pelo lado da street, pronto para cair no sniper.</li><li>Sem a smoke no sniper, o TR não anda no B. Faça ele gastá-la.</li><li><b>Dois no B:</b> um no site (atrás dos pilares ou back site) e um apoiando pela street, com acesso ao sniper.</li></ul></div>
+<div class="group group--tr"><h3>De TR</h3><ul class="rows"><li>Confira o ninja antes de plantar no B. Sempre.</li><li>Hold tranquilo de mapa e batida de três frentes nos últimos 25 segundos é o padrão mais forte do B.</li><li><b>Batida tardia de três frentes no B:</b> controle silencioso e então B por long, palace e street/E-box nos últimos 25 segundos.</li></ul></div></div>
+<div class="group"><h3>Granadas desta área</h3><ul class="nades"><li class="nade" data-lado="TR" data-tipo="Smoke" data-area="b" data-busca="cave nartouthere mostra o lineup no video smoke tr">
+<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
+<h4>Cave</h4>
+<p class="where">De: NartOutHere mostra o lineup no vídeo</p>
+<p class="nade__ver"><button type="button" class="seek" data-seg="89" data-src="smokes">Ver em <time>1:29</time></button></p>
+</li>
+<li class="nade" data-lado="TR" data-tipo="Smoke" data-area="b" data-busca="cave fundo nartouthere mostra o lineup no video smoke tr">
+<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
+<h4>Cave fundo</h4>
+<p class="where">De: NartOutHere mostra o lineup no vídeo</p>
+<p class="nade__ver"><button type="button" class="seek" data-seg="105" data-src="smokes">Ver em <time>1:45</time></button></p>
+</li>
+<li class="nade" data-lado="TR" data-tipo="Smoke" data-area="b" data-busca="cave fundo (variante) nartouthere mostra o lineup no video smoke tr">
+<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
+<h4>Cave fundo (variante)</h4>
+<p class="where">De: NartOutHere mostra o lineup no vídeo</p>
+<p class="nade__ver"><button type="button" class="seek" data-seg="118" data-src="smokes">Ver em <time>1:58</time></button></p>
+</li>
+<li class="nade" data-lado="TR" data-tipo="Smoke" data-area="b" data-busca="lurk do b main nartouthere mostra o lineup no video smoke tr">
+<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
+<h4>Lurk do B main</h4>
+<p class="where">De: NartOutHere mostra o lineup no vídeo</p>
+<p class="nade__ver"><button type="button" class="seek" data-seg="132" data-src="smokes">Ver em <time>2:12</time></button></p>
+</li>
+<li class="nade" data-lado="TR" data-tipo="Smoke" data-area="b" data-busca="lurk do b nartouthere mostra o lineup no video smoke tr">
+<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
+<h4>Lurk do B</h4>
+<p class="where">De: NartOutHere mostra o lineup no vídeo</p>
+<p class="nade__ver"><button type="button" class="seek" data-seg="140" data-src="smokes">Ver em <time>2:20</time></button></p>
+</li>
+<li class="nade" data-lado="TR" data-tipo="Smoke" data-area="b" data-busca="parede de smokes do b, esquerda e direita nartouthere mostra o lineup no video smoke tr">
+<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
+<h4>Parede de smokes do B, esquerda e direita</h4>
+<p class="where">De: NartOutHere mostra o lineup no vídeo</p>
+<p class="nade__ver"><button type="button" class="seek" data-seg="175" data-src="smokes">Ver em <time>2:55</time></button></p>
+</li></ul></div>
+  </div>
+</section>
+
+
+<section id="meio" class="sec sec--area">
+  <div class="container">
+    <div class="sec__head">
+      <p class="eyebrow">Anubis</p>
+      <h2>Meio e rotas</h2>
+    </div>
+<div class="verno"><p>Ver no vídeo</p><ul><li><button type="button" class="seek" data-seg="70" data-src="guia"><time>1:10</time> Meio: lado TR</button></li><li><button type="button" class="seek" data-seg="499" data-src="guia"><time>8:19</time> Meio: lado CT</button></li></ul></div>
+<div class="group-set"><h3 class="group-set__t">Como se fala</h3><div class="group"><h3>Meio, água e canais</h3><table class="tbl">
 <thead><tr>
 <th scope="col">Como se fala</th>
 <th scope="col">O que é</th>
@@ -111,39 +331,78 @@
 <tr><td>Ligação do A (A Connector)</td><td>Passarela estreita do middle para o A. A segunda entrada do site</td></tr>
 <tr><td>Passarela (Walkway)</td><td>Trecho elevado estreito na ponta do connector junto ao A</td></tr>
 <tr><td>Palácio (Palace)</td><td>Salão grande com estátua, ligando middle, lado TR e B</td></tr>
-</tbody></table></div>
-<div class="group"><h3 id="b-site">B site</h3>
-<table class="tbl">
-<thead><tr>
-<th scope="col">Como se fala</th>
-<th scope="col">O que é</th>
-</tr></thead><tbody>
-<tr><td>B (B Site)</td><td>Praça com pilares, entrada por B long/gate, palace e street</td></tr>
-<tr><td>Pilar (Pillar)</td><td>Pilar logo à direita entrando pelo long. Limpar antes de atravessar</td></tr>
-<tr><td>Fundo do B (Back of B / Back Site)</td><td>Fundo do B atrás dos pilares grandes</td></tr>
-<tr><td>Tijolos (Bricks)</td><td>Pilha de tijolos na borda norte do B. Cobertura dura virada para o gate</td></tr>
-<tr><td>Esquina (Corner)</td><td>Triângulo à esquerda entrando pelo long/gate. Off-angle clássico de âncora</td></tr>
-<tr><td>Plant comum do B (Default)</td><td>Plant mais comum, do lado do gate, escondido de quem está na street</td></tr>
-<tr><td>Ninja</td><td>Canto escondido ao lado do back site. Confira antes de plantar</td></tr>
-<tr><td>E Box</td><td>Nicho interno perto do pillar ligando middle ao B</td></tr>
-<tr><td>Ninho (Sniper / Snipers Nest)</td><td>Janela elevada olhando a entrada do B e o gate. O ângulo mais forte do B</td></tr>
-</tbody></table></div>
-<div class="group"><h3 id="b-main">B main</h3>
-<table class="tbl">
-<thead><tr>
-<th scope="col">Como se fala</th>
-<th scope="col">O que é</th>
-</tr></thead><tbody>
-<tr><td>Longo do B (B Long / Outside Long)</td><td>Rota a céu aberto das ruins até o B, terminando no gate</td></tr>
-<tr><td>Portão (Gate)</td><td>O arco grande do B long para dentro do B</td></tr>
-<tr><td>Hera (Ivy)</td><td>Nicho coberto de vegetação fora do gate. Cobertura para montar a batida</td></tr>
-<tr><td>Ruínas (Ruins)</td><td>Ruínas entre o TR spawn e o B long, ligando a top mid e ao B</td></tr>
-<tr><td>Céu das ruínas (Heaven)</td><td>Ponto elevado nas ruins olhando o B long. Pick do TR antes da batida</td></tr>
-<tr><td>Rua (Street)</td><td>Pista comprida abaixo do sniper, do CT spawn até o B</td></tr>
-<tr><td>Caverna</td><td>Caverna do CT spawn para o lado B do mapa</td></tr>
-</tbody></table></div>
-<div class="group"><h3 id="lados-ct-e-tr">Lados CT e TR</h3>
-<table class="tbl">
+</tbody></table></div></div>
+<div class="sides"><div class="group group--ct"><h3>De CT</h3><ul class="rows"><li>O meio não se segura parado. Ou contesta top mid/water cedo com granada, ou perde o round antes de ele começar.</li><li>Opção agressiva: dois CTs tomam double doors e bridge com flash no começo do round, com a AWP segurando a água.</li><li>Retake usa os canais (water, palace) para flanquear o site plantado. Pergunte quais rotas o TR limpou.</li><li><b>Um no meio:</b> divide entre bridge e street.</li></ul></div>
+<div class="group group--tr"><h3>De TR</h3><ul class="rows"><li>O jogador da água dá o ritmo do round. Ele é quem decide se o time acelera ou não.</li><li>Water é o atalho para tudo. Tomada silenciosa de água abre split no A e pressão no B ao mesmo tempo.</li><li><b>Default:</b> dois em top mid/double doors, um na água, dois em direção ao B long ou ao A main. O da água dita o ritmo.</li><li><b>Tomada de água → split no A:</b> passar pela água em silêncio e bater no A por main e connector juntos, com o heaven smokado.</li><li><b>Pressão de meio:</b> brigar bridge/double doors com granada enquanto um lurk passa por baixo pela água, e então tomar a outra rota.</li></ul></div></div>
+<div class="group"><h3>Granadas desta área</h3><ul class="nades"><li class="nade" data-lado="TR" data-tipo="Smoke" data-area="meio" data-busca="window nartouthere mostra o lineup no video smoke tr">
+<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
+<h4>Window</h4>
+<p class="where">De: NartOutHere mostra o lineup no vídeo</p>
+<p class="nade__ver"><button type="button" class="seek" data-seg="49" data-src="smokes">Ver em <time>0:49</time></button></p>
+</li>
+<li class="nade" data-lado="TR" data-tipo="Smoke" data-area="meio" data-busca="house nartouthere mostra o lineup no video smoke tr">
+<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
+<h4>House</h4>
+<p class="where">De: NartOutHere mostra o lineup no vídeo</p>
+<p class="nade__ver"><button type="button" class="seek" data-seg="56" data-src="smokes">Ver em <time>0:56</time></button></p>
+</li>
+<li class="nade" data-lado="TR" data-tipo="Smoke" data-area="meio" data-busca="camera do meio nartouthere mostra o lineup no video smoke tr">
+<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
+<h4>Camera do meio</h4>
+<p class="where">De: NartOutHere mostra o lineup no vídeo</p>
+<p class="nade__ver"><button type="button" class="seek" data-seg="69" data-src="smokes">Ver em <time>1:09</time></button></p>
+</li>
+<li class="nade" data-lado="TR" data-tipo="Smoke" data-area="meio" data-busca="ebox nartouthere mostra o lineup no video smoke tr">
+<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
+<h4>Ebox</h4>
+<p class="where">De: NartOutHere mostra o lineup no vídeo</p>
+<p class="nade__ver"><button type="button" class="seek" data-seg="97" data-src="smokes">Ver em <time>1:37</time></button></p>
+</li>
+<li class="nade" data-lado="TR" data-tipo="Smoke" data-area="meio" data-busca="b esquerdo rapida nartouthere mostra o lineup no video smoke tr">
+<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
+<h4>B esquerdo rapida</h4>
+<p class="where">De: NartOutHere mostra o lineup no vídeo</p>
+<p class="nade__ver"><button type="button" class="seek" data-seg="147" data-src="smokes">Ver em <time>2:27</time></button></p>
+</li>
+<li class="nade" data-lado="TR" data-tipo="Smoke" data-area="meio" data-busca="b esquerdo nartouthere mostra o lineup no video smoke tr">
+<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
+<h4>B esquerdo</h4>
+<p class="where">De: NartOutHere mostra o lineup no vídeo</p>
+<p class="nade__ver"><button type="button" class="seek" data-seg="155" data-src="smokes">Ver em <time>2:35</time></button></p>
+</li>
+<li class="nade" data-lado="TR" data-tipo="Smoke" data-area="meio" data-busca="b direito nartouthere mostra o lineup no video smoke tr">
+<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
+<h4>B direito</h4>
+<p class="where">De: NartOutHere mostra o lineup no vídeo</p>
+<p class="nade__ver"><button type="button" class="seek" data-seg="164" data-src="smokes">Ver em <time>2:44</time></button></p>
+</li>
+<li class="nade" data-lado="TR" data-tipo="Smoke" data-area="meio" data-busca="ct nartouthere mostra o lineup no video smoke tr">
+<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
+<h4>CT</h4>
+<p class="where">De: NartOutHere mostra o lineup no vídeo</p>
+<p class="nade__ver"><button type="button" class="seek" data-seg="197" data-src="smokes">Ver em <time>3:17</time></button></p>
+</li>
+<li class="nade" data-lado="TR" data-tipo="Smoke" data-area="meio" data-busca="ct (variante) nartouthere mostra o lineup no video smoke tr">
+<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
+<h4>CT (variante)</h4>
+<p class="where">De: NartOutHere mostra o lineup no vídeo</p>
+<p class="nade__ver"><button type="button" class="seek" data-seg="206" data-src="smokes">Ver em <time>3:26</time></button></p>
+</li>
+<li class="nade" data-lado="TR" data-tipo="Smoke" data-area="meio" data-busca="bridge nartouthere mostra o lineup no video smoke tr">
+<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
+<h4>Bridge</h4>
+<p class="where">De: NartOutHere mostra o lineup no vídeo</p>
+<p class="nade__ver"><button type="button" class="seek" data-seg="262" data-src="smokes">Ver em <time>4:22</time></button></p>
+</li></ul></div>
+  </div>
+</section>
+
+
+<section id="geral" class="sec sec--well">
+  <div class="container">
+    <div class="sec__head"><h2>O que vale para o mapa inteiro</h2></div>
+<div class="sides"><div class="group group--tr"><h3>De TR</h3><ul class="rows"><li>Smoke no sniper é obrigatória em toda execução de B.</li></ul></div></div>
+<div class="group"><h3>Callouts: Lados CT e TR</h3><table class="tbl">
 <thead><tr>
 <th scope="col">Como se fala</th>
 <th scope="col">O que é</th>
@@ -155,66 +414,193 @@
 <tr><td>Beco (Alley)</td><td>Pista saindo do TR spawn em direção ao meio e à metade B</td></tr>
 </tbody></table>
 <p class="warn"><b>Heaven</b> tem dois lugares: a plataforma do A e o ponto elevado das ruins. <b>Double Doors</b> e <b>Mid Doors</b> provavelmente são o mesmo lugar com dois nomes.</p></div>
-</div>
+<div class="group"><h3>Pós-plant</h3><ul class="rows"><li><b>A:</b> plant na fountain, segurado de main e connector.</li><li><b>B:</b> plant no default (segurado de B long, ivy e pillar) ou no pillar (segurado de B long e ivy).</li></ul></div>
+<div class="group"><h3>Notas</h3><ul class="rows"><li>Contagem de callouts: csdb 54 (27 oficiais + 27 da comunidade), totalcsgo 40 linhas / 39 nomes.</li><li>Nenhum patch note específico da Anubis em 2025-2026 apareceu nas fontes lidas.</li><li>Divergências entre fontes em: Heaven, Double/Mid Doors, Back of B x Back Site, lado do plant default.</li><li>As calls estão em português, do jeito que se fala em pug e campeonato brasileiro. O nome em inglês vem entre parênteses, porque é o que você vê em guia, demo e transmissão. Alguns ficaram em inglês de propósito, como banana, pit, xbox e catwalk: ninguém traduz esses. Nome de lugar varia de grupo para grupo; combine com o seu time antes da partida.</li></ul></div>
+  </div>
 </section>
 
-<section id="leia-antes-da-partida" class="sec sec--sheet">
-<div class="container">
-<div class="sec__head"><h2>Leia antes da partida</h2></div>
 
-<div class="sides"><div class="group"><h3 id="de-ct">De CT</h3>
-<ul class="rows"><li>O meio não se segura parado. Ou contesta top mid/water cedo com granada, ou perde o round antes de ele começar.</li><li>A dupla do A segura main e connector de longe e usa o heaven pela altura; quando ficar em desvantagem, recua pelo tunnel.</li><li>A dupla do B divide: um no site, atrás dos pilares ou no back site, e um pelo lado da street, pronto para cair no sniper.</li><li>Opção agressiva: dois CTs tomam double doors e bridge com flash no começo do round, com a AWP segurando a água.</li><li>Retake usa os canais (water, palace) para flanquear o site plantado. Pergunte quais rotas o TR limpou.</li><li>Sem a smoke no sniper, o TR não anda no B. Faça ele gastá-la.</li></ul></div>
-<div class="group"><h3 id="de-tr">De TR</h3>
-<ul class="rows"><li>O jogador da água dá o ritmo do round. Ele é quem decide se o time acelera ou não.</li><li>Water é o atalho para tudo. Tomada silenciosa de água abre split no A e pressão no B ao mesmo tempo.</li><li>Smoke no heaven do A é obrigatória em toda execução de A.</li><li>Smoke no sniper é obrigatória em toda execução de B.</li><li>Confira o ninja antes de plantar no B. Sempre.</li><li>Hold tranquilo de mapa e batida de três frentes nos últimos 25 segundos é o padrão mais forte do B.</li></ul></div></div>
-</div>
-</section>
-
-<section id="setup-ct-padrao-212" class="sec">
-<div class="container">
-<div class="sec__head"><h2>Setup CT padrão (2-1-2)</h2></div>
-<ul class="rows"><li><b>Dois no A:</b> main e connector de longe, com o heaven dando altura.</li><li><b>Um no meio:</b> divide entre bridge e street.</li><li><b>Dois no B:</b> um no site (atrás dos pilares ou back site) e um apoiando pela street, com acesso ao sniper.</li></ul>
-</div>
-</section>
-
-<section id="estrategias-tr" class="sec sec--well">
-<div class="container">
-<div class="sec__head"><h2>Estratégias TR</h2></div>
-<ul class="rows"><li><b>Default:</b> dois em top mid/double doors, um na água, dois em direção ao B long ou ao A main. O da água dita o ritmo.</li><li><b>Tomada de água → split no A:</b> passar pela água em silêncio e bater no A por main e connector juntos, com o heaven smokado.</li><li><b>Execução completa de B:</b> smoke no sniper e na street, flash pelo gate, a dupla do palace entra como segunda onda. Plant no default; hold de gate, palace e back site.</li><li><b>Pressão de meio:</b> brigar bridge/double doors com granada enquanto um lurk passa por baixo pela água, e então tomar a outra rota.</li><li><b>Batida tardia de três frentes no B:</b> controle silencioso e então B por long, palace e street/E-box nos últimos 25 segundos.</li></ul>
-</div>
-</section>
-
-<section id="granadas-chave-conceito-sem-mira-exata" class="sec">
-<div class="container">
-<div class="sec__head"><h2>Granadas-chave (conceito; sem mira exata)</h2></div>
-<table class="tbl">
-<thead><tr>
-<th scope="col">Lado</th>
-<th scope="col">Tipo</th>
-<th scope="col">Alvo</th>
-<th scope="col">Para quê</th>
-</tr></thead><tbody>
-<tr><td>TR</td><td>Smoke</td><td>Heaven (A)</td><td>Apaga a plataforma elevada do CT sobre o main</td></tr>
-<tr><td>TR</td><td>Smoke</td><td>Tunnel / entrada do CT no A</td><td>Corta a rotação</td></tr>
-<tr><td>TR</td><td>Smoke</td><td>Sniper</td><td>Bloqueia o ângulo longo sobre o B. Obrigatória</td></tr>
-<tr><td>TR</td><td>Smoke</td><td>Street</td><td>Corta o movimento do CT para o B</td></tr>
-<tr><td>TR</td><td>Molotov</td><td>Headshot (caixas)</td><td>Nega o ângulo na altura da cabeça no A</td></tr>
-<tr><td>TR</td><td>Flash</td><td>Pelo gate</td><td>Entrada no B</td></tr>
-</tbody></table>
-</div>
-</section>
-
-<section id="pos-plant" class="sec sec--sheet">
-<div class="container">
-<div class="sec__head"><h2>Pós-plant</h2></div>
-<ul class="rows"><li><b>A:</b> plant na fountain, segurado de main e connector.</li><li><b>B:</b> plant no default (segurado de B long, ivy e pillar) ou no pillar (segurado de B long e ivy).</li></ul>
-</div>
-</section>
-
-<section id="notas" class="sec">
-<div class="container">
-<div class="sec__head"><h2>Notas</h2></div>
-<ul class="rows"><li>Contagem de callouts: csdb 54 (27 oficiais + 27 da comunidade), totalcsgo 40 linhas / 39 nomes.</li><li>Nenhum patch note específico da Anubis em 2025-2026 apareceu nas fontes lidas.</li><li>Divergências entre fontes em: Heaven, Double/Mid Doors, Back of B x Back Site, lado do plant default.</li><li>As calls estão em português, do jeito que se fala em pug e campeonato brasileiro. O nome em inglês vem entre parênteses, porque é o que você vê em guia, demo e transmissão. Alguns ficaram em inglês de propósito, como banana, pit, xbox e catwalk: ninguém traduz esses. Nome de lugar varia de grupo para grupo; combine com o seu time antes da partida.</li></ul>
-</div>
+<section id="granadas" class="sec sec--sheet">
+  <div class="container">
+    <div class="sec__head">
+      <h2>Todas as granadas</h2>
+      <p class="lead">As 26 granadas do vídeo de smokes, cada uma no seu segundo. A mira e o arremesso estão no vídeo: clique no horário. As de barra grossa são as essenciais.</p>
+    </div>
+    <div class="filtros" role="group" aria-label="Filtrar granadas">
+      <label class="busca"><span>Buscar</span>
+        <input type="search" id="f-busca" placeholder="janela, cave, banana…" autocomplete="off"></label>
+      <div class="pills" data-filtro="lado">
+        <button type="button" data-v="" aria-pressed="true">TR e CT</button>
+        <button type="button" data-v="TR" aria-pressed="false">TR</button>
+        <button type="button" data-v="CT" aria-pressed="false">CT</button>
+      </div>
+      <div class="pills" data-filtro="tipo">
+        <button type="button" data-v="" aria-pressed="true">Tudo</button>
+        <button type="button" data-v="Smoke" aria-pressed="false">Smoke</button>
+        <button type="button" data-v="Flash" aria-pressed="false">Flash</button>
+        <button type="button" data-v="Molotov" aria-pressed="false">Molotov</button>
+        <button type="button" data-v="HE" aria-pressed="false">HE</button>
+      </div>
+      <p class="conta" id="conta" aria-live="polite"></p>
+    </div>
+<ul class="nades"><li class="nade" data-lado="TR" data-tipo="Smoke" data-area="meio" data-busca="window nartouthere mostra o lineup no video smoke tr">
+<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
+<h4>Window</h4>
+<p class="where">De: NartOutHere mostra o lineup no vídeo</p>
+<p class="nade__ver"><button type="button" class="seek" data-seg="49" data-src="smokes">Ver em <time>0:49</time></button></p>
+</li>
+<li class="nade" data-lado="TR" data-tipo="Smoke" data-area="meio" data-busca="house nartouthere mostra o lineup no video smoke tr">
+<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
+<h4>House</h4>
+<p class="where">De: NartOutHere mostra o lineup no vídeo</p>
+<p class="nade__ver"><button type="button" class="seek" data-seg="56" data-src="smokes">Ver em <time>0:56</time></button></p>
+</li>
+<li class="nade" data-lado="TR" data-tipo="Smoke" data-area="meio" data-busca="camera do meio nartouthere mostra o lineup no video smoke tr">
+<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
+<h4>Camera do meio</h4>
+<p class="where">De: NartOutHere mostra o lineup no vídeo</p>
+<p class="nade__ver"><button type="button" class="seek" data-seg="69" data-src="smokes">Ver em <time>1:09</time></button></p>
+</li>
+<li class="nade" data-lado="TR" data-tipo="Smoke" data-area="a" data-busca="temple do meio nartouthere mostra o lineup no video smoke tr">
+<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
+<h4>Temple do meio</h4>
+<p class="where">De: NartOutHere mostra o lineup no vídeo</p>
+<p class="nade__ver"><button type="button" class="seek" data-seg="80" data-src="smokes">Ver em <time>1:20</time></button></p>
+</li>
+<li class="nade" data-lado="TR" data-tipo="Smoke" data-area="b" data-busca="cave nartouthere mostra o lineup no video smoke tr">
+<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
+<h4>Cave</h4>
+<p class="where">De: NartOutHere mostra o lineup no vídeo</p>
+<p class="nade__ver"><button type="button" class="seek" data-seg="89" data-src="smokes">Ver em <time>1:29</time></button></p>
+</li>
+<li class="nade" data-lado="TR" data-tipo="Smoke" data-area="meio" data-busca="ebox nartouthere mostra o lineup no video smoke tr">
+<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
+<h4>Ebox</h4>
+<p class="where">De: NartOutHere mostra o lineup no vídeo</p>
+<p class="nade__ver"><button type="button" class="seek" data-seg="97" data-src="smokes">Ver em <time>1:37</time></button></p>
+</li>
+<li class="nade" data-lado="TR" data-tipo="Smoke" data-area="b" data-busca="cave fundo nartouthere mostra o lineup no video smoke tr">
+<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
+<h4>Cave fundo</h4>
+<p class="where">De: NartOutHere mostra o lineup no vídeo</p>
+<p class="nade__ver"><button type="button" class="seek" data-seg="105" data-src="smokes">Ver em <time>1:45</time></button></p>
+</li>
+<li class="nade" data-lado="TR" data-tipo="Smoke" data-area="b" data-busca="cave fundo (variante) nartouthere mostra o lineup no video smoke tr">
+<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
+<h4>Cave fundo (variante)</h4>
+<p class="where">De: NartOutHere mostra o lineup no vídeo</p>
+<p class="nade__ver"><button type="button" class="seek" data-seg="118" data-src="smokes">Ver em <time>1:58</time></button></p>
+</li>
+<li class="nade" data-lado="TR" data-tipo="Smoke" data-area="b" data-busca="lurk do b main nartouthere mostra o lineup no video smoke tr">
+<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
+<h4>Lurk do B main</h4>
+<p class="where">De: NartOutHere mostra o lineup no vídeo</p>
+<p class="nade__ver"><button type="button" class="seek" data-seg="132" data-src="smokes">Ver em <time>2:12</time></button></p>
+</li>
+<li class="nade" data-lado="TR" data-tipo="Smoke" data-area="b" data-busca="lurk do b nartouthere mostra o lineup no video smoke tr">
+<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
+<h4>Lurk do B</h4>
+<p class="where">De: NartOutHere mostra o lineup no vídeo</p>
+<p class="nade__ver"><button type="button" class="seek" data-seg="140" data-src="smokes">Ver em <time>2:20</time></button></p>
+</li>
+<li class="nade" data-lado="TR" data-tipo="Smoke" data-area="meio" data-busca="b esquerdo rapida nartouthere mostra o lineup no video smoke tr">
+<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
+<h4>B esquerdo rapida</h4>
+<p class="where">De: NartOutHere mostra o lineup no vídeo</p>
+<p class="nade__ver"><button type="button" class="seek" data-seg="147" data-src="smokes">Ver em <time>2:27</time></button></p>
+</li>
+<li class="nade" data-lado="TR" data-tipo="Smoke" data-area="meio" data-busca="b esquerdo nartouthere mostra o lineup no video smoke tr">
+<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
+<h4>B esquerdo</h4>
+<p class="where">De: NartOutHere mostra o lineup no vídeo</p>
+<p class="nade__ver"><button type="button" class="seek" data-seg="155" data-src="smokes">Ver em <time>2:35</time></button></p>
+</li>
+<li class="nade" data-lado="TR" data-tipo="Smoke" data-area="meio" data-busca="b direito nartouthere mostra o lineup no video smoke tr">
+<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
+<h4>B direito</h4>
+<p class="where">De: NartOutHere mostra o lineup no vídeo</p>
+<p class="nade__ver"><button type="button" class="seek" data-seg="164" data-src="smokes">Ver em <time>2:44</time></button></p>
+</li>
+<li class="nade" data-lado="TR" data-tipo="Smoke" data-area="b" data-busca="parede de smokes do b, esquerda e direita nartouthere mostra o lineup no video smoke tr">
+<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
+<h4>Parede de smokes do B, esquerda e direita</h4>
+<p class="where">De: NartOutHere mostra o lineup no vídeo</p>
+<p class="nade__ver"><button type="button" class="seek" data-seg="175" data-src="smokes">Ver em <time>2:55</time></button></p>
+</li>
+<li class="nade" data-lado="TR" data-tipo="Smoke" data-area="a" data-busca="temple do b nartouthere mostra o lineup no video smoke tr">
+<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
+<h4>Temple do B</h4>
+<p class="where">De: NartOutHere mostra o lineup no vídeo</p>
+<p class="nade__ver"><button type="button" class="seek" data-seg="184" data-src="smokes">Ver em <time>3:04</time></button></p>
+</li>
+<li class="nade" data-lado="TR" data-tipo="Smoke" data-area="a" data-busca="temple nartouthere mostra o lineup no video smoke tr">
+<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
+<h4>Temple</h4>
+<p class="where">De: NartOutHere mostra o lineup no vídeo</p>
+<p class="nade__ver"><button type="button" class="seek" data-seg="191" data-src="smokes">Ver em <time>3:11</time></button></p>
+</li>
+<li class="nade" data-lado="TR" data-tipo="Smoke" data-area="meio" data-busca="ct nartouthere mostra o lineup no video smoke tr">
+<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
+<h4>CT</h4>
+<p class="where">De: NartOutHere mostra o lineup no vídeo</p>
+<p class="nade__ver"><button type="button" class="seek" data-seg="197" data-src="smokes">Ver em <time>3:17</time></button></p>
+</li>
+<li class="nade" data-lado="TR" data-tipo="Smoke" data-area="meio" data-busca="ct (variante) nartouthere mostra o lineup no video smoke tr">
+<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
+<h4>CT (variante)</h4>
+<p class="where">De: NartOutHere mostra o lineup no vídeo</p>
+<p class="nade__ver"><button type="button" class="seek" data-seg="206" data-src="smokes">Ver em <time>3:26</time></button></p>
+</li>
+<li class="nade" data-lado="TR" data-tipo="Smoke" data-area="a" data-busca="a main a partir do spawn nartouthere mostra o lineup no video smoke tr">
+<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
+<h4>A main a partir do spawn</h4>
+<p class="where">De: NartOutHere mostra o lineup no vídeo</p>
+<p class="nade__ver"><button type="button" class="seek" data-seg="212" data-src="smokes">Ver em <time>3:32</time></button></p>
+</li>
+<li class="nade" data-lado="TR" data-tipo="Smoke" data-area="a" data-busca="a main a partir da agua nartouthere mostra o lineup no video smoke tr">
+<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
+<h4>A main a partir da agua</h4>
+<p class="where">De: NartOutHere mostra o lineup no vídeo</p>
+<p class="nade__ver"><button type="button" class="seek" data-seg="217" data-src="smokes">Ver em <time>3:37</time></button></p>
+</li>
+<li class="nade" data-lado="TR" data-tipo="Smoke" data-area="a" data-busca="heaven nartouthere mostra o lineup no video smoke tr">
+<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
+<h4>Heaven</h4>
+<p class="where">De: NartOutHere mostra o lineup no vídeo</p>
+<p class="nade__ver"><button type="button" class="seek" data-seg="226" data-src="smokes">Ver em <time>3:46</time></button></p>
+</li>
+<li class="nade" data-lado="TR" data-tipo="Smoke" data-area="a" data-busca="heaven do a nartouthere mostra o lineup no video smoke tr">
+<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
+<h4>Heaven do A</h4>
+<p class="where">De: NartOutHere mostra o lineup no vídeo</p>
+<p class="nade__ver"><button type="button" class="seek" data-seg="236" data-src="smokes">Ver em <time>3:56</time></button></p>
+</li>
+<li class="nade" data-lado="TR" data-tipo="Smoke" data-area="a" data-busca="camera do a a partir dos tapetes nartouthere mostra o lineup no video smoke tr">
+<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
+<h4>Camera do A a partir dos tapetes</h4>
+<p class="where">De: NartOutHere mostra o lineup no vídeo</p>
+<p class="nade__ver"><button type="button" class="seek" data-seg="244" data-src="smokes">Ver em <time>4:04</time></button></p>
+</li>
+<li class="nade" data-lado="TR" data-tipo="Smoke" data-area="a" data-busca="camera do a a partir do main nartouthere mostra o lineup no video smoke tr">
+<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
+<h4>Camera do A a partir do main</h4>
+<p class="where">De: NartOutHere mostra o lineup no vídeo</p>
+<p class="nade__ver"><button type="button" class="seek" data-seg="251" data-src="smokes">Ver em <time>4:11</time></button></p>
+</li>
+<li class="nade" data-lado="TR" data-tipo="Smoke" data-area="a" data-busca="a main a partir do ct nartouthere mostra o lineup no video smoke tr">
+<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
+<h4>A main a partir do CT</h4>
+<p class="where">De: NartOutHere mostra o lineup no vídeo</p>
+<p class="nade__ver"><button type="button" class="seek" data-seg="257" data-src="smokes">Ver em <time>4:17</time></button></p>
+</li>
+<li class="nade" data-lado="TR" data-tipo="Smoke" data-area="meio" data-busca="bridge nartouthere mostra o lineup no video smoke tr">
+<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
+<h4>Bridge</h4>
+<p class="where">De: NartOutHere mostra o lineup no vídeo</p>
+<p class="nade__ver"><button type="button" class="seek" data-seg="262" data-src="smokes">Ver em <time>4:22</time></button></p>
+</li></ul>
+    <p class="vazio" id="vazio" hidden>Nenhuma granada com esses filtros.</p>
+  </div>
 </section>
 
 </main>
@@ -222,9 +608,11 @@
 <footer class="colophon">
   <div class="container">
     <p>Radar oficial do jogo, extraído dos arquivos. csdb.gg/maps/anubis, totalcsgo.com/callouts/anubis.</p>
+    <p>Vídeos de terceiros, embutidos do YouTube e creditados na seção do vídeo.</p>
     <p> O jogo muda: teste cada granada e cada posição antes de levar para a partida.</p>
   </div>
 </footer>
 
+<script src="js/mapa.js" defer></script>
 </body>
 </html>

@@ -49,9 +49,35 @@ py = (pos_y - mundo_y) / scale
 
 Isso vale se mais tarde quisermos posicionar marcadores com precisão em vez de no olho.
 
+## Os vídeos e as granadas
+
+`videos.json` guarda, por mapa, dois vídeos com os capítulos já em português:
+
+- **guia** — o vídeo de mapa inteiro (WilsonCS2 para Ancient, Dust II, Inferno e Mirage; Tigerr para Anubis, Cache e Nuke). Os capítulos viram o índice do player e, quando falam de uma área, aparecem como "Ver no vídeo" dentro da seção daquele bombsite.
+- **smokes** — o vídeo de lineups do NartOutHere, com um capítulo por smoke. Nos mapas sem lineup escrito, esses capítulos **são** a lista de granadas da página.
+
+`granadas-<mapa>.json` traz o lineup escrito, onde existe. Campos: `lado`, `tipo`, `alvo`, `de_onde`, `mira`, `arremesso`, `segundo`, `essencial`, `area` (`a`, `b`, `meio`, e em alguns mapas `long` ou `banana`, que a página dobra em A e B), `fonte` (`guia` ou `smokes`) e `video`.
+
+`mira` e `arremesso` podem ser `null`: aí o cartão mostra só o horário, e o lineup fica no vídeo.
+
+| Arquivo | Granadas | Veio de |
+|---|---|---|
+| `granadas-mirage.json` | 46 | transcrição do vídeo, com mira |
+| `granadas-dust2.json` | 61 | transcrição do vídeo, com mira |
+| `granadas-ancient.json` | 70 | índice do comentário fixado do WilsonCS2 |
+| `granadas-inferno.json` | 63 | índice do comentário fixado do WilsonCS2 |
+
+Anubis, Cache e Nuke ainda não têm arquivo: a página monta a lista a partir dos capítulos do vídeo de smokes. Para dar a eles a profundidade da Mirage, o caminho é transcrever o vídeo e escrever mira e arremesso, um mapa de cada vez.
+
+## Como a página se organiza
+
+Não é mais uma seção por tipo de conteúdo. O gerador distribui tudo entre **Bomb A**, **Bomb B** e **Meio e rotas**, olhando as palavras de cada título, bullet e granada (`ferramentas/gerar.py`, as expressões `RE_A`, `RE_B` e `RE_M`). O que não cita área nenhuma cai em "O que vale para o mapa inteiro".
+
+Se um conselho aparecer na área errada, o conserto é na frase do markdown ou nas expressões do gerador.
+
 ## O que ficou diferente entre os mapas
 
-**A Mirage é mais profunda que as outras seis.** Ela veio de um vídeo-guia inteiro, com transcrição: tem timings medidos, funções detalhadas por posição e 46 granadas com mira e arremesso descritos, cada uma linkada ao minuto do vídeo.
+**A Mirage e a Dust II são mais profundas que as outras cinco.** Ela veio de um vídeo-guia inteiro, com transcrição: tem timings medidos, funções detalhadas por posição e 46 granadas com mira e arremesso descritos, cada uma linkada ao minuto do vídeo.
 
 As outras seis foram montadas a partir de guias escritos (csdb.gg, totalcsgo.com, boostpirate.com, skinsmonkey.com). Elas têm callouts completos, setups, estratégias e **quais** granadas usar e para quê — mas **não** têm mira nem arremesso, e não têm minutagem de vídeo.
 

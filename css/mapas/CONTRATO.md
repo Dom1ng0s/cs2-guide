@@ -50,14 +50,23 @@ as lavagens, tudo) vai dentro de `.m-<mapa>`.
 .slab              barra preta do topo          .slab__mark  a marca
 .jump              índice de seções             .jump a
 .mhero             o herói, fundo --sheet       .mhero h1  .lead  .mhero__meta
-.mhero figure      o radar                      .mhero img  figcaption
+.mhero__radar      o radar                      .radar  .radar__cap
+.pin               alfinete de bombsite         .pin--a  .pin--b  .pin--meio
+.andares           troca de andar (só Nuke)
 .sec               seção comum                  .sec__head  .sec h2  .sec h3
+.sec--area         seção de um bombsite         .eyebrow   o nome do mapa acima do h2
 .sec--sheet        seção sobre a folha clara    .sec--well   seção sobre papel 2
+.sec--dark         a seção do vídeo, fundo escuro
+.teatro            player + índice              .frame  .frame__icon  .caps  .tabs
+.verno             "ver no vídeo", dentro de um bombsite
 .group             um bloco com h3 + conteúdo
+.group--ct  --tr   os dois lados, com o rótulo colorido
+.group-set         a grade de tabelas de callout
 .rows  .rows li    listas de conselho
 .sides             duas colunas (CT e TR)
-.tbl  th  td       tabelas de callout e granada
-.nades  .nade      cartões de granada (só Mirage)
+.tbl  th  td       tabelas de callout
+.filtros  .pills   os filtros das granadas      .busca  .conta
+.nades  .nade      cartões de granada (todos os mapas)  .nade h4  .chip  .seek
 .warn              aviso com fio na lateral
 .colophon          rodapé
 ```
@@ -94,3 +103,17 @@ cansar a vista, você foi longe demais.
 
 Alguém que abre as sete páginas em sete abas deve reconhecer o mapa pela cor antes
 de ler o título, e ainda assim sentir que é o mesmo guia. Atmosfera, não fantasia.
+
+
+## O que é novo desde a primeira rodada
+
+O esqueleto cresceu: a página agora se divide por bombsite, tem a seção escura do
+vídeo e os filtros de granada. Três avisos para quem vestir um mapa:
+
+- **A seção do vídeo é escura de propósito** (`.sec--dark`, fundo `--color-ink`).
+  Se o seu mapa é claro, ela é o respiro. Pode trocar o tom, mas tem que continuar
+  escura o bastante para o player não brigar com o fundo.
+- **`.frame__icon` usa `--key` como cor do botão de play.** Se o seu `--key` for
+  claro demais, a seta branca some: escureça só esse uso.
+- **O alfinete (`.pin`) fica por cima do radar** com um halo claro. Se o seu radar
+  tiver fundo próprio, confira o contraste do halo.

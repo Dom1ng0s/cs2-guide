@@ -79,7 +79,7 @@ html:root {
 }
 
 /* o radar pousa numa pedra, em vez de flutuar no vazio */
-.m-inferno .mhero figure > span {
+.m-inferno .mhero__radar .radar {
   background-color: var(--inf-ledge);
   box-shadow: 0 0 0 1px var(--color-rule);
 }

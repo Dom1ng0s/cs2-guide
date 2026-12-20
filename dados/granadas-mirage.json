@@ -9,7 +9,8 @@
   "arremesso": "Segure D e jump throw",
   "segundo": 6374,
   "essencial": true,
-  "video": "https://www.youtube.com/watch?v=QJwsgHg0dKE&t=6374s"
+  "video": "https://www.youtube.com/watch?v=QJwsgHg0dKE&t=6374s",
+  "area": "Meio"
  },
  {
   "id": "t2",
@@ -21,7 +22,8 @@
   "arremesso": "Clique esquerdo",
   "segundo": 6384,
   "essencial": true,
-  "video": "https://www.youtube.com/watch?v=QJwsgHg0dKE&t=6384s"
+  "video": "https://www.youtube.com/watch?v=QJwsgHg0dKE&t=6384s",
+  "area": "Meio"
  },
  {
   "id": "t3",
@@ -33,7 +35,8 @@
   "arremesso": "Jump throw ainda agachado",
   "segundo": 6389,
   "essencial": true,
-  "video": "https://www.youtube.com/watch?v=QJwsgHg0dKE&t=6389s"
+  "video": "https://www.youtube.com/watch?v=QJwsgHg0dKE&t=6389s",
+  "area": "Meio"
  },
  {
   "id": "t4",
@@ -45,7 +48,8 @@
   "arremesso": "Shift andando, clique esquerdo",
   "segundo": 6490,
   "essencial": true,
-  "video": "https://www.youtube.com/watch?v=QJwsgHg0dKE&t=6490s"
+  "video": "https://www.youtube.com/watch?v=QJwsgHg0dKE&t=6490s",
+  "area": "Meio"
  },
  {
   "id": "t5",
@@ -57,7 +61,8 @@
   "arremesso": "Shift andando, clique esquerdo",
   "segundo": 6499,
   "essencial": true,
-  "video": "https://www.youtube.com/watch?v=QJwsgHg0dKE&t=6499s"
+  "video": "https://www.youtube.com/watch?v=QJwsgHg0dKE&t=6499s",
+  "area": "Meio"
  },
  {
   "id": "t6",
@@ -69,7 +74,8 @@
   "arremesso": "Clique esquerdo",
   "segundo": 6461,
   "essencial": false,
-  "video": "https://www.youtube.com/watch?v=QJwsgHg0dKE&t=6461s"
+  "video": "https://www.youtube.com/watch?v=QJwsgHg0dKE&t=6461s",
+  "area": "Meio"
  },
  {
   "id": "t7",
@@ -81,7 +87,8 @@
   "arremesso": "Correndo, clique esquerdo",
   "segundo": 6447,
   "essencial": true,
-  "video": "https://www.youtube.com/watch?v=QJwsgHg0dKE&t=6447s"
+  "video": "https://www.youtube.com/watch?v=QJwsgHg0dKE&t=6447s",
+  "area": "Meio"
  },
  {
   "id": "t8",
@@ -93,7 +100,8 @@
   "arremesso": "Clique esquerdo",
   "segundo": 6457,
   "essencial": false,
-  "video": "https://www.youtube.com/watch?v=QJwsgHg0dKE&t=6457s"
+  "video": "https://www.youtube.com/watch?v=QJwsgHg0dKE&t=6457s",
+  "area": "Meio"
  },
  {
   "id": "t9",
@@ -105,7 +113,8 @@
   "arremesso": "Parado, clique esquerdo. Correndo, ela bate na parede",
   "segundo": 6473,
   "essencial": false,
-  "video": "https://www.youtube.com/watch?v=QJwsgHg0dKE&t=6473s"
+  "video": "https://www.youtube.com/watch?v=QJwsgHg0dKE&t=6473s",
+  "area": "Meio"
  },
  {
   "id": "t10",
@@ -117,7 +126,8 @@
   "arremesso": "Clique esquerdo",
   "segundo": 6404,
   "essencial": true,
-  "video": "https://www.youtube.com/watch?v=QJwsgHg0dKE&t=6404s"
+  "video": "https://www.youtube.com/watch?v=QJwsgHg0dKE&t=6404s",
+  "area": "Meio"
  },
  {
   "id": "t11",
@@ -129,7 +139,8 @@
   "arremesso": "Clique esquerdo",
   "segundo": 6507,
   "essencial": false,
-  "video": "https://www.youtube.com/watch?v=QJwsgHg0dKE&t=6507s"
+  "video": "https://www.youtube.com/watch?v=QJwsgHg0dKE&t=6507s",
+  "area": "Meio"
  },
  {
   "id": "t12",
@@ -141,7 +152,8 @@
   "arremesso": "Botão direito com pulo e suba",
   "segundo": 4652,
   "essencial": false,
-  "video": "https://www.youtube.com/watch?v=QJwsgHg0dKE&t=4652s"
+  "video": "https://www.youtube.com/watch?v=QJwsgHg0dKE&t=4652s",
+  "area": "Meio"
  },
  {
   "id": "t13",
@@ -153,7 +165,8 @@
   "arremesso": "Jump throw nas duas",
   "segundo": 6211,
   "essencial": true,
-  "video": "https://www.youtube.com/watch?v=QJwsgHg0dKE&t=6211s"
+  "video": "https://www.youtube.com/watch?v=QJwsgHg0dKE&t=6211s",
+  "area": "A"
  },
  {
   "id": "t14",
@@ -165,7 +178,8 @@
   "arremesso": "Jungle: esquerdo. Stairs: esquerdo + direito com pulo",
   "segundo": 6227,
   "essencial": true,
-  "video": "https://www.youtube.com/watch?v=QJwsgHg0dKE&t=6227s"
+  "video": "https://www.youtube.com/watch?v=QJwsgHg0dKE&t=6227s",
+  "area": "A"
  },
  {
   "id": "t15",
@@ -177,7 +191,8 @@
   "arremesso": "Jump throw",
   "segundo": 6191,
   "essencial": false,
-  "video": "https://www.youtube.com/watch?v=QJwsgHg0dKE&t=6191s"
+  "video": "https://www.youtube.com/watch?v=QJwsgHg0dKE&t=6191s",
+  "area": "A"
  },
  {
   "id": "t16",
@@ -189,7 +204,8 @@
   "arremesso": "Clique esquerdo",
   "segundo": 6252,
   "essencial": false,
-  "video": "https://www.youtube.com/watch?v=QJwsgHg0dKE&t=6252s"
+  "video": "https://www.youtube.com/watch?v=QJwsgHg0dKE&t=6252s",
+  "area": "A"
  },
  {
   "id": "t17",
@@ -201,7 +217,8 @@
   "arremesso": "Clique esquerdo",
   "segundo": 6272,
   "essencial": false,
-  "video": "https://www.youtube.com/watch?v=QJwsgHg0dKE&t=6272s"
+  "video": "https://www.youtube.com/watch?v=QJwsgHg0dKE&t=6272s",
+  "area": "A"
  },
  {
   "id": "t18",
@@ -213,7 +230,8 @@
   "arremesso": "Correndo, clique esquerdo",
   "segundo": 6282,
   "essencial": false,
-  "video": "https://www.youtube.com/watch?v=QJwsgHg0dKE&t=6282s"
+  "video": "https://www.youtube.com/watch?v=QJwsgHg0dKE&t=6282s",
+  "area": "A"
  },
  {
   "id": "t19",
@@ -225,7 +243,8 @@
   "arremesso": "Correndo com jump throw",
   "segundo": 6306,
   "essencial": true,
-  "video": "https://www.youtube.com/watch?v=QJwsgHg0dKE&t=6306s"
+  "video": "https://www.youtube.com/watch?v=QJwsgHg0dKE&t=6306s",
+  "area": "A"
  },
  {
   "id": "t20",
@@ -237,7 +256,8 @@
   "arremesso": "Veja o movimento no vídeo",
   "segundo": 6322,
   "essencial": true,
-  "video": "https://www.youtube.com/watch?v=QJwsgHg0dKE&t=6322s"
+  "video": "https://www.youtube.com/watch?v=QJwsgHg0dKE&t=6322s",
+  "area": "A"
  },
  {
   "id": "t21",
@@ -249,7 +269,8 @@
   "arremesso": "Correndo com jump throw",
   "segundo": 6339,
   "essencial": false,
-  "video": "https://www.youtube.com/watch?v=QJwsgHg0dKE&t=6339s"
+  "video": "https://www.youtube.com/watch?v=QJwsgHg0dKE&t=6339s",
+  "area": "A"
  },
  {
   "id": "t22",
@@ -261,7 +282,8 @@
   "arremesso": "Smoke, flash, arma na mão",
   "segundo": 6355,
   "essencial": false,
-  "video": "https://www.youtube.com/watch?v=QJwsgHg0dKE&t=6355s"
+  "video": "https://www.youtube.com/watch?v=QJwsgHg0dKE&t=6355s",
+  "area": "A"
  },
  {
   "id": "t23",
@@ -273,7 +295,8 @@
   "arremesso": "Corra e solte quando a mira chegar ao topo da luz",
   "segundo": 6178,
   "essencial": false,
-  "video": "https://www.youtube.com/watch?v=QJwsgHg0dKE&t=6178s"
+  "video": "https://www.youtube.com/watch?v=QJwsgHg0dKE&t=6178s",
+  "area": "A"
  },
  {
   "id": "t24",
@@ -285,7 +308,8 @@
   "arremesso": "Clique esquerdo",
   "segundo": 5559,
   "essencial": false,
-  "video": "https://www.youtube.com/watch?v=QJwsgHg0dKE&t=5559s"
+  "video": "https://www.youtube.com/watch?v=QJwsgHg0dKE&t=5559s",
+  "area": "A"
  },
  {
   "id": "t25",
@@ -297,7 +321,8 @@
   "arremesso": "Jump throw",
   "segundo": 6521,
   "essencial": true,
-  "video": "https://www.youtube.com/watch?v=QJwsgHg0dKE&t=6521s"
+  "video": "https://www.youtube.com/watch?v=QJwsgHg0dKE&t=6521s",
+  "area": "B"
  },
  {
   "id": "t26",
@@ -309,7 +334,8 @@
   "arremesso": "Clique esquerdo",
   "segundo": 6543,
   "essencial": false,
-  "video": "https://www.youtube.com/watch?v=QJwsgHg0dKE&t=6543s"
+  "video": "https://www.youtube.com/watch?v=QJwsgHg0dKE&t=6543s",
+  "area": "B"
  },
  {
   "id": "t27",
@@ -321,7 +347,8 @@
   "arremesso": "Veja as duas no vídeo",
   "segundo": 6568,
   "essencial": true,
-  "video": "https://www.youtube.com/watch?v=QJwsgHg0dKE&t=6568s"
+  "video": "https://www.youtube.com/watch?v=QJwsgHg0dKE&t=6568s",
+  "area": "B"
  },
  {
   "id": "t28",
@@ -333,7 +360,8 @@
   "arremesso": "Veja a sequência no vídeo",
   "segundo": 5902,
   "essencial": false,
-  "video": "https://www.youtube.com/watch?v=QJwsgHg0dKE&t=5902s"
+  "video": "https://www.youtube.com/watch?v=QJwsgHg0dKE&t=5902s",
+  "area": "B"
  },
  {
   "id": "t29",
@@ -345,7 +373,8 @@
   "arremesso": "Botão direito, vire e depois abra",
   "segundo": 4850,
   "essencial": false,
-  "video": "https://www.youtube.com/watch?v=QJwsgHg0dKE&t=4850s"
+  "video": "https://www.youtube.com/watch?v=QJwsgHg0dKE&t=4850s",
+  "area": "B"
  },
  {
   "id": "t30",
@@ -357,7 +386,8 @@
   "arremesso": "Jump throw",
   "segundo": 3938,
   "essencial": false,
-  "video": "https://www.youtube.com/watch?v=QJwsgHg0dKE&t=3938s"
+  "video": "https://www.youtube.com/watch?v=QJwsgHg0dKE&t=3938s",
+  "area": "A"
  },
  {
   "id": "c1",
@@ -369,7 +399,8 @@
   "arremesso": "Correndo com jump throw",
   "segundo": 328,
   "essencial": true,
-  "video": "https://www.youtube.com/watch?v=QJwsgHg0dKE&t=328s"
+  "video": "https://www.youtube.com/watch?v=QJwsgHg0dKE&t=328s",
+  "area": "Meio"
  },
  {
   "id": "c2",
@@ -381,7 +412,8 @@
   "arremesso": "Correndo, clique esquerdo",
   "segundo": 893,
   "essencial": true,
-  "video": "https://www.youtube.com/watch?v=QJwsgHg0dKE&t=893s"
+  "video": "https://www.youtube.com/watch?v=QJwsgHg0dKE&t=893s",
+  "area": "A"
  },
  {
   "id": "c3",
@@ -393,7 +425,8 @@
   "arremesso": "Correndo, sem pular",
   "segundo": 925,
   "essencial": false,
-  "video": "https://www.youtube.com/watch?v=QJwsgHg0dKE&t=925s"
+  "video": "https://www.youtube.com/watch?v=QJwsgHg0dKE&t=925s",
+  "area": "Meio"
  },
  {
   "id": "c4",
@@ -405,7 +438,8 @@
   "arremesso": "Clique esquerdo",
   "segundo": 440,
   "essencial": true,
-  "video": "https://www.youtube.com/watch?v=QJwsgHg0dKE&t=440s"
+  "video": "https://www.youtube.com/watch?v=QJwsgHg0dKE&t=440s",
+  "area": "A"
  },
  {
   "id": "c5",
@@ -417,7 +451,8 @@
   "arremesso": "Shift andando, clique esquerdo",
   "segundo": 1485,
   "essencial": false,
-  "video": "https://www.youtube.com/watch?v=QJwsgHg0dKE&t=1485s"
+  "video": "https://www.youtube.com/watch?v=QJwsgHg0dKE&t=1485s",
+  "area": "A"
  },
  {
   "id": "c6",
@@ -429,7 +464,8 @@
   "arremesso": "Clique esquerdo",
   "segundo": 1586,
   "essencial": false,
-  "video": "https://www.youtube.com/watch?v=QJwsgHg0dKE&t=1586s"
+  "video": "https://www.youtube.com/watch?v=QJwsgHg0dKE&t=1586s",
+  "area": "A"
  },
  {
   "id": "c7",
@@ -441,7 +477,8 @@
   "arremesso": "Botão direito com pulo",
   "segundo": 1779,
   "essencial": true,
-  "video": "https://www.youtube.com/watch?v=QJwsgHg0dKE&t=1779s"
+  "video": "https://www.youtube.com/watch?v=QJwsgHg0dKE&t=1779s",
+  "area": "Meio"
  },
  {
   "id": "c8",
@@ -453,7 +490,8 @@
   "arremesso": "Ande com shift; no meio da janela, corra e clique esquerdo",
   "segundo": 2060,
   "essencial": false,
-  "video": "https://www.youtube.com/watch?v=QJwsgHg0dKE&t=2060s"
+  "video": "https://www.youtube.com/watch?v=QJwsgHg0dKE&t=2060s",
+  "area": "Meio"
  },
  {
   "id": "c9",
@@ -465,7 +503,8 @@
   "arremesso": "Esquerdo + direito com pulo",
   "segundo": 2896,
   "essencial": true,
-  "video": "https://www.youtube.com/watch?v=QJwsgHg0dKE&t=2896s"
+  "video": "https://www.youtube.com/watch?v=QJwsgHg0dKE&t=2896s",
+  "area": "Meio"
  },
  {
   "id": "c10",
@@ -477,7 +516,8 @@
   "arremesso": "Shift andando, clique esquerdo",
   "segundo": 2850,
   "essencial": false,
-  "video": "https://www.youtube.com/watch?v=QJwsgHg0dKE&t=2850s"
+  "video": "https://www.youtube.com/watch?v=QJwsgHg0dKE&t=2850s",
+  "area": "Meio"
  },
  {
   "id": "c11",
@@ -489,7 +529,8 @@
   "arremesso": "Clique esquerdo",
   "segundo": 2878,
   "essencial": false,
-  "video": "https://www.youtube.com/watch?v=QJwsgHg0dKE&t=2878s"
+  "video": "https://www.youtube.com/watch?v=QJwsgHg0dKE&t=2878s",
+  "area": "Meio"
  },
  {
   "id": "c12",
@@ -501,7 +542,8 @@
   "arremesso": "Correndo, clique esquerdo",
   "segundo": 2917,
   "essencial": false,
-  "video": "https://www.youtube.com/watch?v=QJwsgHg0dKE&t=2917s"
+  "video": "https://www.youtube.com/watch?v=QJwsgHg0dKE&t=2917s",
+  "area": "Meio"
  },
  {
   "id": "c13",
@@ -513,7 +555,8 @@
   "arremesso": "Correndo com jump throw",
   "segundo": 2931,
   "essencial": false,
-  "video": "https://www.youtube.com/watch?v=QJwsgHg0dKE&t=2931s"
+  "video": "https://www.youtube.com/watch?v=QJwsgHg0dKE&t=2931s",
+  "area": "Meio"
  },
  {
   "id": "c14",
@@ -525,7 +568,8 @@
   "arremesso": "Correndo, clique esquerdo. Não exige precisão",
   "segundo": 3314,
   "essencial": false,
-  "video": "https://www.youtube.com/watch?v=QJwsgHg0dKE&t=3314s"
+  "video": "https://www.youtube.com/watch?v=QJwsgHg0dKE&t=3314s",
+  "area": "B"
  },
  {
   "id": "c15",
@@ -537,7 +581,8 @@
   "arremesso": "Solte e saia",
   "segundo": 3478,
   "essencial": true,
-  "video": "https://www.youtube.com/watch?v=QJwsgHg0dKE&t=3478s"
+  "video": "https://www.youtube.com/watch?v=QJwsgHg0dKE&t=3478s",
+  "area": "B"
  },
  {
   "id": "c16",
@@ -549,6 +594,7 @@
   "arremesso": "Esquerdo + direito",
   "segundo": 3635,
   "essencial": false,
-  "video": "https://www.youtube.com/watch?v=QJwsgHg0dKE&t=3635s"
+  "video": "https://www.youtube.com/watch?v=QJwsgHg0dKE&t=3635s",
+  "area": "B"
  }
 ]

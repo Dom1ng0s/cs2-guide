@@ -1,0 +1,1432 @@
+{
+ "mirage": {
+  "guia": {
+   "id": "QJwsgHg0dKE",
+   "titulo": "How To Play Mirage Like a Level 10",
+   "canal": "WilsonCS2",
+   "duracao": 6633,
+   "capitulos": [
+    [
+     0,
+     "Abertura"
+    ],
+    [
+     89,
+     "Timings do early round"
+    ],
+    [
+     235,
+     "Default de CT"
+    ],
+    [
+     319,
+     "Como ancorar o A"
+    ],
+    [
+     834,
+     "Como jogar o connector"
+    ],
+    [
+     1635,
+     "Como jogar a janela"
+    ],
+    [
+     2640,
+     "Como jogar short/cat"
+    ],
+    [
+     3283,
+     "Como ancorar o B"
+    ],
+    [
+     3670,
+     "Default de TR"
+    ],
+    [
+     3739,
+     "Como lurkar o A"
+    ],
+    [
+     4048,
+     "Como tomar o meio"
+    ],
+    [
+     4726,
+     "Como lurkar B e underpass"
+    ],
+    [
+     5078,
+     "Como executar o A"
+    ],
+    [
+     5745,
+     "Como rushar o B"
+    ],
+    [
+     5956,
+     "Jogadas solo de TR para pegar pick"
+    ],
+    [
+     6133,
+     "Granadas essenciais de TR"
+    ]
+   ]
+  },
+  "smokes": {
+   "id": "MJ-dtTYTUS8",
+   "titulo": "CS2 Mirage Smokes You NEED to Know in 2026",
+   "canal": "NartOutHere",
+   "duracao": 518,
+   "capitulos": [
+    [
+     47,
+     "Smoke de janela"
+    ],
+    [
+     76,
+     "Smoke de top mid"
+    ],
+    [
+     104,
+     "Smoke de connector"
+    ],
+    [
+     123,
+     "Smoke de bottom connector"
+    ],
+    [
+     130,
+     "Connector a partir do top mid"
+    ],
+    [
+     155,
+     "Top connector a partir do underpass"
+    ],
+    [
+     169,
+     "Smokes de execucao do A (TR)"
+    ],
+    [
+     178,
+     "Smoke da escada do A"
+    ],
+    [
+     188,
+     "Smoke do jungle"
+    ],
+    [
+     198,
+     "Smokes do lado direito do A de uma posicao so"
+    ],
+    [
+     210,
+     "Escada e jungle do mesmo lugar"
+    ],
+    [
+     220,
+     "Smokes grandes do A"
+    ],
+    [
+     240,
+     "Smokes do A saindo do spawn TR"
+    ],
+    [
+     251,
+     "Jungle fundo e top connector"
+    ],
+    [
+     263,
+     "Smoke de CT"
+    ],
+    [
+     280,
+     "Jungle a partir da ramp"
+    ],
+    [
+     306,
+     "Jungle do Magnojezzz + molotov na escada"
+    ],
+    [
+     318,
+     "Jungle fundo a partir da ramp"
+    ],
+    [
+     325,
+     "Top connector do apEX"
+    ],
+    [
+     333,
+     "Jungle a partir do tetris"
+    ],
+    [
+     339,
+     "Ramp para entrar no A"
+    ],
+    [
+     349,
+     "Smoke da cozinha"
+    ],
+    [
+     360,
+     "Smoke da janela do market"
+    ],
+    [
+     382,
+     "Short a partir dos apartamentos"
+    ],
+    [
+     394,
+     "Underpass defensiva"
+    ],
+    [
+     415,
+     "Bottom connector para defender o meio"
+    ],
+    [
+     442,
+     "Smoke da ramp"
+    ],
+    [
+     455,
+     "Palace de fora do market"
+    ],
+    [
+     459,
+     "Palace do ticket"
+    ],
+    [
+     466,
+     "Defensiva do A"
+    ],
+    [
+     479,
+     "Aps do B"
+    ],
+    [
+     485,
+     "Defensiva do B"
+    ]
+   ]
+  }
+ },
+ "ancient": {
+  "guia": {
+   "id": "tpz5BsaIflU",
+   "titulo": "How To Play Ancient Like a Level 10",
+   "canal": "WilsonCS2",
+   "duracao": 10864,
+   "capitulos": [
+    [
+     0,
+     "Abertura"
+    ],
+    [
+     100,
+     "Timings do early round"
+    ],
+    [
+     230,
+     "Callouts"
+    ],
+    [
+     403,
+     "Default de TR"
+    ],
+    [
+     523,
+     "Default de CT"
+    ],
+    [
+     628,
+     "CT: como ancorar o B"
+    ],
+    [
+     1665,
+     "CT: como jogar a cave"
+    ],
+    [
+     2862,
+     "CT: como jogar o meio"
+    ],
+    [
+     4164,
+     "CT: como ancorar o A"
+    ],
+    [
+     5086,
+     "CT: como jogar de AWP"
+    ],
+    [
+     5625,
+     "TR: ramp e duelo no B"
+    ],
+    [
+     6127,
+     "TR: tomar a cave e dividir o meio"
+    ],
+    [
+     7318,
+     "TR: rush e execucao do B"
+    ],
+    [
+     7806,
+     "TR: elbow e tomada do meio"
+    ],
+    [
+     8599,
+     "TR: como lurkar o A"
+    ],
+    [
+     9030,
+     "TR: como jogar de AWP"
+    ],
+    [
+     9272,
+     "Granadas de TR"
+    ],
+    [
+     10182,
+     "Granadas de CT"
+    ]
+   ]
+  },
+  "smokes": {
+   "id": "xEhS-AmIzIw",
+   "titulo": "CS2 Ancient Smokes You NEED to Know in 2026",
+   "canal": "NartOutHere",
+   "duracao": 516,
+   "capitulos": [
+    [
+     38,
+     "Window do spawn esquerdo"
+    ],
+    [
+     45,
+     "Red do spawn direito"
+    ],
+    [
+     51,
+     "Window a partir do yard"
+    ],
+    [
+     58,
+     "Red a partir do elbow"
+    ],
+    [
+     64,
+     "Donut do meio"
+    ],
+    [
+     78,
+     "Donut para o meio"
+    ],
+    [
+     89,
+     "Donut a partir do elbow"
+    ],
+    [
+     97,
+     "Smoke cheetah"
+    ],
+    [
+     109,
+     "Cheetah (variante)"
+    ],
+    [
+     116,
+     "Lurk do B"
+    ],
+    [
+     127,
+     "Cave para rushar o B"
+    ],
+    [
+     135,
+     "Cave (variante)"
+    ],
+    [
+     144,
+     "Short a partir do B main"
+    ],
+    [
+     151,
+     "Short (variante)"
+    ],
+    [
+     160,
+     "Short (variante 2)"
+    ],
+    [
+     171,
+     "Long a partir do B main"
+    ],
+    [
+     179,
+     "Long do B (variante)"
+    ],
+    [
+     187,
+     "Long (variante 2)"
+    ],
+    [
+     193,
+     "Speedway"
+    ],
+    [
+     199,
+     "Speedway (variante)"
+    ],
+    [
+     211,
+     "Smokes do B de uma posicao so"
+    ],
+    [
+     227,
+     "CT"
+    ],
+    [
+     237,
+     "CT headshot"
+    ],
+    [
+     246,
+     "CT (variante)"
+    ],
+    [
+     258,
+     "CT para rushar o A"
+    ],
+    [
+     266,
+     "CT a partir do A main"
+    ],
+    [
+     272,
+     "CT a partir do donut do meio"
+    ],
+    [
+     279,
+     "Donut do A"
+    ],
+    [
+     287,
+     "Donut do A (variante)"
+    ],
+    [
+     335,
+     "Donut fundo do A"
+    ],
+    [
+     351,
+     "Donut fundo (variante)"
+    ],
+    [
+     358,
+     "Donut do A a partir do A main"
+    ],
+    [
+     365,
+     "Smokes do A de uma posicao so"
+    ],
+    [
+     376,
+     "CT e donut fundo do mesmo lugar"
+    ],
+    [
+     385,
+     "Smokes do A de um lugar so"
+    ],
+    [
+     395,
+     "Smoke de split do A"
+    ],
+    [
+     403,
+     "Elbow instantanea"
+    ],
+    [
+     412,
+     "Cubby do meio"
+    ],
+    [
+     424,
+     "B door a partir do spawn CT"
+    ],
+    [
+     433,
+     "B door a partir do long"
+    ],
+    [
+     440,
+     "Banana para retake"
+    ],
+    [
+     447,
+     "Cave para retake"
+    ],
+    [
+     455,
+     "A main para retake"
+    ],
+    [
+     473,
+     "Donut do A para retake"
+    ],
+    [
+     483,
+     "Smokes defensivas"
+    ],
+    [
+     502,
+     "Smokes do meio"
+    ]
+   ]
+  }
+ },
+ "inferno": {
+  "guia": {
+   "id": "SJ90piencCo",
+   "titulo": "How To Play Inferno Like a Level 10",
+   "canal": "WilsonCS2",
+   "duracao": 8328,
+   "capitulos": [
+    [
+     0,
+     "Abertura"
+    ],
+    [
+     73,
+     "Mudanca da sacada"
+    ],
+    [
+     103,
+     "Timings do early round"
+    ],
+    [
+     178,
+     "Defaults de CT e TR"
+    ],
+    [
+     285,
+     "CT: brigar pela banana e pelo carro"
+    ],
+    [
+     1226,
+     "CT: segurar o B"
+    ],
+    [
+     1859,
+     "CT: long e arco"
+    ],
+    [
+     2856,
+     "CT: short"
+    ],
+    [
+     3396,
+     "CT: ancora do A"
+    ],
+    [
+     3897,
+     "TR: brigar pela banana e pelo carro"
+    ],
+    [
+     4910,
+     "TR: dicas para rushar o B"
+    ],
+    [
+     5043,
+     "TR: executar o B"
+    ],
+    [
+     5453,
+     "TR: ramp e meio"
+    ],
+    [
+     5760,
+     "TR: boiler"
+    ],
+    [
+     6168,
+     "TR: lurk pelos apartamentos"
+    ],
+    [
+     6649,
+     "TR: tomar o meio e executar o A"
+    ],
+    [
+     7075,
+     "Granadas de TR"
+    ],
+    [
+     7729,
+     "Granadas de CT"
+    ]
+   ]
+  },
+  "smokes": {
+   "id": "eljDZdMTPzs",
+   "titulo": "CS2 Inferno Smokes You NEED to Know in 2026",
+   "canal": "NartOutHere",
+   "duracao": 483,
+   "capitulos": [
+    [
+     52,
+     "Bottom banana"
+    ],
+    [
+     77,
+     "Halfwall"
+    ],
+    [
+     111,
+     "Top banana"
+    ],
+    [
+     120,
+     "Boost de CT"
+    ],
+    [
+     127,
+     "CT"
+    ],
+    [
+     139,
+     "CT (variante)"
+    ],
+    [
+     150,
+     "Coffin"
+    ],
+    [
+     157,
+     "Coffin (variante)"
+    ],
+    [
+     164,
+     "Coffin (variante 2)"
+    ],
+    [
+     175,
+     "CT a partir da escada"
+    ],
+    [
+     188,
+     "CT e coffin a partir do meio"
+    ],
+    [
+     199,
+     "Meio"
+    ],
+    [
+     210,
+     "Meio rapida"
+    ],
+    [
+     215,
+     "Bracket a partir do second mid"
+    ],
+    [
+     220,
+     "Meio nova a partir do second mid"
+    ],
+    [
+     229,
+     "Bracket mais usada"
+    ],
+    [
+     236,
+     "Bracket (variante)"
+    ],
+    [
+     242,
+     "Bracket a partir do mexico/underpass"
+    ],
+    [
+     248,
+     "Top porch"
+    ],
+    [
+     265,
+     "Moto"
+    ],
+    [
+     272,
+     "Moto, o lineup mais facil"
+    ],
+    [
+     281,
+     "Moto nova"
+    ],
+    [
+     287,
+     "Moto (variante)"
+    ],
+    [
+     294,
+     "Moto (variante 2)"
+    ],
+    [
+     300,
+     "Arco"
+    ],
+    [
+     308,
+     "Library e arco de uma posicao so"
+    ],
+    [
+     320,
+     "Split do B pelo long"
+    ],
+    [
+     331,
+     "Haycart"
+    ],
+    [
+     343,
+     "Truck"
+    ],
+    [
+     351,
+     "Bottom banana e escada"
+    ],
+    [
+     368,
+     "Bottom banana (variante)"
+    ],
+    [
+     378,
+     "Mid banana"
+    ],
+    [
+     389,
+     "Halfwall a partir do CT"
+    ],
+    [
+     400,
+     "Halfwall a partir do coffin"
+    ],
+    [
+     413,
+     "Granadas de retake do halfwall a partir do first"
+    ],
+    [
+     426,
+     "Granadas de retake do halfwall a partir da fonte"
+    ],
+    [
+     442,
+     "Meio instantanea da FaZe"
+    ],
+    [
+     453,
+     "Retake do meio a partir da moto"
+    ],
+    [
+     462,
+     "Banana a partir da moto"
+    ]
+   ]
+  }
+ },
+ "dust2": {
+  "guia": {
+   "id": "BL8HLNGTbBE",
+   "titulo": "How To Play Dust 2 Like a Level 10",
+   "canal": "WilsonCS2",
+   "duracao": 6160,
+   "capitulos": [
+    [
+     0,
+     "Abertura"
+    ],
+    [
+     52,
+     "Timings do early round"
+    ],
+    [
+     125,
+     "Default de TR"
+    ],
+    [
+     189,
+     "Default de CT"
+    ],
+    [
+     246,
+     "Teoria do mapa"
+    ],
+    [
+     561,
+     "Jogar pelo spawn (pro x pug)"
+    ],
+    [
+     664,
+     "CT: como tomar o long"
+    ],
+    [
+     928,
+     "CT: como ancorar o long"
+    ],
+    [
+     1187,
+     "CT: segurar o short depois de tomar o long"
+    ],
+    [
+     1417,
+     "CT: brigar pelo short cedo"
+    ],
+    [
+     1745,
+     "CT: como jogar a rotacao"
+    ],
+    [
+     2002,
+     "CT: meio de rifle"
+    ],
+    [
+     2374,
+     "CT: meio de AWP"
+    ],
+    [
+     2763,
+     "CT: como jogar o B"
+    ],
+    [
+     3058,
+     "CT: picks de AWP"
+    ],
+    [
+     3339,
+     "TR: como tomar o long"
+    ],
+    [
+     3805,
+     "TR: como jogar o sui"
+    ],
+    [
+     4100,
+     "TR: como tomar o meio"
+    ],
+    [
+     4288,
+     "TR: lurk pelo lower"
+    ],
+    [
+     4607,
+     "TR: como tomar o short"
+    ],
+    [
+     4831,
+     "TR: lurk no B"
+    ],
+    [
+     4967,
+     "TR: split no B"
+    ],
+    [
+     5125,
+     "TR: rush no B"
+    ],
+    [
+     5321,
+     "Granadas essenciais de TR"
+    ],
+    [
+     5882,
+     "Granadas essenciais de CT"
+    ]
+   ]
+  },
+  "smokes": {
+   "id": "HY85NcZMrAg",
+   "titulo": "CS2 Dust 2 Smokes You NEED to Know in 2026",
+   "canal": "NartOutHere",
+   "duracao": 410,
+   "capitulos": [
+    [
+     43,
+     "Mid door"
+    ],
+    [
+     52,
+     "Mid door (variante)"
+    ],
+    [
+     58,
+     "Top door"
+    ],
+    [
+     67,
+     "Top door (variante)"
+    ],
+    [
+     74,
+     "Xbox"
+    ],
+    [
+     82,
+     "Xbox (variante)"
+    ],
+    [
+     90,
+     "Mid to B"
+    ],
+    [
+     97,
+     "Mid to B (variante)"
+    ],
+    [
+     104,
+     "Mid to B a partir do cat"
+    ],
+    [
+     111,
+     "Mid to B a partir da porta"
+    ],
+    [
+     119,
+     "Mid to B de fora do tunnels"
+    ],
+    [
+     127,
+     "Mid to B de fora do tunnels (variante)"
+    ],
+    [
+     136,
+     "CT esquerdo do meio"
+    ],
+    [
+     144,
+     "CT esquerdo rapida"
+    ],
+    [
+     158,
+     "B door"
+    ],
+    [
+     172,
+     "B door (variante)"
+    ],
+    [
+     187,
+     "Janela do B e B door"
+    ],
+    [
+     198,
+     "B door rapida"
+    ],
+    [
+     206,
+     "B door pos-plant"
+    ],
+    [
+     218,
+     "Lurk do B"
+    ],
+    [
+     227,
+     "Canto do long do A"
+    ],
+    [
+     236,
+     "Canto do long (variante)"
+    ],
+    [
+     246,
+     "Canto do long no mid round"
+    ],
+    [
+     259,
+     "Cross do A"
+    ],
+    [
+     265,
+     "Cross do A (variante)"
+    ],
+    [
+     273,
+     "Cross do A a partir da casa"
+    ],
+    [
+     280,
+     "Parede de smokes do A sozinho"
+    ],
+    [
+     307,
+     "Avangar"
+    ],
+    [
+     317,
+     "Avangar rapida"
+    ],
+    [
+     333,
+     "CT"
+    ],
+    [
+     344,
+     "Long door do A"
+    ],
+    [
+     350,
+     "Long door (variante)"
+    ],
+    [
+     359,
+     "Long do A defensiva"
+    ],
+    [
+     377,
+     "B tunnel a partir da janela"
+    ],
+    [
+     385,
+     "B tunnel no retake"
+    ],
+    [
+     392,
+     "Retake do A"
+    ],
+    [
+     402,
+     "Mid door a partir do A"
+    ]
+   ]
+  }
+ },
+ "anubis": {
+  "guia": {
+   "id": "a_arPX9uHlw",
+   "titulo": "Como vencer de verdade no Anubis: guia do mapa",
+   "canal": "Tigerr",
+   "duracao": 1563,
+   "capitulos": [
+    [
+     70,
+     "Meio: lado TR"
+    ],
+    [
+     499,
+     "Meio: lado CT"
+    ],
+    [
+     791,
+     "B: lado TR"
+    ],
+    [
+     974,
+     "B: lado CT"
+    ],
+    [
+     1128,
+     "A: lado TR"
+    ],
+    [
+     1327,
+     "A: lado CT"
+    ]
+   ]
+  },
+  "smokes": {
+   "id": "588UtJa98F0",
+   "titulo": "CS2 Anubis Smokes You NEED to Know in 2026",
+   "canal": "NartOutHere",
+   "duracao": 268,
+   "capitulos": [
+    [
+     49,
+     "Window"
+    ],
+    [
+     56,
+     "House"
+    ],
+    [
+     69,
+     "Camera do meio"
+    ],
+    [
+     80,
+     "Temple do meio"
+    ],
+    [
+     89,
+     "Cave"
+    ],
+    [
+     97,
+     "Ebox"
+    ],
+    [
+     105,
+     "Cave fundo"
+    ],
+    [
+     118,
+     "Cave fundo (variante)"
+    ],
+    [
+     132,
+     "Lurk do B main"
+    ],
+    [
+     140,
+     "Lurk do B"
+    ],
+    [
+     147,
+     "B esquerdo rapida"
+    ],
+    [
+     155,
+     "B esquerdo"
+    ],
+    [
+     164,
+     "B direito"
+    ],
+    [
+     175,
+     "Parede de smokes do B, esquerda e direita"
+    ],
+    [
+     184,
+     "Temple do B"
+    ],
+    [
+     191,
+     "Temple"
+    ],
+    [
+     197,
+     "CT"
+    ],
+    [
+     206,
+     "CT (variante)"
+    ],
+    [
+     212,
+     "A main a partir do spawn"
+    ],
+    [
+     217,
+     "A main a partir da agua"
+    ],
+    [
+     226,
+     "Heaven"
+    ],
+    [
+     236,
+     "Heaven do A"
+    ],
+    [
+     244,
+     "Camera do A a partir dos tapetes"
+    ],
+    [
+     251,
+     "Camera do A a partir do main"
+    ],
+    [
+     257,
+     "A main a partir do CT"
+    ],
+    [
+     262,
+     "Bridge"
+    ]
+   ]
+  }
+ },
+ "nuke": {
+  "guia": {
+   "id": "cSt82Pr6c2I",
+   "titulo": "Como vencer partidas na Nuke de verdade: guia do mapa",
+   "canal": "Tigerr",
+   "duracao": 1677,
+   "capitulos": [
+    [
+     64,
+     "Outside: lado TR"
+    ],
+    [
+     406,
+     "Outside: lado CT"
+    ],
+    [
+     606,
+     "A: lado TR"
+    ],
+    [
+     1020,
+     "A: lado CT"
+    ],
+    [
+     1203,
+     "B: lado TR"
+    ],
+    [
+     1437,
+     "B: lado CT"
+    ]
+   ]
+  },
+  "smokes": {
+   "id": "6_WAimVYF0I",
+   "titulo": "Essential CS2 Nuke Nades Guide (2026)",
+   "canal": "NartOutHere",
+   "duracao": 1148,
+   "capitulos": [
+    [
+     40,
+     "Granadas do yard"
+    ],
+    [
+     101,
+     "Parede de smokes da FaZe"
+    ],
+    [
+     120,
+     "Parede do outside sozinho"
+    ],
+    [
+     133,
+     "Parede do outside facil"
+    ],
+    [
+     151,
+     "Parede do outside"
+    ],
+    [
+     170,
+     "Parede secreta"
+    ],
+    [
+     181,
+     "Parede padrao"
+    ],
+    [
+     192,
+     "Smokes do outside"
+    ],
+    [
+     198,
+     "Top main"
+    ],
+    [
+     212,
+     "Main"
+    ],
+    [
+     222,
+     "Mini"
+    ],
+    [
+     231,
+     "Locker"
+    ],
+    [
+     239,
+     "Window"
+    ],
+    [
+     250,
+     "Granadas do outside"
+    ],
+    [
+     379,
+     "Granadas do andar de cima"
+    ],
+    [
+     384,
+     "Lurk da porta"
+    ],
+    [
+     414,
+     "Molotov rapido no top hut"
+    ],
+    [
+     428,
+     "Molotov no top hut"
+    ],
+    [
+     443,
+     "Como molotar o top hut"
+    ],
+    [
+     467,
+     "Granadas de execucao no andar de cima"
+    ],
+    [
+     655,
+     "Granadas da Nuke"
+    ],
+    [
+     698,
+     "Granadas da ramp"
+    ],
+    [
+     751,
+     "Granadas do andar de baixo"
+    ],
+    [
+     781,
+     "Granadas de CT"
+    ]
+   ]
+  }
+ },
+ "cache": {
+  "guia": {
+   "id": "LnJGzAojC7U",
+   "titulo": "Como vencer partidas na Cache de verdade: guia do mapa",
+   "canal": "Tigerr",
+   "duracao": 1372,
+   "capitulos": [
+    [
+     29,
+     "Meio: lado TR"
+    ],
+    [
+     289,
+     "Meio: lado CT"
+    ],
+    [
+     475,
+     "A: lado TR"
+    ],
+    [
+     729,
+     "A: lado CT"
+    ],
+    [
+     841,
+     "B: lado TR"
+    ],
+    [
+     1075,
+     "B: lado CT"
+    ]
+   ]
+  },
+  "smokes": {
+   "id": "eI6EnqTgi0E",
+   "titulo": "CS2 Cache Smokes You Need to Know in 2026",
+   "canal": "NartOutHere",
+   "duracao": 367,
+   "capitulos": [
+    [
+     0,
+     "Connector"
+    ],
+    [
+     10,
+     "Connector a partir do spawn TR"
+    ],
+    [
+     22,
+     "Z de fora do A main"
+    ],
+    [
+     35,
+     "Lurk do meio"
+    ],
+    [
+     53,
+     "Parede de smokes do meio"
+    ],
+    [
+     70,
+     "Boost instantanea"
+    ],
+    [
+     83,
+     "Boost"
+    ],
+    [
+     93,
+     "Boost (variante)"
+    ],
+    [
+     102,
+     "Parede de smokes do A"
+    ],
+    [
+     117,
+     "Cross do A rapida"
+    ],
+    [
+     124,
+     "Fundo do site rapida"
+    ],
+    [
+     141,
+     "Parede fundo do A da FaZe"
+    ],
+    [
+     157,
+     "Highway"
+    ],
+    [
+     167,
+     "Highway (variante)"
+    ],
+    [
+     198,
+     "Lurk do B main"
+    ],
+    [
+     211,
+     "Lurk do B main (variante)"
+    ],
+    [
+     227,
+     "Tree"
+    ],
+    [
+     244,
+     "Tree (variante)"
+    ],
+    [
+     257,
+     "Tree a partir do A main"
+    ],
+    [
+     267,
+     "Heaven"
+    ],
+    [
+     276,
+     "Garage"
+    ],
+    [
+     283,
+     "Garage instantanea"
+    ],
+    [
+     295,
+     "A main"
+    ],
+    [
+     308,
+     "A main fundo"
+    ],
+    [
+     323,
+     "B main"
+    ],
+    [
+     346,
+     "Granadas do B"
+    ],
+    [
+     356,
+     "Smokes de split do A"
+    ]
+   ]
+  }
+ }
+}

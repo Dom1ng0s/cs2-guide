@@ -53,14 +53,14 @@
 
 /* os dois radares: o de cima emoldurado em gelo, o de baixo em grafite.
    A Nuke é vertical, e os dois andares não têm a mesma luz. */
-.m-nuke .mhero figure > span:first-child img {
+.m-nuke .mhero__radar .radar:first-of-type img {
   box-shadow: 0 0 0 1px var(--n-seam), 0 0 0 4px var(--n-ice);
 }
-.m-nuke .mhero figure > span:last-child img {
+.m-nuke .mhero__radar .radar:last-of-type img {
   box-shadow: 0 0 0 1px var(--n-graphite), 0 0 0 4px var(--n-plate);
 }
-.m-nuke .mhero figure > span:first-child figcaption { color: var(--key-deep); }
-.m-nuke .mhero figure > span:last-child figcaption { color: var(--n-graphite); }
+.m-nuke .mhero__radar .radar:first-of-type figcaption { color: var(--key-deep); }
+.m-nuke .mhero__radar .radar:last-of-type figcaption { color: var(--n-graphite); }
 
 /* o índice de seções, pendurado numa junta */
 .m-nuke .jump { border-bottom-color: var(--n-seam); }

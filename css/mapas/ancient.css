@@ -69,8 +69,8 @@
 }
 /* o fio mais importante da página é este, e por isso é de bronze */
 .m-ancient .mhero__meta { border-top-color: var(--anc-gold-deep); }
-.m-ancient .mhero figcaption,
-.m-ancient .mhero__floor { color: var(--anc-jade-deep); }
+.m-ancient .radar__cap,
+.m-ancient .radar__cap { color: var(--anc-jade-deep); }
 
 /* o índice de seções: hairline de bronze no lugar do cinza */
 .m-ancient .jump { border-bottom-color: var(--anc-gold-deep); }
