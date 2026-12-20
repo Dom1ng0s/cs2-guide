@@ -5,9 +5,6 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Dust II: guia de CS2</title>
 <meta name="description" content="A Dust II é o mapa mais honesto do pool: três pistas, poucas rotas escondidas, e o meio liga as duas.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@500;600&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/site.css">
 <link rel="stylesheet" href="css/mapas/dust2.css">
 </head>
@@ -40,7 +37,7 @@
       <h1>Dust II</h1>
       <p class="lead">A Dust II é o mapa mais honesto do pool: três pistas, poucas rotas escondidas, e o meio liga as duas.</p>
       <p>Quem ganha o meio ameaça o B pela porta e o A pelo catwalk ao mesmo tempo. O round quase sempre começa com um duelo de AWP na mid doors.</p>
-      <p class="mhero__meta">Três pistas clássicas, pouca verticalidade, equilíbrio entre os lados. Depende menos de granada que Mirage ou Inferno.</p>
+<p class="mhero__meta">Três pistas clássicas, pouca verticalidade, equilíbrio entre os lados. Depende menos de granada que Mirage ou Inferno.</p>
     </div>
 <figure class="mhero__radar"><div class="radar"><img src="dados/mapas/de_dust2_radar_psd.png" width="1024" height="1024" alt="Radar oficial" fetchpriority="high"><a class="pin pin--a" href="#a" style="left:80.0%;top:16.0%"><span>A</span></a>
 <a class="pin pin--b" href="#b" style="left:21.0%;top:12.0%"><span>B</span></a>
@@ -50,13 +47,14 @@
 
 <nav class="jump" id="jump" aria-label="Seções desta página">
   <div class="container">
+    <a class="jump__mapa" href="#main">Dust II</a>
     <ul>
 <li><a href="#video">O vídeo</a></li>
 <li><a href="#a">Bomb A</a></li>
 <li><a href="#b">Bomb B</a></li>
 <li><a href="#meio">Meio e rotas</a></li>
-<li><a href="#geral">Mapa inteiro</a></li>
 <li><a href="#granadas">Granadas</a></li>
+<li><a href="#geral">Mapa inteiro</a></li>
     </ul>
   </div>
 </nav>
@@ -67,10 +65,12 @@
     <div class="sec__head">
       <h2>O vídeo</h2>
       <p class="lead">Dois vídeos ficam neste player: o guia do mapa e o das smokes.
-      Todo horário desta página — capítulo, tática ou granada — abre aqui, no segundo certo.</p>
+      Todo horário desta página (capítulo, tática ou granada) abre no segundo certo, sem tirar você do lugar.</p>
     </div>
     <div class="teatro">
       <div class="teatro__palco">
+        <div class="frame-slot" id="slot">
+        <div class="dock" id="dock">
         <div class="frame" id="palco"
              data-guia="BL8HLNGTbBE" data-smokes="HY85NcZMrAg"
              data-guia-titulo="How To Play Dust 2 Like a Level 10" data-smokes-titulo="CS2 Dust 2 Smokes You NEED to Know in 2026">
@@ -79,6 +79,12 @@
             <span>Abrir o guia do mapa</span>
           </button>
           <p class="frame__nota">O player carrega do YouTube só quando você pede.</p>
+        </div>
+        <div class="dock__bar" id="dock-bar" hidden>
+          <button type="button" data-dock="voltar">Ir para o vídeo</button>
+          <button type="button" data-dock="fechar">Fechar</button>
+        </div>
+        </div>
         </div>
         <p class="teatro__creditos" id="creditos">
           Guia: <a href="https://www.youtube.com/watch?v=BL8HLNGTbBE">How To Play Dust 2 Like a Level 10</a>, de WilsonCS2.
@@ -131,11 +137,11 @@
 <li><button type="button" class="seek" data-seg="119" data-src="smokes"><time>1:59</time><span>Mid to B de fora do tunnels</span></button></li>
 <li><button type="button" class="seek" data-seg="127" data-src="smokes"><time>2:07</time><span>Mid to B de fora do tunnels (variante)</span></button></li>
 <li><button type="button" class="seek" data-seg="136" data-src="smokes"><time>2:16</time><span>CT esquerdo do meio</span></button></li>
-<li><button type="button" class="seek" data-seg="144" data-src="smokes"><time>2:24</time><span>CT esquerdo rapida</span></button></li>
+<li><button type="button" class="seek" data-seg="144" data-src="smokes"><time>2:24</time><span>CT esquerdo rápida</span></button></li>
 <li><button type="button" class="seek" data-seg="158" data-src="smokes"><time>2:38</time><span>B door</span></button></li>
 <li><button type="button" class="seek" data-seg="172" data-src="smokes"><time>2:52</time><span>B door (variante)</span></button></li>
 <li><button type="button" class="seek" data-seg="187" data-src="smokes"><time>3:07</time><span>Janela do B e B door</span></button></li>
-<li><button type="button" class="seek" data-seg="198" data-src="smokes"><time>3:18</time><span>B door rapida</span></button></li>
+<li><button type="button" class="seek" data-seg="198" data-src="smokes"><time>3:18</time><span>B door rápida</span></button></li>
 <li><button type="button" class="seek" data-seg="206" data-src="smokes"><time>3:26</time><span>B door pos-plant</span></button></li>
 <li><button type="button" class="seek" data-seg="218" data-src="smokes"><time>3:38</time><span>Lurk do B</span></button></li>
 <li><button type="button" class="seek" data-seg="227" data-src="smokes"><time>3:47</time><span>Canto do long do A</span></button></li>
@@ -146,7 +152,7 @@
 <li><button type="button" class="seek" data-seg="273" data-src="smokes"><time>4:33</time><span>Cross do A a partir da casa</span></button></li>
 <li><button type="button" class="seek" data-seg="280" data-src="smokes"><time>4:40</time><span>Parede de smokes do A sozinho</span></button></li>
 <li><button type="button" class="seek" data-seg="307" data-src="smokes"><time>5:07</time><span>Avangar</span></button></li>
-<li><button type="button" class="seek" data-seg="317" data-src="smokes"><time>5:17</time><span>Avangar rapida</span></button></li>
+<li><button type="button" class="seek" data-seg="317" data-src="smokes"><time>5:17</time><span>Avangar rápida</span></button></li>
 <li><button type="button" class="seek" data-seg="333" data-src="smokes"><time>5:33</time><span>CT</span></button></li>
 <li><button type="button" class="seek" data-seg="344" data-src="smokes"><time>5:44</time><span>Long door do A</span></button></li>
 <li><button type="button" class="seek" data-seg="350" data-src="smokes"><time>5:50</time><span>Long door (variante)</span></button></li>
@@ -162,12 +168,12 @@
 </section>
 
 
-<section id="a" class="sec sec--area">
+<section id="areas" class="sec sec--area">
   <div class="container">
-    <div class="sec__head">
-      <p class="eyebrow">Dust II</p>
-      <h2>Bomb A</h2>
-    </div>
+    <div class="seg" role="tablist" aria-label="Área do mapa" hidden><button type="button" role="tab" id="seg-a" aria-controls="a" aria-selected="false">Bomb A</button><button type="button" role="tab" id="seg-b" aria-controls="b" aria-selected="false">Bomb B</button><button type="button" role="tab" id="seg-meio" aria-controls="meio" aria-selected="false">Meio e rotas</button></div>
+
+<div class="area" id="a" role="tabpanel" aria-labelledby="seg-a">
+<h2>Bomb A</h2>
 <div class="group-set"><h3 class="group-set__t">Como se fala</h3><div class="group"><h3>Lado A (long, short, site)</h3><table class="tbl">
 <thead><tr>
 <th scope="col">Como se fala</th>
@@ -195,240 +201,11 @@
 </tbody></table></div></div>
 <div class="sides"><div class="group group--ct"><h3>De CT</h3><ul class="rows"><li>No long: ou abre agressivo na porta com flash para pegar um pick cedo, ou joga passivo no pit/corner. Decida antes do round, não no meio.</li><li>O cross do CT spawn para o A é visto do long. Smoke ou espere.</li><li><b>A (2):</b> um no long (long corner, pit ou A car/goose) e um no short/goose.</li><li><b>Pontos de AWP comuns:</b> CT no A Long, CT na mid doors, CT nas B doors; do lado TR, outside long.</li></ul></div>
 <div class="group group--tr"><h3>De TR</h3><ul class="rows"><li>Smoke no cross do CT durante a batida no A: é ela que impede a rotação.</li><li><b>Tomada de long → A:</b> flash pelas long doors, limpar corner e pit com alguém pronto para trocar, tomar pit e car, smoke no cross do CT e bater no A com um jogador atravessando o catwalk ao mesmo tempo. Pós-plant de pit/car.</li></ul></div></div>
-<div class="group"><h3>Granadas desta área</h3><ul class="nades"><li class="nade nade--key" data-lado="TR" data-tipo="Smoke" data-area="a" data-busca="canto do long alinhado com o canto smoke tr">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
-<h4>Canto do long</h4>
-<p class="where">De: Alinhado com o canto</p>
-<p><b>Mira:</b> Mire na ponta do cano</p>
-<p><b>Arremesso:</b> Clique esquerdo + jump throw</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="5390" data-src="guia">Ver em <time>1:29:50</time></button></p>
-</li>
-<li class="nade nade--key" data-lado="TR" data-tipo="Flash" data-area="a" data-busca="saida do long canto do long flash tr">
-<p class="nade__tag"><span class="chip chip--flash">Flash</span><span class="chip chip--lado">TR</span></p>
-<h4>Saída do long</h4>
-<p class="where">De: Canto do long</p>
-<p><b>Mira:</b> Mire entre a palmeira e o long doors, na linha do topo do muro</p>
-<p><b>Arremesso:</b> Clique esquerdo. Jogue quando o primeiro entrar nas portas</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="5398" data-src="guia">Ver em <time>1:29:58</time></button></p>
-</li>
-<li class="nade" data-lado="TR" data-tipo="Flash" data-area="a" data-busca="long, run-through mesmo canto flash tr">
-<p class="nade__tag"><span class="chip chip--flash">Flash</span><span class="chip chip--lado">TR</span></p>
-<h4>Long, run-through</h4>
-<p class="where">De: Mesmo canto</p>
-<p><b>Mira:</b> Por cima do prédio, pela esquerda</p>
-<p><b>Arremesso:</b> Shift + jump throw. Cega quem cruza para o pit</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="5420" data-src="guia">Ver em <time>1:30:20</time></button></p>
-</li>
-<li class="nade" data-lado="TR" data-tipo="Flash" data-area="a" data-busca="pop no long doors em cima da guia flash tr">
-<p class="nade__tag"><span class="chip chip--flash">Flash</span><span class="chip chip--lado">TR</span></p>
-<h4>Pop no long doors</h4>
-<p class="where">De: Em cima da guia</p>
-<p><b>Mira:</b> Agachado, mire no entalhe</p>
-<p><b>Arremesso:</b> Segure W agachado</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="5435" data-src="guia">Ver em <time>1:30:35</time></button></p>
-</li>
-<li class="nade nade--key" data-lado="TR" data-tipo="Flash" data-area="a" data-busca="god flash do long no canto flash tr">
-<p class="nade__tag"><span class="chip chip--flash">Flash</span><span class="chip chip--lado">TR</span></p>
-<h4>God flash do long</h4>
-<p class="where">De: No canto</p>
-<p><b>Mira:</b> Mire abaixo da palmeira, entre a placa e a palmeira</p>
-<p><b>Arremesso:</b> Clique esquerdo + jump throw. Cega o pit e os cantos</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="5450" data-src="guia">Ver em <time>1:30:50</time></button></p>
-</li>
-<li class="nade nade--key" data-lado="TR" data-tipo="Smoke" data-area="a" data-busca="cross canto do long smoke tr">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
-<h4>Cross</h4>
-<p class="where">De: Canto do long</p>
-<p><b>Mira:</b> Mire na base da mancha, na linha de cima dela</p>
-<p><b>Arremesso:</b> Clique esquerdo + jump throw</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="5466" data-src="guia">Ver em <time>1:31:06</time></button></p>
-</li>
-<li class="nade" data-lado="TR" data-tipo="Smoke" data-area="a" data-busca="cross lado da lixeira azul smoke tr">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
-<h4>Cross</h4>
-<p class="where">De: Lado da lixeira azul</p>
-<p><b>Mira:</b> Imagine uma caixa na sua frente e mire no meio dela</p>
-<p><b>Arremesso:</b> Clique esquerdo</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="5473" data-src="guia">Ver em <time>1:31:13</time></button></p>
-</li>
-<li class="nade" data-lado="TR" data-tipo="Smoke" data-area="a" data-busca="short em cima do barril smoke tr">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
-<h4>Short</h4>
-<p class="where">De: Em cima do barril</p>
-<p><b>Mira:</b> Mire no canto do prédio, subindo até o fio</p>
-<p><b>Arremesso:</b> Clique esquerdo</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="5485" data-src="guia">Ver em <time>1:31:25</time></button></p>
-</li>
-<li class="nade" data-lado="TR" data-tipo="Molotov" data-area="a" data-busca="carro do a em cima do barril, no canto molotov tr">
-<p class="nade__tag"><span class="chip chip--molotov">Molotov</span><span class="chip chip--lado">TR</span></p>
-<h4>Carro do A</h4>
-<p class="where">De: Em cima do barril, no canto</p>
-<p><b>Mira:</b> Mire naquele painelzinho</p>
-<p><b>Arremesso:</b> Clique esquerdo + jump throw. Um molotov só não cobre o carro inteiro</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="5492" data-src="guia">Ver em <time>1:31:32</time></button></p>
-</li>
-<li class="nade" data-lado="TR" data-tipo="Flash" data-area="a" data-busca="entrada do pit long flash tr">
-<p class="nade__tag"><span class="chip chip--flash">Flash</span><span class="chip chip--lado">TR</span></p>
-<h4>Entrada do pit</h4>
-<p class="where">De: Long</p>
-<p><b>Mira:</b> Jogue por cima do site</p>
-<p><b>Arremesso:</b> Sem lineup</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="5508" data-src="guia">Ver em <time>1:31:48</time></button></p>
-</li>
-<li class="nade" data-lado="TR" data-tipo="Flash" data-area="a" data-busca="atras do time subindo o long long flash tr">
-<p class="nade__tag"><span class="chip chip--flash">Flash</span><span class="chip chip--lado">TR</span></p>
-<h4>Atrás do time subindo o long</h4>
-<p class="where">De: Long</p>
-<p><b>Mira:</b> Por cima do prédio</p>
-<p><b>Arremesso:</b> Sem lineup. Cega Gandalf, site e fundo</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="5517" data-src="guia">Ver em <time>1:31:57</time></button></p>
-</li>
-<li class="nade" data-lado="TR" data-tipo="Molotov" data-area="a" data-busca="default subindo o long molotov tr">
-<p class="nade__tag"><span class="chip chip--molotov">Molotov</span><span class="chip chip--lado">TR</span></p>
-<h4>Default</h4>
-<p class="where">De: Subindo o long</p>
-<p><b>Mira:</b> Contra a parede</p>
-<p><b>Arremesso:</b> Cai atrás do default</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="5526" data-src="guia">Ver em <time>1:32:06</time></button></p>
-</li>
-<li class="nade" data-lado="TR" data-tipo="Molotov" data-area="a" data-busca="gandalf long, agachado molotov tr">
-<p class="nade__tag"><span class="chip chip--molotov">Molotov</span><span class="chip chip--lado">TR</span></p>
-<h4>Gandalf</h4>
-<p class="where">De: Long, agachado</p>
-<p><b>Mira:</b> Mire no canto do prédio</p>
-<p><b>Arremesso:</b> Clique esquerdo</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="5533" data-src="guia">Ver em <time>1:32:13</time></button></p>
-</li>
-<li class="nade" data-lado="TR" data-tipo="Molotov" data-area="a" data-busca="canto do a em cima do short molotov tr">
-<p class="nade__tag"><span class="chip chip--molotov">Molotov</span><span class="chip chip--lado">TR</span></p>
-<h4>Canto do A</h4>
-<p class="where">De: Em cima do short</p>
-<p><b>Mira:</b> Mire na base da janela, no meio</p>
-<p><b>Arremesso:</b> Run + jump throw com clique esquerdo ao bater no piche</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="5768" data-src="guia">Ver em <time>1:36:08</time></button></p>
-</li>
-<li class="nade" data-lado="TR" data-tipo="Molotov" data-area="a" data-busca="canto do a parede do fundo do short molotov tr">
-<p class="nade__tag"><span class="chip chip--molotov">Molotov</span><span class="chip chip--lado">TR</span></p>
-<h4>Canto do A</h4>
-<p class="where">De: Parede do fundo do short</p>
-<p><b>Mira:</b> Mire no canto esquerdo da sacada</p>
-<p><b>Arremesso:</b> Clique esquerdo</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="5777" data-src="guia">Ver em <time>1:36:17</time></button></p>
-</li>
-<li class="nade" data-lado="TR" data-tipo="Smoke" data-area="a" data-busca="lurk do short short, agachado smoke tr">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
-<h4>Lurk do short</h4>
-<p class="where">De: Short, agachado</p>
-<p><b>Mira:</b> Alinhado com a mancha, mire na parte mais clara à esquerda da janela</p>
-<p><b>Arremesso:</b> Clique esquerdo</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="5793" data-src="guia">Ver em <time>1:36:33</time></button></p>
-</li>
-<li class="nade nade--key" data-lado="TR" data-tipo="Smoke" data-area="a" data-busca="avangar short, de pe smoke tr">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
-<h4>Avangar</h4>
-<p class="where">De: Short, de pé</p>
-<p><b>Mira:</b> Mire na ponta pontuda</p>
-<p><b>Arremesso:</b> Clique esquerdo + direito</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="5803" data-src="guia">Ver em <time>1:36:43</time></button></p>
-</li>
-<li class="nade" data-lado="TR" data-tipo="Flash" data-area="a" data-busca="subida do short short flash tr">
-<p class="nade__tag"><span class="chip chip--flash">Flash</span><span class="chip chip--lado">TR</span></p>
-<h4>Subida do short</h4>
-<p class="where">De: Short</p>
-<p><b>Mira:</b> Mire na base da sacada</p>
-<p><b>Arremesso:</b> Clique esquerdo + jump throw</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="5816" data-src="guia">Ver em <time>1:36:56</time></button></p>
-</li>
-<li class="nade" data-lado="TR" data-tipo="Flash" data-area="a" data-busca="atras do time, contra a ramp short flash tr">
-<p class="nade__tag"><span class="chip chip--flash">Flash</span><span class="chip chip--lado">TR</span></p>
-<h4>Atrás do time, contra a ramp</h4>
-<p class="where">De: Short</p>
-<p><b>Mira:</b> Por cima</p>
-<p><b>Arremesso:</b> Sem lineup</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="5825" data-src="guia">Ver em <time>1:37:05</time></button></p>
-</li>
-<li class="nade" data-lado="TR" data-tipo="Flash" data-area="a" data-busca="dentro do ct canto do short flash tr">
-<p class="nade__tag"><span class="chip chip--flash">Flash</span><span class="chip chip--lado">TR</span></p>
-<h4>Dentro do CT</h4>
-<p class="where">De: Canto do short</p>
-<p><b>Mira:</b> Mire na base da palmeira</p>
-<p><b>Arremesso:</b> Clique esquerdo. Não cega o time, cega o AWP do ângulo</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="5832" data-src="guia">Ver em <time>1:37:12</time></button></p>
-</li>
-<li class="nade nade--key" data-lado="CT" data-tipo="Molotov" data-area="a" data-busca="blue long molotov ct">
-<p class="nade__tag"><span class="chip chip--molotov">Molotov</span><span class="chip chip--lado">CT</span></p>
-<h4>Blue</h4>
-<p class="where">De: Long</p>
-<p><b>Mira:</b> Não mire na parte inclinada: mire à direita dela, contra a parede</p>
-<p><b>Arremesso:</b> Quica e cai dentro do blue</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="5888" data-src="guia">Ver em <time>1:38:08</time></button></p>
-</li>
-<li class="nade" data-lado="CT" data-tipo="HE" data-area="a" data-busca="blue long he ct">
-<p class="nade__tag"><span class="chip chip--he">HE</span><span class="chip chip--lado">CT</span></p>
-<h4>Blue</h4>
-<p class="where">De: Long</p>
-<p><b>Mira:</b> Mesma parede do molotov</p>
-<p><b>Arremesso:</b> Mata quem cruza para o blue</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="5896" data-src="guia">Ver em <time>1:38:16</time></button></p>
-</li>
-<li class="nade" data-lado="CT" data-tipo="Flash" data-area="a" data-busca="para si mesmo, no long encaixado no canto flash ct">
-<p class="nade__tag"><span class="chip chip--flash">Flash</span><span class="chip chip--lado">CT</span></p>
-<h4>Para si mesmo, no long</h4>
-<p class="where">De: Encaixado no canto</p>
-<p><b>Mira:</b> Mire na base direita da placa</p>
-<p><b>Arremesso:</b> Clique esquerdo</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="5904" data-src="guia">Ver em <time>1:38:24</time></button></p>
-</li>
-<li class="nade" data-lado="CT" data-tipo="Flash" data-area="a" data-busca="por cima do muro do long um pouco atras flash ct">
-<p class="nade__tag"><span class="chip chip--flash">Flash</span><span class="chip chip--lado">CT</span></p>
-<h4>Por cima do muro do long</h4>
-<p class="where">De: Um pouco atrás</p>
-<p><b>Mira:</b> Por cima do muro</p>
-<p><b>Arremesso:</b> Clique esquerdo, e dê o swing junto</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="5916" data-src="guia">Ver em <time>1:38:36</time></button></p>
-</li>
-<li class="nade nade--key" data-lado="CT" data-tipo="Smoke" data-area="a" data-busca="long doors saindo do spawn, encaixado no canto smoke ct">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">CT</span></p>
-<h4>Long doors</h4>
-<p class="where">De: Saindo do spawn, encaixado no canto</p>
-<p><b>Mira:</b> Mire na base da parte elétrica, na altura do teto da saliência do prédio</p>
-<p><b>Arremesso:</b> Fecha o long doors sem precisar dar peek</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="5921" data-src="guia">Ver em <time>1:38:41</time></button></p>
-</li>
-<li class="nade" data-lado="CT" data-tipo="Smoke" data-area="a" data-busca="long doors, mais rapida outro canto smoke ct">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">CT</span></p>
-<h4>Long doors, mais rápida</h4>
-<p class="where">De: Outro canto</p>
-<p><b>Mira:</b> Mire na base da mancha, é difícil de ver</p>
-<p><b>Arremesso:</b> Clique esquerdo. Cai um pouco antes da primeira</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="5936" data-src="guia">Ver em <time>1:38:56</time></button></p>
-</li>
-<li class="nade" data-lado="CT" data-tipo="Smoke" data-area="a" data-busca="atravessar o long contra a quina da parede smoke ct">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">CT</span></p>
-<h4>Atravessar o long</h4>
-<p class="where">De: Contra a quina da parede</p>
-<p><b>Mira:</b> Mire na base da antena parabólica</p>
-<p><b>Arremesso:</b> Clique esquerdo. Espalha pelo long e nega informação</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="5960" data-src="guia">Ver em <time>1:39:20</time></button></p>
-</li>
-<li class="nade" data-lado="CT" data-tipo="Flash" data-area="a" data-busca="passar pela smoke do long atras da smoke flash ct">
-<p class="nade__tag"><span class="chip chip--flash">Flash</span><span class="chip chip--lado">CT</span></p>
-<h4>Passar pela smoke do long</h4>
-<p class="where">De: Atrás da smoke</p>
-<p><b>Mira:</b> Por cima da smoke</p>
-<p><b>Arremesso:</b> Clique esquerdo, e o time limpa quem está atrás</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="5983" data-src="guia">Ver em <time>1:39:43</time></button></p>
-</li></ul></div>
-  </div>
-</section>
+<button type="button" class="area__nades" data-area="a">Ver as 28 granadas: Bomb A</button>
+</div>
 
-
-<section id="b" class="sec sec--area">
-  <div class="container">
-    <div class="sec__head">
-      <p class="eyebrow">Dust II</p>
-      <h2>Bomb B</h2>
-    </div>
+<div class="area" id="b" role="tabpanel" aria-labelledby="seg-b">
+<h2>Bomb B</h2>
 <div class="verno"><p>Ver no vídeo</p><ul><li><button type="button" class="seek" data-seg="2763" data-src="guia"><time>46:03</time> CT: como jogar o B</button></li><li><button type="button" class="seek" data-seg="4831" data-src="guia"><time>1:20:31</time> TR: lurk no B</button></li><li><button type="button" class="seek" data-seg="4967" data-src="guia"><time>1:22:47</time> TR: split no B</button></li><li><button type="button" class="seek" data-seg="5125" data-src="guia"><time>1:25:25</time> TR: rush no B</button></li></ul></div>
 <div class="group-set"><h3 class="group-set__t">Como se fala</h3><div class="group"><h3>Lado B (túneis, site)</h3><table class="tbl">
 <thead><tr>
@@ -461,88 +238,11 @@
 <p class="warn">Divergência nas fontes: <b>Xbox</b> (meio junto ao catwalk ou meio junto às portas), <b>B Window</b> (buraco visto do CT Mid ou buraco na parede do site), <b>Pit</b> e <b>Side Pit</b> (posições trocadas entre as duas fontes), <b>B Car / B Closet</b> (qual é qual).</p></div></div>
 <div class="sides"><div class="group group--ct"><h3>De CT</h3><ul class="rows"><li>No B: uma smoke na saída do túnel quebra o rush. Guarde-a.</li></ul></div>
 <div class="group group--tr"><h3>De TR</h3><ul class="rows"><li>No rush B, as flashes por cima da saída do túnel valem mais que o número de jogadores.</li><li><b>Default:</b> dois no long, um ou dois nos túneis, um olhando o meio. A informação do jogador do meio escolhe o site.</li><li><b>Flood nos túneis (B):</b> cinco nos upper tunnels, smoke na window e flashes empilhadas por cima da saída. Plant rápido e setup em plat, car e de volta no túnel.</li></ul></div></div>
-<div class="group"><h3>Granadas desta área</h3><ul class="nades"><li class="nade nade--key" data-lado="TR" data-tipo="Smoke" data-area="b" data-busca="b doors, rapida correndo pela chapa de metal smoke tr">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
-<h4>B doors, rápida</h4>
-<p class="where">De: Correndo pela chapa de metal</p>
-<p><b>Mira:</b> Mire na mancha e acompanhe com o movimento</p>
-<p><b>Arremesso:</b> Clique esquerdo + jump throw. Quica na parede e cai fora das portas</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="5591" data-src="guia">Ver em <time>1:33:11</time></button></p>
-</li>
-<li class="nade nade--key" data-lado="TR" data-tipo="Smoke" data-area="b" data-busca="b doors, mais consistente direita do taxi smoke tr">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
-<h4>B doors, mais consistente</h4>
-<p class="where">De: Direita do táxi</p>
-<p><b>Mira:</b> Mire na base do quadrado e saia andando até alinhar com a placa</p>
-<p><b>Arremesso:</b> Corra e dê clique esquerdo + jump throw ao bater no prédio</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="5606" data-src="guia">Ver em <time>1:33:26</time></button></p>
-</li>
-<li class="nade nade--key" data-lado="TR" data-tipo="Flash" data-area="b" data-busca="entrada no rush de b parede esquerda do tunnels flash tr">
-<p class="nade__tag"><span class="chip chip--flash">Flash</span><span class="chip chip--lado">TR</span></p>
-<h4>Entrada no rush de B</h4>
-<p class="where">De: Parede esquerda do tunnels</p>
-<p><b>Mira:</b> Mire acima do lado direito da placa</p>
-<p><b>Arremesso:</b> Quica duas vezes e estoura na saída. Cega quem joga anti-rush</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="5622" data-src="guia">Ver em <time>1:33:42</time></button></p>
-</li>
-<li class="nade" data-lado="TR" data-tipo="Flash" data-area="b" data-busca="cubby do b saindo do tunnels flash tr">
-<p class="nade__tag"><span class="chip chip--flash">Flash</span><span class="chip chip--lado">TR</span></p>
-<h4>Cubby do B</h4>
-<p class="where">De: Saindo do tunnels</p>
-<p><b>Mira:</b> Jogue no cubby do fundo</p>
-<p><b>Arremesso:</b> Cega quem olha para o site e para a janela</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="5638" data-src="guia">Ver em <time>1:33:58</time></button></p>
-</li>
-<li class="nade" data-lado="TR" data-tipo="Smoke" data-area="b" data-busca="lurk do b upper tunnels smoke tr">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
-<h4>Lurk do B</h4>
-<p class="where">De: Upper tunnels</p>
-<p><b>Mira:</b> Alinhado com o pilar, mire na mancha grande</p>
-<p><b>Arremesso:</b> Clique esquerdo</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="5647" data-src="guia">Ver em <time>1:34:07</time></button></p>
-</li>
-<li class="nade" data-lado="TR" data-tipo="Smoke" data-area="b" data-busca="b doors, de dentro do tunnels lado esquerdo do pilar smoke tr">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
-<h4>B doors, de dentro do tunnels</h4>
-<p class="where">De: Lado esquerdo do pilar</p>
-<p><b>Mira:</b> Mire no vão: a marca de madeira sob a mancha grande, deslocando para a direita até o azul</p>
-<p><b>Arremesso:</b> Clique esquerdo. Cai fora das portas, sem entrar no site</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="5661" data-src="guia">Ver em <time>1:34:21</time></button></p>
-</li>
-<li class="nade" data-lado="TR" data-tipo="Molotov" data-area="b" data-busca="cubby da direita mesma posicao do lower molotov tr">
-<p class="nade__tag"><span class="chip chip--molotov">Molotov</span><span class="chip chip--lado">TR</span></p>
-<h4>Cubby da direita</h4>
-<p class="where">De: Mesma posição do lower</p>
-<p><b>Mira:</b> Mire na ponta do prédio, borda direita</p>
-<p><b>Arremesso:</b> Clique esquerdo + direito</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="5721" data-src="guia">Ver em <time>1:35:21</time></button></p>
-</li>
-<li class="nade" data-lado="TR" data-tipo="Smoke" data-area="b" data-busca="resmoke do b doors lower tunnels smoke tr">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
-<h4>Resmoke do B doors</h4>
-<p class="where">De: Lower tunnels</p>
-<p><b>Mira:</b> Mire na base esquerda do cubo</p>
-<p><b>Arremesso:</b> Clique esquerdo</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="5736" data-src="guia">Ver em <time>1:35:36</time></button></p>
-</li>
-<li class="nade" data-lado="TR" data-tipo="Smoke" data-area="b" data-busca="resmoke do b doors, por cima lower tunnels smoke tr">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
-<h4>Resmoke do B doors, por cima</h4>
-<p class="where">De: Lower tunnels</p>
-<p><b>Mira:</b> Mire na base direita do quadrado de cima</p>
-<p><b>Arremesso:</b> Clique esquerdo + direito. Cai em cima e desce</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="5745" data-src="guia">Ver em <time>1:35:45</time></button></p>
-</li></ul></div>
-  </div>
-</section>
+<button type="button" class="area__nades" data-area="b">Ver as 9 granadas: Bomb B</button>
+</div>
 
-
-<section id="meio" class="sec sec--area">
-  <div class="container">
-    <div class="sec__head">
-      <p class="eyebrow">Dust II</p>
-      <h2>Meio e rotas</h2>
-    </div>
+<div class="area" id="meio" role="tabpanel" aria-labelledby="seg-meio">
+<h2>Meio e rotas</h2>
 <div class="verno"><p>Ver no vídeo</p><ul><li><button type="button" class="seek" data-seg="2002" data-src="guia"><time>33:22</time> CT: meio de rifle</button></li><li><button type="button" class="seek" data-seg="2374" data-src="guia"><time>39:34</time> CT: meio de AWP</button></li><li><button type="button" class="seek" data-seg="4100" data-src="guia"><time>1:08:20</time> TR: como tomar o meio</button></li></ul></div>
 <div class="group-set"><h3 class="group-set__t">Como se fala</h3><div class="group"><h3>Meio</h3><table class="tbl">
 <thead><tr>
@@ -564,209 +264,8 @@
 </tbody></table></div></div>
 <div class="sides"><div class="group group--ct"><h3>De CT</h3><ul class="rows"><li>A AWP do meio dita o ritmo. Segurar a fresta da mid doors tira a informação do TR e ameaça o suicide.</li><li>Retake de B vem de window e doors, com flash por cima da parede.</li><li><b>Mid (1):</b> normalmente a AWP, na mid doors ou no CT Mid.</li><li><b>B (2):</b> um em window/doors, um no site ou na back plat.</li></ul></div>
 <div class="group group--tr"><h3>De TR</h3><ul class="rows"><li>O meio é a chave. Smoke na mid doors é a primeira granada do mapa.</li><li>Para subir o short, smoke no xbox. Sem ela, você sobe exposto a tudo.</li><li>Ganhou o meio? Decida rápido: catwalk para o A ou doors para o B. Parar no meio entrega a vantagem.</li><li><b>Split mid → B:</b> tomar o meio, smokar window e doors do CT Mid, e apertar o B por doors e túneis ao mesmo tempo. É a versão mais difícil e mais forte.</li><li><b>Tomada de short/catwalk:</b> um atravessa o short enquanto outro grupo bate no long. Em pistol e eco, o rush pelo short é comum.</li><li><b>Lock duplo de AWP no meio:</b> duas AWPs segurando suicide e top mid no começo do round.</li></ul></div></div>
-<div class="group"><h3>Granadas desta área</h3><ul class="nades"><li class="nade nade--key" data-lado="TR" data-tipo="Smoke" data-area="meio" data-busca="mid doors spawn tr smoke tr">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
-<h4>Mid doors</h4>
-<p class="where">De: Spawn TR</p>
-<p><b>Mira:</b> Alinhe com a linha do chão, de pé, e mire no lado esquerdo da mancha</p>
-<p><b>Arremesso:</b> Clique esquerdo + jump throw</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="5332" data-src="guia">Ver em <time>1:28:52</time></button></p>
-</li>
-<li class="nade" data-lado="TR" data-tipo="Smoke" data-area="meio" data-busca="mid doors suicide smoke tr">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
-<h4>Mid doors</h4>
-<p class="where">De: Suicide</p>
-<p><b>Mira:</b> No canto, mire logo acima da mancha</p>
-<p><b>Arremesso:</b> Clique esquerdo</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="5336" data-src="guia">Ver em <time>1:28:56</time></button></p>
-</li>
-<li class="nade nade--key" data-lado="TR" data-tipo="Smoke" data-area="meio" data-busca="mid doors canto do pneu smoke tr">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
-<h4>Mid doors</h4>
-<p class="where">De: Canto do pneu</p>
-<p><b>Mira:</b> Mire no canto logo à esquerda do pneu, depois ande até o canto</p>
-<p><b>Arremesso:</b> Clique esquerdo + jump throw. Cai em cima da porta e não dá para body block</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="5342" data-src="guia">Ver em <time>1:29:02</time></button></p>
-</li>
-<li class="nade" data-lado="TR" data-tipo="Smoke" data-area="meio" data-busca="mid doors fora do long smoke tr">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
-<h4>Mid doors</h4>
-<p class="where">De: Fora do long</p>
-<p><b>Mira:</b> Agachado no canto, mire no canto inferior esquerdo da janela</p>
-<p><b>Arremesso:</b> Clique esquerdo + jump throw</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="5358" data-src="guia">Ver em <time>1:29:18</time></button></p>
-</li>
-<li class="nade" data-lado="TR" data-tipo="Smoke" data-area="meio" data-busca="xbox canto do meio smoke tr">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
-<h4>Xbox</h4>
-<p class="where">De: Canto do meio</p>
-<p><b>Mira:</b> Mire na linha escura, subindo até a ponta da antena</p>
-<p><b>Arremesso:</b> Clique esquerdo + jump throw. Quica no meio e depois no Xbox</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="5375" data-src="guia">Ver em <time>1:29:35</time></button></p>
-</li>
-<li class="nade" data-lado="TR" data-tipo="Flash" data-area="meio" data-busca="tomada do meio meio flash tr">
-<p class="nade__tag"><span class="chip chip--flash">Flash</span><span class="chip chip--lado">TR</span></p>
-<h4>Tomada do meio</h4>
-<p class="where">De: Meio</p>
-<p><b>Mira:</b> Por cima do prédio</p>
-<p><b>Arremesso:</b> Sem lineup. Use se acha que vão pushar</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="5542" data-src="guia">Ver em <time>1:32:22</time></button></p>
-</li>
-<li class="nade" data-lado="TR" data-tipo="Flash" data-area="meio" data-busca="short, para quem esta embaixo topo do meio flash tr">
-<p class="nade__tag"><span class="chip chip--flash">Flash</span><span class="chip chip--lado">TR</span></p>
-<h4>Short, para quem está embaixo</h4>
-<p class="where">De: Topo do meio</p>
-<p><b>Mira:</b> Mire por cima</p>
-<p><b>Arremesso:</b> Walk throw. Estoura acima do tunnels</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="5551" data-src="guia">Ver em <time>1:32:31</time></button></p>
-</li>
-<li class="nade" data-lado="TR" data-tipo="Molotov" data-area="meio" data-busca="bottom mid suicide molotov tr">
-<p class="nade__tag"><span class="chip chip--molotov">Molotov</span><span class="chip chip--lado">TR</span></p>
-<h4>Bottom mid</h4>
-<p class="where">De: Suicide</p>
-<p><b>Mira:</b> Jogue na direção, sem mira exata</p>
-<p><b>Arremesso:</b> Sem lineup, mas bom de saber</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="5559" data-src="guia">Ver em <time>1:32:39</time></button></p>
-</li>
-<li class="nade" data-lado="TR" data-tipo="Molotov" data-area="meio" data-busca="short atras, no meio molotov tr">
-<p class="nade__tag"><span class="chip chip--molotov">Molotov</span><span class="chip chip--lado">TR</span></p>
-<h4>Short</h4>
-<p class="where">De: Atrás, no meio</p>
-<p><b>Mira:</b> Mire logo à esquerda da parte de madeira</p>
-<p><b>Arremesso:</b> Run throw, solte antes de bater nas caixas</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="5569" data-src="guia">Ver em <time>1:32:49</time></button></p>
-</li>
-<li class="nade" data-lado="TR" data-tipo="Flash" data-area="meio" data-busca="short, profunda mesma posicao flash tr">
-<p class="nade__tag"><span class="chip chip--flash">Flash</span><span class="chip chip--lado">TR</span></p>
-<h4>Short, profunda</h4>
-<p class="where">De: Mesma posição</p>
-<p><b>Mira:</b> Mire na linha</p>
-<p><b>Arremesso:</b> Run + jump throw. Cega quem segura o canto do short</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="5578" data-src="guia">Ver em <time>1:32:58</time></button></p>
-</li>
-<li class="nade" data-lado="TR" data-tipo="Flash" data-area="meio" data-busca="short/lower entrada do lower flash tr">
-<p class="nade__tag"><span class="chip chip--flash">Flash</span><span class="chip chip--lado">TR</span></p>
-<h4>Short/lower</h4>
-<p class="where">De: Entrada do lower</p>
-<p><b>Mira:</b> Mire naquela mancha</p>
-<p><b>Arremesso:</b> Clique esquerdo. Cega quem segura você pelo short</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="5690" data-src="guia">Ver em <time>1:34:50</time></button></p>
-</li>
-<li class="nade" data-lado="TR" data-tipo="Smoke" data-area="meio" data-busca="lurk no meio lower tunnels, alinhado com a parede smoke tr">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
-<h4>Lurk no meio</h4>
-<p class="where">De: Lower tunnels, alinhado com a parede</p>
-<p><b>Mira:</b> Mire no lado direito da fissura escura do prédio</p>
-<p><b>Arremesso:</b> Clique esquerdo</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="5706" data-src="guia">Ver em <time>1:35:06</time></button></p>
-</li>
-<li class="nade nade--key" data-lado="TR" data-tipo="Flash" data-area="meio" data-busca="pop para subir o short do outro lado da parede flash tr">
-<p class="nade__tag"><span class="chip chip--flash">Flash</span><span class="chip chip--lado">TR</span></p>
-<h4>Pop para subir o short</h4>
-<p class="where">De: Do outro lado da parede</p>
-<p><b>Mira:</b> Mire naquele canto do prédio</p>
-<p><b>Arremesso:</b> Clique esquerdo + jump throw</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="5752" data-src="guia">Ver em <time>1:35:52</time></button></p>
-</li>
-<li class="nade nade--key" data-lado="TR" data-tipo="Smoke" data-area="meio" data-busca="ct (mid to b) short smoke tr">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
-<h4>CT (mid to B)</h4>
-<p class="where">De: Short</p>
-<p><b>Mira:</b> Alinhado com o tijolo, mire na base da peça vertical mais à esquerda</p>
-<p><b>Arremesso:</b> Clique esquerdo + jump throw</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="5845" data-src="guia">Ver em <time>1:37:25</time></button></p>
-</li>
-<li class="nade" data-lado="TR" data-tipo="Smoke" data-area="meio" data-busca="ct (mid to b) canto do xbox, agachado smoke tr">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
-<h4>CT (mid to B)</h4>
-<p class="where">De: Canto do Xbox, agachado</p>
-<p><b>Mira:</b> Ache a tábua com dois pregos e vá até onde o claro encontra o escuro</p>
-<p><b>Arremesso:</b> Clique esquerdo + jump throw, agachado</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="5854" data-src="guia">Ver em <time>1:37:34</time></button></p>
-</li>
-<li class="nade" data-lado="TR" data-tipo="Flash" data-area="meio" data-busca="entrada depois da ct canto do xbox flash tr">
-<p class="nade__tag"><span class="chip chip--flash">Flash</span><span class="chip chip--lado">TR</span></p>
-<h4>Entrada depois da CT</h4>
-<p class="where">De: Canto do Xbox</p>
-<p><b>Mira:</b> De pé, jogue no canto</p>
-<p><b>Arremesso:</b> Sem lineup</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="5874" data-src="guia">Ver em <time>1:37:54</time></button></p>
-</li>
-<li class="nade nade--key" data-lado="CT" data-tipo="Flash" data-area="meio" data-busca="anti-push do short ramp flash ct">
-<p class="nade__tag"><span class="chip chip--flash">Flash</span><span class="chip chip--lado">CT</span></p>
-<h4>Anti-push do short</h4>
-<p class="where">De: Ramp</p>
-<p><b>Mira:</b> Mire no S e suba até a linha do caixote</p>
-<p><b>Arremesso:</b> Clique esquerdo. Não te cega e cega todos os TRs</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="5986" data-src="guia">Ver em <time>1:39:46</time></button></p>
-</li>
-<li class="nade" data-lado="CT" data-tipo="Flash" data-area="meio" data-busca="pop pela smoke de ct parede do ct flash ct">
-<p class="nade__tag"><span class="chip chip--flash">Flash</span><span class="chip chip--lado">CT</span></p>
-<h4>Pop pela smoke de CT</h4>
-<p class="where">De: Parede do CT</p>
-<p><b>Mira:</b> Bata a flash na parede</p>
-<p><b>Arremesso:</b> Clique esquerdo</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="6002" data-src="guia">Ver em <time>1:40:02</time></button></p>
-</li>
-<li class="nade" data-lado="CT" data-tipo="Molotov" data-area="meio" data-busca="cubby do short posicao do meio molotov ct">
-<p class="nade__tag"><span class="chip chip--molotov">Molotov</span><span class="chip chip--lado">CT</span></p>
-<h4>Cubby do short</h4>
-<p class="where">De: Posição do meio</p>
-<p><b>Mira:</b> Mire naquela seção de cima</p>
-<p><b>Arremesso:</b> Clique esquerdo, run throw</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="6010" data-src="guia">Ver em <time>1:40:10</time></button></p>
-</li>
-<li class="nade" data-lado="CT" data-tipo="Flash" data-area="meio" data-busca="short, junto do molotov mesma posicao flash ct">
-<p class="nade__tag"><span class="chip chip--flash">Flash</span><span class="chip chip--lado">CT</span></p>
-<h4>Short, junto do molotov</h4>
-<p class="where">De: Mesma posição</p>
-<p><b>Mira:</b> Logo à esquerda do prédio</p>
-<p><b>Arremesso:</b> Clique esquerdo</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="6018" data-src="guia">Ver em <time>1:40:18</time></button></p>
-</li>
-<li class="nade" data-lado="CT" data-tipo="Molotov" data-area="meio" data-busca="cubby do short outra posicao molotov ct">
-<p class="nade__tag"><span class="chip chip--molotov">Molotov</span><span class="chip chip--lado">CT</span></p>
-<h4>Cubby do short</h4>
-<p class="where">De: Outra posição</p>
-<p><b>Mira:</b> Mire na base esquerda da janela</p>
-<p><b>Arremesso:</b> Clique esquerdo, run throw</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="6026" data-src="guia">Ver em <time>1:40:26</time></button></p>
-</li>
-<li class="nade" data-lado="CT" data-tipo="HE" data-area="meio" data-busca="cruzar para o b meio he ct">
-<p class="nade__tag"><span class="chip chip--he">HE</span><span class="chip chip--lado">CT</span></p>
-<h4>Cruzar para o B</h4>
-<p class="where">De: Meio</p>
-<p><b>Mira:</b> Mire naquele pilar</p>
-<p><b>Arremesso:</b> Clique esquerdo. Run + jump throw faz cair em cima do short</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="6042" data-src="guia">Ver em <time>1:40:42</time></button></p>
-</li>
-<li class="nade" data-lado="CT" data-tipo="Smoke" data-area="meio" data-busca="suicide meio, passando da caixa smoke ct">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">CT</span></p>
-<h4>Suicide</h4>
-<p class="where">De: Meio, passando da caixa</p>
-<p><b>Mira:</b> Mire embaixo daquele botão grande</p>
-<p><b>Arremesso:</b> W + jump throw</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="6066" data-src="guia">Ver em <time>1:41:06</time></button></p>
-</li>
-<li class="nade" data-lado="CT" data-tipo="Molotov" data-area="meio" data-busca="top mid meio molotov ct">
-<p class="nade__tag"><span class="chip chip--molotov">Molotov</span><span class="chip chip--lado">CT</span></p>
-<h4>Top mid</h4>
-<p class="where">De: Meio</p>
-<p><b>Mira:</b> Jogue na direção</p>
-<p><b>Arremesso:</b> Sem lineup</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="6080" data-src="guia">Ver em <time>1:41:20</time></button></p>
-</li></ul></div>
-  </div>
-</section>
-
-
-<section id="geral" class="sec sec--well">
-  <div class="container">
-    <div class="sec__head"><h2>O que vale para o mapa inteiro</h2></div>
-<div class="sides"><div class="group group--ct"><h3>De CT</h3><ul class="rows"><li>Nunca perca long e short no mesmo round. Se o long cair, o short tem de estar em casa.</li></ul></div>
-<div class="group group--tr"><h3>De TR</h3><ul class="rows"><li>Flash nas long doors antes de alguém sair. Sempre.</li><li><b>Ordem de limpeza:</b> <b>A:</b> long corner → pit → A car → A default → goose → A ninja → A short.</li><li><b>B:</b> close → B car → big box → double stack → B window → B doors.</li></ul></div></div>
-<div class="group"><h3>Pós-plant</h3><ul class="rows"><li><b>A:</b> plant default (segurado de pit, goose e long corner) ou plant no goose (segurado de pit, long corner e A car).</li><li><b>B:</b> plant default (segurado de close, big box e back plat) ou atrás do carro (segurado de close, big box e upper tunnels).</li></ul></div>
-<div class="group"><h3>Notas</h3><ul class="rows"><li>Contagem de callouts: csdb 56, totalcsgo 51.</li><li>Equilíbrio: csdb diz levemente TR-sided; totalcsgo diz equilibrado.</li><li>Várias divergências de posição entre as duas fontes estão apontadas nos avisos acima: vale conferir no jogo antes de publicar.</li><li>As calls estão em português, do jeito que se fala em pug e campeonato brasileiro. O nome em inglês vem entre parênteses, porque é o que você vê em guia, demo e transmissão. Alguns ficaram em inglês de propósito, como banana, pit, xbox e catwalk: ninguém traduz esses. Nome de lugar varia de grupo para grupo; combine com o seu time antes da partida.</li></ul></div>
+<button type="button" class="area__nades" data-area="meio">Ver as 24 granadas: Meio e rotas</button>
+</div>
   </div>
 </section>
 
@@ -775,11 +274,17 @@
   <div class="container">
     <div class="sec__head">
       <h2>Todas as granadas</h2>
-      <p class="lead">As 61 granadas do vídeo-guia, cada uma no seu segundo. Todas com mira e arremesso escritos. As de barra grossa são as essenciais.</p>
+      <p class="lead">As 61 granadas do vídeo-guia, cada uma no seu segundo. Todas com mira e arremesso escritos. As essenciais vêm marcadas.</p>
     </div>
     <div class="filtros" role="group" aria-label="Filtrar granadas">
       <label class="busca"><span>Buscar</span>
         <input type="search" id="f-busca" placeholder="janela, cave, banana…" autocomplete="off"></label>
+      <div class="pills" data-filtro="area">
+        <button type="button" data-v="" aria-pressed="true">Todas</button>
+        <button type="button" data-v="a" aria-pressed="false">A</button>
+        <button type="button" data-v="b" aria-pressed="false">B</button>
+        <button type="button" data-v="meio" aria-pressed="false">Meio</button>
+      </div>
       <div class="pills" data-filtro="lado">
         <button type="button" data-v="" aria-pressed="true">TR e CT</button>
         <button type="button" data-v="TR" aria-pressed="false">TR</button>
@@ -795,7 +300,7 @@
       <p class="conta" id="conta" aria-live="polite"></p>
     </div>
 <ul class="nades"><li class="nade nade--key" data-lado="TR" data-tipo="Smoke" data-area="meio" data-busca="mid doors spawn tr smoke tr">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
+<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span><span class="chip chip--key">Essencial</span></p>
 <h4>Mid doors</h4>
 <p class="where">De: Spawn TR</p>
 <p><b>Mira:</b> Alinhe com a linha do chão, de pé, e mire no lado esquerdo da mancha</p>
@@ -811,7 +316,7 @@
 <p class="nade__ver"><button type="button" class="seek" data-seg="5336" data-src="guia">Ver em <time>1:28:56</time></button></p>
 </li>
 <li class="nade nade--key" data-lado="TR" data-tipo="Smoke" data-area="meio" data-busca="mid doors canto do pneu smoke tr">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
+<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span><span class="chip chip--key">Essencial</span></p>
 <h4>Mid doors</h4>
 <p class="where">De: Canto do pneu</p>
 <p><b>Mira:</b> Mire no canto logo à esquerda do pneu, depois ande até o canto</p>
@@ -835,7 +340,7 @@
 <p class="nade__ver"><button type="button" class="seek" data-seg="5375" data-src="guia">Ver em <time>1:29:35</time></button></p>
 </li>
 <li class="nade nade--key" data-lado="TR" data-tipo="Smoke" data-area="a" data-busca="canto do long alinhado com o canto smoke tr">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
+<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span><span class="chip chip--key">Essencial</span></p>
 <h4>Canto do long</h4>
 <p class="where">De: Alinhado com o canto</p>
 <p><b>Mira:</b> Mire na ponta do cano</p>
@@ -843,7 +348,7 @@
 <p class="nade__ver"><button type="button" class="seek" data-seg="5390" data-src="guia">Ver em <time>1:29:50</time></button></p>
 </li>
 <li class="nade nade--key" data-lado="TR" data-tipo="Flash" data-area="a" data-busca="saida do long canto do long flash tr">
-<p class="nade__tag"><span class="chip chip--flash">Flash</span><span class="chip chip--lado">TR</span></p>
+<p class="nade__tag"><span class="chip chip--flash">Flash</span><span class="chip chip--lado">TR</span><span class="chip chip--key">Essencial</span></p>
 <h4>Saída do long</h4>
 <p class="where">De: Canto do long</p>
 <p><b>Mira:</b> Mire entre a palmeira e o long doors, na linha do topo do muro</p>
@@ -867,7 +372,7 @@
 <p class="nade__ver"><button type="button" class="seek" data-seg="5435" data-src="guia">Ver em <time>1:30:35</time></button></p>
 </li>
 <li class="nade nade--key" data-lado="TR" data-tipo="Flash" data-area="a" data-busca="god flash do long no canto flash tr">
-<p class="nade__tag"><span class="chip chip--flash">Flash</span><span class="chip chip--lado">TR</span></p>
+<p class="nade__tag"><span class="chip chip--flash">Flash</span><span class="chip chip--lado">TR</span><span class="chip chip--key">Essencial</span></p>
 <h4>God flash do long</h4>
 <p class="where">De: No canto</p>
 <p><b>Mira:</b> Mire abaixo da palmeira, entre a placa e a palmeira</p>
@@ -875,7 +380,7 @@
 <p class="nade__ver"><button type="button" class="seek" data-seg="5450" data-src="guia">Ver em <time>1:30:50</time></button></p>
 </li>
 <li class="nade nade--key" data-lado="TR" data-tipo="Smoke" data-area="a" data-busca="cross canto do long smoke tr">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
+<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span><span class="chip chip--key">Essencial</span></p>
 <h4>Cross</h4>
 <p class="where">De: Canto do long</p>
 <p><b>Mira:</b> Mire na base da mancha, na linha de cima dela</p>
@@ -979,7 +484,7 @@
 <p class="nade__ver"><button type="button" class="seek" data-seg="5578" data-src="guia">Ver em <time>1:32:58</time></button></p>
 </li>
 <li class="nade nade--key" data-lado="TR" data-tipo="Smoke" data-area="b" data-busca="b doors, rapida correndo pela chapa de metal smoke tr">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
+<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span><span class="chip chip--key">Essencial</span></p>
 <h4>B doors, rápida</h4>
 <p class="where">De: Correndo pela chapa de metal</p>
 <p><b>Mira:</b> Mire na mancha e acompanhe com o movimento</p>
@@ -987,7 +492,7 @@
 <p class="nade__ver"><button type="button" class="seek" data-seg="5591" data-src="guia">Ver em <time>1:33:11</time></button></p>
 </li>
 <li class="nade nade--key" data-lado="TR" data-tipo="Smoke" data-area="b" data-busca="b doors, mais consistente direita do taxi smoke tr">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
+<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span><span class="chip chip--key">Essencial</span></p>
 <h4>B doors, mais consistente</h4>
 <p class="where">De: Direita do táxi</p>
 <p><b>Mira:</b> Mire na base do quadrado e saia andando até alinhar com a placa</p>
@@ -995,7 +500,7 @@
 <p class="nade__ver"><button type="button" class="seek" data-seg="5606" data-src="guia">Ver em <time>1:33:26</time></button></p>
 </li>
 <li class="nade nade--key" data-lado="TR" data-tipo="Flash" data-area="b" data-busca="entrada no rush de b parede esquerda do tunnels flash tr">
-<p class="nade__tag"><span class="chip chip--flash">Flash</span><span class="chip chip--lado">TR</span></p>
+<p class="nade__tag"><span class="chip chip--flash">Flash</span><span class="chip chip--lado">TR</span><span class="chip chip--key">Essencial</span></p>
 <h4>Entrada no rush de B</h4>
 <p class="where">De: Parede esquerda do tunnels</p>
 <p><b>Mira:</b> Mire acima do lado direito da placa</p>
@@ -1067,7 +572,7 @@
 <p class="nade__ver"><button type="button" class="seek" data-seg="5745" data-src="guia">Ver em <time>1:35:45</time></button></p>
 </li>
 <li class="nade nade--key" data-lado="TR" data-tipo="Flash" data-area="meio" data-busca="pop para subir o short do outro lado da parede flash tr">
-<p class="nade__tag"><span class="chip chip--flash">Flash</span><span class="chip chip--lado">TR</span></p>
+<p class="nade__tag"><span class="chip chip--flash">Flash</span><span class="chip chip--lado">TR</span><span class="chip chip--key">Essencial</span></p>
 <h4>Pop para subir o short</h4>
 <p class="where">De: Do outro lado da parede</p>
 <p><b>Mira:</b> Mire naquele canto do prédio</p>
@@ -1099,7 +604,7 @@
 <p class="nade__ver"><button type="button" class="seek" data-seg="5793" data-src="guia">Ver em <time>1:36:33</time></button></p>
 </li>
 <li class="nade nade--key" data-lado="TR" data-tipo="Smoke" data-area="a" data-busca="avangar short, de pe smoke tr">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
+<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span><span class="chip chip--key">Essencial</span></p>
 <h4>Avangar</h4>
 <p class="where">De: Short, de pé</p>
 <p><b>Mira:</b> Mire na ponta pontuda</p>
@@ -1131,7 +636,7 @@
 <p class="nade__ver"><button type="button" class="seek" data-seg="5832" data-src="guia">Ver em <time>1:37:12</time></button></p>
 </li>
 <li class="nade nade--key" data-lado="TR" data-tipo="Smoke" data-area="meio" data-busca="ct (mid to b) short smoke tr">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
+<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span><span class="chip chip--key">Essencial</span></p>
 <h4>CT (mid to B)</h4>
 <p class="where">De: Short</p>
 <p><b>Mira:</b> Alinhado com o tijolo, mire na base da peça vertical mais à esquerda</p>
@@ -1155,7 +660,7 @@
 <p class="nade__ver"><button type="button" class="seek" data-seg="5874" data-src="guia">Ver em <time>1:37:54</time></button></p>
 </li>
 <li class="nade nade--key" data-lado="CT" data-tipo="Molotov" data-area="a" data-busca="blue long molotov ct">
-<p class="nade__tag"><span class="chip chip--molotov">Molotov</span><span class="chip chip--lado">CT</span></p>
+<p class="nade__tag"><span class="chip chip--molotov">Molotov</span><span class="chip chip--lado">CT</span><span class="chip chip--key">Essencial</span></p>
 <h4>Blue</h4>
 <p class="where">De: Long</p>
 <p><b>Mira:</b> Não mire na parte inclinada: mire à direita dela, contra a parede</p>
@@ -1187,7 +692,7 @@
 <p class="nade__ver"><button type="button" class="seek" data-seg="5916" data-src="guia">Ver em <time>1:38:36</time></button></p>
 </li>
 <li class="nade nade--key" data-lado="CT" data-tipo="Smoke" data-area="a" data-busca="long doors saindo do spawn, encaixado no canto smoke ct">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">CT</span></p>
+<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">CT</span><span class="chip chip--key">Essencial</span></p>
 <h4>Long doors</h4>
 <p class="where">De: Saindo do spawn, encaixado no canto</p>
 <p><b>Mira:</b> Mire na base da parte elétrica, na altura do teto da saliência do prédio</p>
@@ -1219,7 +724,7 @@
 <p class="nade__ver"><button type="button" class="seek" data-seg="5983" data-src="guia">Ver em <time>1:39:43</time></button></p>
 </li>
 <li class="nade nade--key" data-lado="CT" data-tipo="Flash" data-area="meio" data-busca="anti-push do short ramp flash ct">
-<p class="nade__tag"><span class="chip chip--flash">Flash</span><span class="chip chip--lado">CT</span></p>
+<p class="nade__tag"><span class="chip chip--flash">Flash</span><span class="chip chip--lado">CT</span><span class="chip chip--key">Essencial</span></p>
 <h4>Anti-push do short</h4>
 <p class="where">De: Ramp</p>
 <p><b>Mira:</b> Mire no S e suba até a linha do caixote</p>
@@ -1283,6 +788,17 @@
 <p class="nade__ver"><button type="button" class="seek" data-seg="6080" data-src="guia">Ver em <time>1:41:20</time></button></p>
 </li></ul>
     <p class="vazio" id="vazio" hidden>Nenhuma granada com esses filtros.</p>
+  </div>
+</section>
+
+
+<section id="geral" class="sec sec--well">
+  <div class="container">
+    <div class="sec__head"><h2>O que vale para o mapa inteiro</h2></div>
+<div class="sides"><div class="group group--ct"><h3>De CT</h3><ul class="rows"><li>Nunca perca long e short no mesmo round. Se o long cair, o short tem de estar em casa.</li></ul></div>
+<div class="group group--tr"><h3>De TR</h3><ul class="rows"><li>Flash nas long doors antes de alguém sair. Sempre.</li><li><b>Ordem de limpeza:</b> <b>A:</b> long corner → pit → A car → A default → goose → A ninja → A short.</li><li><b>B:</b> close → B car → big box → double stack → B window → B doors.</li></ul></div></div>
+<div class="group"><h3>Pós-plant</h3><ul class="rows"><li><b>A:</b> plant default (segurado de pit, goose e long corner) ou plant no goose (segurado de pit, long corner e A car).</li><li><b>B:</b> plant default (segurado de close, big box e back plat) ou atrás do carro (segurado de close, big box e upper tunnels).</li></ul></div>
+<div class="group"><h3>Notas</h3><ul class="rows"><li>Contagem de callouts: csdb 56, totalcsgo 51.</li><li>Equilíbrio: csdb diz levemente TR-sided; totalcsgo diz equilibrado.</li><li>Várias divergências de posição entre as duas fontes estão apontadas nos avisos acima: vale conferir no jogo antes de publicar.</li><li>As calls estão em português, do jeito que se fala em pug e campeonato brasileiro. O nome em inglês vem entre parênteses, porque é o que você vê em guia, demo e transmissão. Alguns ficaram em inglês de propósito, como banana, pit, xbox e catwalk: ninguém traduz esses. Nome de lugar varia de grupo para grupo; combine com o seu time antes da partida.</li></ul></div>
   </div>
 </section>
 

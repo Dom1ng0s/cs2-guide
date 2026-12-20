@@ -5,9 +5,6 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ancient: guia de CS2</title>
 <meta name="description" content="A Ancient é compacta.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@500;600&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/site.css">
 <link rel="stylesheet" href="css/mapas/ancient.css">
 </head>
@@ -40,7 +37,7 @@
       <h1>Ancient</h1>
       <p class="lead">A Ancient é compacta.</p>
       <p>O meio é pequeno e fica entre dois acessos aos bombs: o corredor do A Main/Long de um lado, e o complexo ramp/house que alimenta o B do outro. Cada gargalo (ramp, main, elbow) obriga o CT a gastar granada cedo: por isso o T-side vive de default lento e batida tardia.</p>
-      <p class="mhero__meta">Ruínas astecas, um nível só, distâncias curtas, muitos pilares e portas. Pouca verticalidade.</p>
+<p class="mhero__meta">Ruínas astecas, um nível só, distâncias curtas, muitos pilares e portas. Pouca verticalidade.</p>
     </div>
 <figure class="mhero__radar"><div class="radar"><img src="dados/mapas/de_ancient_radar_psd.png" width="1024" height="1024" alt="Radar oficial" fetchpriority="high"><a class="pin pin--a" href="#a" style="left:31.0%;top:25.0%"><span>A</span></a>
 <a class="pin pin--b" href="#b" style="left:80.0%;top:40.0%"><span>B</span></a>
@@ -50,13 +47,14 @@
 
 <nav class="jump" id="jump" aria-label="Seções desta página">
   <div class="container">
+    <a class="jump__mapa" href="#main">Ancient</a>
     <ul>
 <li><a href="#video">O vídeo</a></li>
 <li><a href="#a">Bomb A</a></li>
 <li><a href="#b">Bomb B</a></li>
 <li><a href="#meio">Meio e rotas</a></li>
-<li><a href="#geral">Mapa inteiro</a></li>
 <li><a href="#granadas">Granadas</a></li>
+<li><a href="#geral">Mapa inteiro</a></li>
     </ul>
   </div>
 </nav>
@@ -67,10 +65,12 @@
     <div class="sec__head">
       <h2>O vídeo</h2>
       <p class="lead">Dois vídeos ficam neste player: o guia do mapa e o das smokes.
-      Todo horário desta página — capítulo, tática ou granada — abre aqui, no segundo certo.</p>
+      Todo horário desta página (capítulo, tática ou granada) abre no segundo certo, sem tirar você do lugar.</p>
     </div>
     <div class="teatro">
       <div class="teatro__palco">
+        <div class="frame-slot" id="slot">
+        <div class="dock" id="dock">
         <div class="frame" id="palco"
              data-guia="tpz5BsaIflU" data-smokes="xEhS-AmIzIw"
              data-guia-titulo="How To Play Ancient Like a Level 10" data-smokes-titulo="CS2 Ancient Smokes You NEED to Know in 2026">
@@ -79,6 +79,12 @@
             <span>Abrir o guia do mapa</span>
           </button>
           <p class="frame__nota">O player carrega do YouTube só quando você pede.</p>
+        </div>
+        <div class="dock__bar" id="dock-bar" hidden>
+          <button type="button" data-dock="voltar">Ir para o vídeo</button>
+          <button type="button" data-dock="fechar">Fechar</button>
+        </div>
+        </div>
         </div>
         <p class="teatro__creditos" id="creditos">
           Guia: <a href="https://www.youtube.com/watch?v=tpz5BsaIflU">How To Play Ancient Like a Level 10</a>, de WilsonCS2.
@@ -103,7 +109,7 @@
 <li><button type="button" class="seek" data-seg="5086" data-src="guia"><time>1:24:46</time><span>CT: como jogar de AWP</span></button></li>
 <li><button type="button" class="seek" data-seg="5625" data-src="guia"><time>1:33:45</time><span>TR: ramp e duelo no B</span></button></li>
 <li><button type="button" class="seek" data-seg="6127" data-src="guia"><time>1:42:07</time><span>TR: tomar a cave e dividir o meio</span></button></li>
-<li><button type="button" class="seek" data-seg="7318" data-src="guia"><time>2:01:58</time><span>TR: rush e execucao do B</span></button></li>
+<li><button type="button" class="seek" data-seg="7318" data-src="guia"><time>2:01:58</time><span>TR: rush e execução do B</span></button></li>
 <li><button type="button" class="seek" data-seg="7806" data-src="guia"><time>2:10:06</time><span>TR: elbow e tomada do meio</span></button></li>
 <li><button type="button" class="seek" data-seg="8599" data-src="guia"><time>2:23:19</time><span>TR: como lurkar o A</span></button></li>
 <li><button type="button" class="seek" data-seg="9030" data-src="guia"><time>2:30:30</time><span>TR: como jogar de AWP</span></button></li>
@@ -131,7 +137,7 @@
 <li><button type="button" class="seek" data-seg="187" data-src="smokes"><time>3:07</time><span>Long (variante 2)</span></button></li>
 <li><button type="button" class="seek" data-seg="193" data-src="smokes"><time>3:13</time><span>Speedway</span></button></li>
 <li><button type="button" class="seek" data-seg="199" data-src="smokes"><time>3:19</time><span>Speedway (variante)</span></button></li>
-<li><button type="button" class="seek" data-seg="211" data-src="smokes"><time>3:31</time><span>Smokes do B de uma posicao so</span></button></li>
+<li><button type="button" class="seek" data-seg="211" data-src="smokes"><time>3:31</time><span>Smokes do B de uma posição só</span></button></li>
 <li><button type="button" class="seek" data-seg="227" data-src="smokes"><time>3:47</time><span>CT</span></button></li>
 <li><button type="button" class="seek" data-seg="237" data-src="smokes"><time>3:57</time><span>CT headshot</span></button></li>
 <li><button type="button" class="seek" data-seg="246" data-src="smokes"><time>4:06</time><span>CT (variante)</span></button></li>
@@ -143,7 +149,7 @@
 <li><button type="button" class="seek" data-seg="335" data-src="smokes"><time>5:35</time><span>Donut fundo do A</span></button></li>
 <li><button type="button" class="seek" data-seg="351" data-src="smokes"><time>5:51</time><span>Donut fundo (variante)</span></button></li>
 <li><button type="button" class="seek" data-seg="358" data-src="smokes"><time>5:58</time><span>Donut do A a partir do A main</span></button></li>
-<li><button type="button" class="seek" data-seg="365" data-src="smokes"><time>6:05</time><span>Smokes do A de uma posicao so</span></button></li>
+<li><button type="button" class="seek" data-seg="365" data-src="smokes"><time>6:05</time><span>Smokes do A de uma posição só</span></button></li>
 <li><button type="button" class="seek" data-seg="376" data-src="smokes"><time>6:16</time><span>CT e donut fundo do mesmo lugar</span></button></li>
 <li><button type="button" class="seek" data-seg="385" data-src="smokes"><time>6:25</time><span>Smokes do A de um lugar so</span></button></li>
 <li><button type="button" class="seek" data-seg="395" data-src="smokes"><time>6:35</time><span>Smoke de split do A</span></button></li>
@@ -164,12 +170,12 @@
 </section>
 
 
-<section id="a" class="sec sec--area">
+<section id="areas" class="sec sec--area">
   <div class="container">
-    <div class="sec__head">
-      <p class="eyebrow">Ancient</p>
-      <h2>Bomb A</h2>
-    </div>
+    <div class="seg" role="tablist" aria-label="Área do mapa" hidden><button type="button" role="tab" id="seg-a" aria-controls="a" aria-selected="false">Bomb A</button><button type="button" role="tab" id="seg-b" aria-controls="b" aria-selected="false">Bomb B</button><button type="button" role="tab" id="seg-meio" aria-controls="meio" aria-selected="false">Meio e rotas</button></div>
+
+<div class="area" id="a" role="tabpanel" aria-labelledby="seg-a">
+<h2>Bomb A</h2>
 <div class="verno"><p>Ver no vídeo</p><ul><li><button type="button" class="seek" data-seg="4164" data-src="guia"><time>1:09:24</time> CT: como ancorar o A</button></li><li><button type="button" class="seek" data-seg="8599" data-src="guia"><time>2:23:19</time> TR: como lurkar o A</button></li></ul></div>
 <div class="group-set"><h3 class="group-set__t">Como se fala</h3><div class="group"><h3>A site</h3><table class="tbl">
 <thead><tr>
@@ -198,101 +204,12 @@
 </tbody></table></div></div>
 <div class="sides"><div class="group group--ct"><h3>De CT</h3><ul class="rows"><li>Toda entrada tem de ser vista por duas armas ao mesmo tempo. No A, um longe no main (de temple ou das caixas) e um cobrindo short/donut.</li><li><b>Dois no A:</b> um âncora (donut, plat ou triple box) e um segurando o main de longe, de temple ou das caixas do site.</li></ul></div>
 <div class="group group--tr"><h3>De TR</h3><ul class="rows"><li>Limpe ou smoke o donut em toda batida no A. Sem exceção.</li><li>A smoke no CT lane e no temple é o que faz a execução de A existir.</li><li><b>Execução tardia no A:</b> smoke em CT lane e temple, molotov no plat, flash em main e short, entrada pelas duas portas ao mesmo tempo.</li><li><b>Ordem de limpeza do A:</b> A main → triple box → big box → plat → donut → heaven.</li></ul></div></div>
-<div class="group"><h3>Granadas desta área</h3><ul class="nades"><li class="nade" data-lado="TR" data-tipo="Smoke" data-area="a" data-busca="donut, duas variantes spawn tr smoke tr">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
-<h4>Donut, duas variantes</h4>
-<p class="where">De: Spawn TR</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="9406" data-src="guia">Ver em <time>2:36:46</time></button></p>
-</li>
-<li class="nade nade--key" data-lado="TR" data-tipo="Smoke" data-area="a" data-busca="ct, rapidas fora do elbow smoke tr">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
-<h4>CT, rápidas</h4>
-<p class="where">De: Fora do elbow</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="9967" data-src="guia">Ver em <time>2:46:07</time></button></p>
-</li>
-<li class="nade" data-lado="TR" data-tipo="Smoke" data-area="a" data-busca="donut, lado direito fora do elbow smoke tr">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
-<h4>Donut, lado direito</h4>
-<p class="where">De: Fora do elbow</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="9991" data-src="guia">Ver em <time>2:46:31</time></button></p>
-</li>
-<li class="nade" data-lado="TR" data-tipo="Smoke" data-area="a" data-busca="donut, instantanea spawn tr smoke tr">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
-<h4>Donut, instantânea</h4>
-<p class="where">De: Spawn TR</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="10011" data-src="guia">Ver em <time>2:46:51</time></button></p>
-</li>
-<li class="nade nade--key" data-lado="TR" data-tipo="Smoke" data-area="a" data-busca="ct e donut fora do a main smoke tr">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
-<h4>CT e donut</h4>
-<p class="where">De: Fora do A main</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="10053" data-src="guia">Ver em <time>2:47:33</time></button></p>
-</li>
-<li class="nade" data-lado="TR" data-tipo="Molotov" data-area="a" data-busca="broky a main molotov tr">
-<p class="nade__tag"><span class="chip chip--molotov">Molotov</span><span class="chip chip--lado">TR</span></p>
-<h4>Broky</h4>
-<p class="where">De: A main</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="10095" data-src="guia">Ver em <time>2:48:15</time></button></p>
-</li>
-<li class="nade" data-lado="TR" data-tipo="Molotov" data-area="a" data-busca="temple a main molotov tr">
-<p class="nade__tag"><span class="chip chip--molotov">Molotov</span><span class="chip chip--lado">TR</span></p>
-<h4>Temple</h4>
-<p class="where">De: A main</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="10121" data-src="guia">Ver em <time>2:48:41</time></button></p>
-</li>
-<li class="nade nade--key" data-lado="TR" data-tipo="Smoke" data-area="a" data-busca="ct + molotov no default a main smoke tr">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
-<h4>CT + molotov no default</h4>
-<p class="where">De: A main</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="10131" data-src="guia">Ver em <time>2:48:51</time></button></p>
-</li>
-<li class="nade" data-lado="TR" data-tipo="Flash" data-area="a" data-busca="para tomar o donut a main flash tr">
-<p class="nade__tag"><span class="chip chip--flash">Flash</span><span class="chip chip--lado">TR</span></p>
-<h4>Para tomar o donut</h4>
-<p class="where">De: A main</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="10160" data-src="guia">Ver em <time>2:49:20</time></button></p>
-</li>
-<li class="nade" data-lado="CT" data-tipo="Molotov" data-area="a" data-busca="a main (+ he) a molotov ct">
-<p class="nade__tag"><span class="chip chip--molotov">Molotov</span><span class="chip chip--lado">CT</span></p>
-<h4>A main (+ HE)</h4>
-<p class="where">De: A</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="10740" data-src="guia">Ver em <time>2:59:00</time></button></p>
-</li>
-<li class="nade nade--key" data-lado="CT" data-tipo="Smoke" data-area="a" data-busca="retake do a: smoke no a main + god flash spawn ct smoke ct">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">CT</span></p>
-<h4>Retake do A: smoke no A main + god flash</h4>
-<p class="where">De: Spawn CT</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="10751" data-src="guia">Ver em <time>2:59:11</time></button></p>
-</li>
-<li class="nade" data-lado="CT" data-tipo="Smoke" data-area="a" data-busca="a main donut smoke ct">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">CT</span></p>
-<h4>A main</h4>
-<p class="where">De: Donut</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="10774" data-src="guia">Ver em <time>2:59:34</time></button></p>
-</li>
-<li class="nade" data-lado="CT" data-tipo="Flash" data-area="a" data-busca="limpar o temple ct flash ct">
-<p class="nade__tag"><span class="chip chip--flash">Flash</span><span class="chip chip--lado">CT</span></p>
-<h4>Limpar o temple</h4>
-<p class="where">De: CT</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="10790" data-src="guia">Ver em <time>2:59:50</time></button></p>
-</li>
-<li class="nade" data-lado="CT" data-tipo="Smoke" data-area="a" data-busca="retake do a: smoke de lurk, molotov broky e molotov na big box donut smoke ct">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">CT</span></p>
-<h4>Retake do A: smoke de lurk, molotov broky e molotov na big box</h4>
-<p class="where">De: Donut</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="10810" data-src="guia">Ver em <time>3:00:10</time></button></p>
-</li></ul></div>
-  </div>
-</section>
+<button type="button" class="area__nades" data-area="a">Ver as 14 granadas: Bomb A</button>
+</div>
 
-
-<section id="b" class="sec sec--area">
-  <div class="container">
-    <div class="sec__head">
-      <p class="eyebrow">Ancient</p>
-      <h2>Bomb B</h2>
-    </div>
-<div class="verno"><p>Ver no vídeo</p><ul><li><button type="button" class="seek" data-seg="628" data-src="guia"><time>10:28</time> CT: como ancorar o B</button></li><li><button type="button" class="seek" data-seg="1665" data-src="guia"><time>27:45</time> CT: como jogar a cave</button></li><li><button type="button" class="seek" data-seg="5625" data-src="guia"><time>1:33:45</time> TR: ramp e duelo no B</button></li><li><button type="button" class="seek" data-seg="6127" data-src="guia"><time>1:42:07</time> TR: tomar a cave e dividir o meio</button></li><li><button type="button" class="seek" data-seg="7318" data-src="guia"><time>2:01:58</time> TR: rush e execucao do B</button></li></ul></div>
+<div class="area" id="b" role="tabpanel" aria-labelledby="seg-b">
+<h2>Bomb B</h2>
+<div class="verno"><p>Ver no vídeo</p><ul><li><button type="button" class="seek" data-seg="628" data-src="guia"><time>10:28</time> CT: como ancorar o B</button></li><li><button type="button" class="seek" data-seg="1665" data-src="guia"><time>27:45</time> CT: como jogar a cave</button></li><li><button type="button" class="seek" data-seg="5625" data-src="guia"><time>1:33:45</time> TR: ramp e duelo no B</button></li><li><button type="button" class="seek" data-seg="6127" data-src="guia"><time>1:42:07</time> TR: tomar a cave e dividir o meio</button></li><li><button type="button" class="seek" data-seg="7318" data-src="guia"><time>2:01:58</time> TR: rush e execução do B</button></li></ul></div>
 <div class="group-set"><h3 class="group-set__t">Como se fala</h3><div class="group"><h3>B site e lado TR</h3><table class="tbl">
 <thead><tr>
 <th scope="col">Como se fala</th>
@@ -313,238 +230,11 @@
 <p class="warn">Cuidado com <b>Tunnel</b> (TR spawn → water) e <b>Tunnels</b> (meio → short): nomes parecidos, lugares opostos.</p></div></div>
 <div class="sides"><div class="group group--ct"><h3>De CT</h3><ul class="rows"><li>O erro mais caro é perder o CT lane. Cortar o CT lane transforma uma batida rápida no B num 3 contra 2 a seu favor.</li><li>Molotov no topo da ramp, cedo, mais smoke nos back halls: isso sozinho mata a tomada rápida de B.</li><li><b>Dois no B:</b> square (segura a entrada da ramp sem ficar nela) e pillar.</li><li><b>Back halls</b> é a rota de apoio e rotação para o B; <b>CT lane</b> é o hub de rotação do A.</li></ul></div>
 <div class="group group--tr"><h3>De TR</h3><ul class="rows"><li>No B, plante atrás do pillar.</li><li><b>Rush rápido de ramp no B:</b> direto do spawn: smoke nos back halls, molotov nos cantos de âncora, flash subindo a ramp, plant atrás do pillar.</li><li><b>Split house + ramp no B:</b> dois por heaven/lamp room para o house enquanto três sobem a ramp.</li></ul></div></div>
-<div class="group"><h3>Granadas desta área</h3><ul class="nades"><li class="nade nade--key" data-lado="TR" data-tipo="Smoke" data-area="b" data-busca="cave, com brecha para o shelf spawn tr smoke tr">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
-<h4>Cave, com brecha para o shelf</h4>
-<p class="where">De: Spawn TR</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="9348" data-src="guia">Ver em <time>2:35:48</time></button></p>
-</li>
-<li class="nade" data-lado="TR" data-tipo="Smoke" data-area="b" data-busca="cave, mais encaixada spawn tr smoke tr">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
-<h4>Cave, mais encaixada</h4>
-<p class="where">De: Spawn TR</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="9361" data-src="guia">Ver em <time>2:36:01</time></button></p>
-</li>
-<li class="nade nade--key" data-lado="TR" data-tipo="Smoke" data-area="b" data-busca="bubble: tranca cave e shelf spawn tr smoke tr">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
-<h4>Bubble: tranca cave e shelf</h4>
-<p class="where">De: Spawn TR</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="9374" data-src="guia">Ver em <time>2:36:14</time></button></p>
-</li>
-<li class="nade" data-lado="TR" data-tipo="Smoke" data-area="b" data-busca="lurk do b spawn tr smoke tr">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
-<h4>Lurk do B</h4>
-<p class="where">De: Spawn TR</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="9454" data-src="guia">Ver em <time>2:37:34</time></button></p>
-</li>
-<li class="nade nade--key" data-lado="TR" data-tipo="Smoke" data-area="b" data-busca="cave, rapida fora do b doors smoke tr">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
-<h4>Cave, rápida</h4>
-<p class="where">De: Fora do B doors</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="9472" data-src="guia">Ver em <time>2:37:52</time></button></p>
-</li>
-<li class="nade nade--key" data-lado="TR" data-tipo="Molotov" data-area="b" data-busca="pillar, no rush de b (+ self flashes) fora do b doors molotov tr">
-<p class="nade__tag"><span class="chip chip--molotov">Molotov</span><span class="chip chip--lado">TR</span></p>
-<h4>Pillar, no rush de B (+ self flashes)</h4>
-<p class="where">De: Fora do B doors</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="9489" data-src="guia">Ver em <time>2:38:09</time></button></p>
-</li>
-<li class="nade nade--key" data-lado="TR" data-tipo="Smoke" data-area="b" data-busca="execucao do b: short, long, molotov no cubby e flashes altas fora do b doors smoke tr">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
-<h4>Execução do B: short, long, molotov no cubby e flashes altas</h4>
-<p class="where">De: Fora do B doors</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="9528" data-src="guia">Ver em <time>2:38:48</time></button></p>
-</li>
-<li class="nade" data-lado="TR" data-tipo="Flash" data-area="b" data-busca="pop flashes do b fora do b doors flash tr">
-<p class="nade__tag"><span class="chip chip--flash">Flash</span><span class="chip chip--lado">TR</span></p>
-<h4>Pop flashes do B</h4>
-<p class="where">De: Fora do B doors</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="9568" data-src="guia">Ver em <time>2:39:28</time></button></p>
-</li>
-<li class="nade" data-lado="TR" data-tipo="Smoke" data-area="b" data-busca="cave fora do b doors smoke tr">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
-<h4>Cave</h4>
-<p class="where">De: Fora do B doors</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="9589" data-src="guia">Ver em <time>2:39:49</time></button></p>
-</li>
-<li class="nade" data-lado="TR" data-tipo="Smoke" data-area="b" data-busca="short, molotov no pillar e no cubby, flashes no pillar e smoke de fim de round b doors smoke tr">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
-<h4>Short, molotov no pillar e no cubby, flashes no pillar e smoke de fim de round</h4>
-<p class="where">De: B doors</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="9602" data-src="guia">Ver em <time>2:40:02</time></button></p>
-</li>
-<li class="nade" data-lado="TR" data-tipo="Molotov" data-area="b" data-busca="long b doors molotov tr">
-<p class="nade__tag"><span class="chip chip--molotov">Molotov</span><span class="chip chip--lado">TR</span></p>
-<h4>Long</h4>
-<p class="where">De: B doors</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="9642" data-src="guia">Ver em <time>2:40:42</time></button></p>
-</li>
-<li class="nade" data-lado="TR" data-tipo="HE" data-area="b" data-busca="long ramp he tr">
-<p class="nade__tag"><span class="chip chip--he">HE</span><span class="chip chip--lado">TR</span></p>
-<h4>Long</h4>
-<p class="where">De: Ramp</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="9652" data-src="guia">Ver em <time>2:40:52</time></button></p>
-</li>
-<li class="nade" data-lado="TR" data-tipo="Flash" data-area="b" data-busca="jag b flash tr">
-<p class="nade__tag"><span class="chip chip--flash">Flash</span><span class="chip chip--lado">TR</span></p>
-<h4>Jag</h4>
-<p class="where">De: B</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="9666" data-src="guia">Ver em <time>2:41:06</time></button></p>
-</li>
-<li class="nade" data-lado="TR" data-tipo="Molotov" data-area="b" data-busca="brollan b doors molotov tr">
-<p class="nade__tag"><span class="chip chip--molotov">Molotov</span><span class="chip chip--lado">TR</span></p>
-<h4>Brollan</h4>
-<p class="where">De: B doors</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="9686" data-src="guia">Ver em <time>2:41:26</time></button></p>
-</li>
-<li class="nade" data-lado="TR" data-tipo="Smoke" data-area="b" data-busca="shelf rapida + self flash para o jag b smoke tr">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
-<h4>Shelf rápida + self flash para o jag</h4>
-<p class="where">De: B</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="9707" data-src="guia">Ver em <time>2:41:47</time></button></p>
-</li>
-<li class="nade" data-lado="TR" data-tipo="Molotov" data-area="b" data-busca="jag shelf molotov tr">
-<p class="nade__tag"><span class="chip chip--molotov">Molotov</span><span class="chip chip--lado">TR</span></p>
-<h4>Jag</h4>
-<p class="where">De: Shelf</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="9727" data-src="guia">Ver em <time>2:42:07</time></button></p>
-</li>
-<li class="nade" data-lado="TR" data-tipo="Molotov" data-area="b" data-busca="cave de perto, para limpar angulos de rato (+ self flash) jag molotov tr">
-<p class="nade__tag"><span class="chip chip--molotov">Molotov</span><span class="chip chip--lado">TR</span></p>
-<h4>Cave de perto, para limpar ângulos de rato (+ self flash)</h4>
-<p class="where">De: Jag</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="9737" data-src="guia">Ver em <time>2:42:17</time></button></p>
-</li>
-<li class="nade" data-lado="TR" data-tipo="Smoke" data-area="b" data-busca="short, long, smoke e molotov de fim de round e molotov no cubby cave smoke tr">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
-<h4>Short, long, smoke e molotov de fim de round e molotov no cubby</h4>
-<p class="where">De: Cave</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="9761" data-src="guia">Ver em <time>2:42:41</time></button></p>
-</li>
-<li class="nade" data-lado="TR" data-tipo="Flash" data-area="b" data-busca="self flash para brigar pelo b cave flash tr">
-<p class="nade__tag"><span class="chip chip--flash">Flash</span><span class="chip chip--lado">TR</span></p>
-<h4>Self flash para brigar pelo B</h4>
-<p class="where">De: Cave</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="9789" data-src="guia">Ver em <time>2:43:09</time></button></p>
-</li>
-<li class="nade nade--key" data-lado="CT" data-tipo="Molotov" data-area="b" data-busca="ramp, rapido spawn ct molotov ct">
-<p class="nade__tag"><span class="chip chip--molotov">Molotov</span><span class="chip chip--lado">CT</span></p>
-<h4>Ramp, rápido</h4>
-<p class="where">De: Spawn CT</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="10234" data-src="guia">Ver em <time>2:50:34</time></button></p>
-</li>
-<li class="nade nade--key" data-lado="CT" data-tipo="HE" data-area="b" data-busca="anti-rush (+ flashes) long he ct">
-<p class="nade__tag"><span class="chip chip--he">HE</span><span class="chip chip--lado">CT</span></p>
-<h4>Anti-rush (+ flashes)</h4>
-<p class="where">De: Long</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="10257" data-src="guia">Ver em <time>2:50:57</time></button></p>
-</li>
-<li class="nade" data-lado="CT" data-tipo="Molotov" data-area="b" data-busca="ramp, pelo short b molotov ct">
-<p class="nade__tag"><span class="chip chip--molotov">Molotov</span><span class="chip chip--lado">CT</span></p>
-<h4>Ramp, pelo short</h4>
-<p class="where">De: B</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="10287" data-src="guia">Ver em <time>2:51:27</time></button></p>
-</li>
-<li class="nade" data-lado="CT" data-tipo="Molotov" data-area="b" data-busca="shelf (+ he) b molotov ct">
-<p class="nade__tag"><span class="chip chip--molotov">Molotov</span><span class="chip chip--lado">CT</span></p>
-<h4>Shelf (+ HE)</h4>
-<p class="where">De: B</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="10296" data-src="guia">Ver em <time>2:51:36</time></button></p>
-</li>
-<li class="nade" data-lado="CT" data-tipo="Molotov" data-area="b" data-busca="armpit (+ he) b molotov ct">
-<p class="nade__tag"><span class="chip chip--molotov">Molotov</span><span class="chip chip--lado">CT</span></p>
-<h4>Armpit (+ HE)</h4>
-<p class="where">De: B</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="10326" data-src="guia">Ver em <time>2:52:06</time></button></p>
-</li>
-<li class="nade" data-lado="CT" data-tipo="Flash" data-area="b" data-busca="granadas para brigar pelo jag b flash ct">
-<p class="nade__tag"><span class="chip chip--flash">Flash</span><span class="chip chip--lado">CT</span></p>
-<h4>Granadas para brigar pelo jag</h4>
-<p class="where">De: B</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="10345" data-src="guia">Ver em <time>2:52:25</time></button></p>
-</li>
-<li class="nade" data-lado="CT" data-tipo="Flash" data-area="b" data-busca="para dar peek no b jag flash ct">
-<p class="nade__tag"><span class="chip chip--flash">Flash</span><span class="chip chip--lado">CT</span></p>
-<h4>Para dar peek no B</h4>
-<p class="where">De: Jag</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="10389" data-src="guia">Ver em <time>2:53:09</time></button></p>
-</li>
-<li class="nade" data-lado="CT" data-tipo="Smoke" data-area="b" data-busca="b doors pillar smoke ct">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">CT</span></p>
-<h4>B doors</h4>
-<p class="where">De: Pillar</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="10403" data-src="guia">Ver em <time>2:53:23</time></button></p>
-</li>
-<li class="nade" data-lado="CT" data-tipo="Smoke" data-area="b" data-busca="b doors long smoke ct">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">CT</span></p>
-<h4>B doors</h4>
-<p class="where">De: Long</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="10416" data-src="guia">Ver em <time>2:53:36</time></button></p>
-</li>
-<li class="nade" data-lado="CT" data-tipo="Smoke" data-area="b" data-busca="b doors topo da ramp smoke ct">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">CT</span></p>
-<h4>B doors</h4>
-<p class="where">De: Topo da ramp</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="10432" data-src="guia">Ver em <time>2:53:52</time></button></p>
-</li>
-<li class="nade nade--key" data-lado="CT" data-tipo="Smoke" data-area="b" data-busca="b doors, duas instantaneas spawn ct smoke ct">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">CT</span></p>
-<h4>B doors, duas instantâneas</h4>
-<p class="where">De: Spawn CT</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="10446" data-src="guia">Ver em <time>2:54:06</time></button></p>
-</li>
-<li class="nade" data-lado="CT" data-tipo="Smoke" data-area="b" data-busca="b doors, nao instantanea spawn ct smoke ct">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">CT</span></p>
-<h4>B doors, não instantânea</h4>
-<p class="where">De: Spawn CT</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="10473" data-src="guia">Ver em <time>2:54:33</time></button></p>
-</li>
-<li class="nade" data-lado="CT" data-tipo="Flash" data-area="b" data-busca="ramp e b doors short flash ct">
-<p class="nade__tag"><span class="chip chip--flash">Flash</span><span class="chip chip--lado">CT</span></p>
-<h4>Ramp e B doors</h4>
-<p class="where">De: Short</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="10487" data-src="guia">Ver em <time>2:54:47</time></button></p>
-</li>
-<li class="nade" data-lado="CT" data-tipo="Flash" data-area="b" data-busca="bucket long e short flash ct">
-<p class="nade__tag"><span class="chip chip--flash">Flash</span><span class="chip chip--lado">CT</span></p>
-<h4>Bucket</h4>
-<p class="where">De: Long e short</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="10511" data-src="guia">Ver em <time>2:55:11</time></button></p>
-</li>
-<li class="nade" data-lado="CT" data-tipo="Flash" data-area="b" data-busca="cave long flash ct">
-<p class="nade__tag"><span class="chip chip--flash">Flash</span><span class="chip chip--lado">CT</span></p>
-<h4>Cave</h4>
-<p class="where">De: Long</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="10527" data-src="guia">Ver em <time>2:55:27</time></button></p>
-</li>
-<li class="nade" data-lado="CT" data-tipo="Flash" data-area="b" data-busca="retake do jag entrada da cave flash ct">
-<p class="nade__tag"><span class="chip chip--flash">Flash</span><span class="chip chip--lado">CT</span></p>
-<h4>Retake do jag</h4>
-<p class="where">De: Entrada da cave</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="10539" data-src="guia">Ver em <time>2:55:39</time></button></p>
-</li>
-<li class="nade nade--key" data-lado="CT" data-tipo="Smoke" data-area="b" data-busca="retake do b: cave, molotov e he no pillar, smoke na ramp e flashes b smoke ct">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">CT</span></p>
-<h4>Retake do B: cave, molotov e HE no pillar, smoke na ramp e flashes</h4>
-<p class="where">De: B</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="10566" data-src="guia">Ver em <time>2:56:06</time></button></p>
-</li>
-<li class="nade" data-lado="CT" data-tipo="Smoke" data-area="b" data-busca="ramp long smoke ct">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">CT</span></p>
-<h4>Ramp</h4>
-<p class="where">De: Long</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="10615" data-src="guia">Ver em <time>2:56:55</time></button></p>
-</li></ul></div>
-  </div>
-</section>
+<button type="button" class="area__nades" data-area="b">Ver as 37 granadas: Bomb B</button>
+</div>
 
-
-<section id="meio" class="sec sec--area">
-  <div class="container">
-    <div class="sec__head">
-      <p class="eyebrow">Ancient</p>
-      <h2>Meio e rotas</h2>
-    </div>
+<div class="area" id="meio" role="tabpanel" aria-labelledby="seg-meio">
+<h2>Meio e rotas</h2>
 <div class="verno"><p>Ver no vídeo</p><ul><li><button type="button" class="seek" data-seg="2862" data-src="guia"><time>47:42</time> CT: como jogar o meio</button></li><li><button type="button" class="seek" data-seg="7806" data-src="guia"><time>2:10:06</time> TR: elbow e tomada do meio</button></li></ul></div>
 <div class="group-set"><h3 class="group-set__t">Como se fala</h3><div class="group"><h3>Meio</h3><table class="tbl">
 <thead><tr>
@@ -565,142 +255,8 @@
 </tbody></table></div></div>
 <div class="sides"><div class="group group--ct"><h3>De CT</h3><ul class="rows"><li>O meio pode ser segurado só com granada: molotov no elbow no tempo certo e smoke nos tunnels. Aí o quinto homem gira entre back halls e A.</li><li><b>Um no meio:</b> snipers nest ou a região xbox/heaven.</li></ul></div>
 <div class="group group--tr"><h3>De TR</h3><ul class="rows"><li>Entrar no meio sem granada é o erro mais comum do lado TR. Smoke nas portas do snipers nest, molotov nas posições próximas, e saia com alguém pronto para trocar.</li><li>Ganhar o meio abre tunnels/short para o A e o acesso à metade do B.</li><li>Default: presença em elbow/split, um lurk na ramp, controle do A main sem se expor. Junte informação, drene granada do CT e bata tarde.</li><li><b>Default:</b> segurar elbow/split, um lurk na ramp, controle do A main. Bater nos últimos 30 segundos.</li><li><b>Tomada de meio → split no A:</b> ganhar elbow/mid com smoke nas doors, depois dividir entre short e main simultaneamente. O short flanqueia quem segura de temple.</li></ul></div></div>
-<div class="group"><h3>Granadas desta área</h3><ul class="nades"><li class="nade nade--key" data-lado="TR" data-tipo="Smoke" data-area="meio" data-busca="red, instantaneas spawn tr smoke tr">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
-<h4>Red, instantâneas</h4>
-<p class="where">De: Spawn TR</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="9288" data-src="guia">Ver em <time>2:34:48</time></button></p>
-</li>
-<li class="nade" data-lado="TR" data-tipo="Smoke" data-area="meio" data-busca="red, duas variantes spawn tr smoke tr">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
-<h4>Red, duas variantes</h4>
-<p class="where">De: Spawn TR</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="9320" data-src="guia">Ver em <time>2:35:20</time></button></p>
-</li>
-<li class="nade" data-lado="TR" data-tipo="Smoke" data-area="meio" data-busca="lurk do meio spawn tr smoke tr">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
-<h4>Lurk do meio</h4>
-<p class="where">De: Spawn TR</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="9391" data-src="guia">Ver em <time>2:36:31</time></button></p>
-</li>
-<li class="nade" data-lado="TR" data-tipo="Smoke" data-area="meio" data-busca="elbow, negando o molotov spawn tr smoke tr">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
-<h4>Elbow, negando o molotov</h4>
-<p class="where">De: Spawn TR</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="9429" data-src="guia">Ver em <time>2:37:09</time></button></p>
-</li>
-<li class="nade" data-lado="TR" data-tipo="Flash" data-area="meio" data-busca="donut (+ smoke no red) shelf flash tr">
-<p class="nade__tag"><span class="chip chip--flash">Flash</span><span class="chip chip--lado">TR</span></p>
-<h4>Donut (+ smoke no red)</h4>
-<p class="where">De: Shelf</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="9801" data-src="guia">Ver em <time>2:43:21</time></button></p>
-</li>
-<li class="nade" data-lado="TR" data-tipo="Molotov" data-area="meio" data-busca="jump-up elbow molotov tr">
-<p class="nade__tag"><span class="chip chip--molotov">Molotov</span><span class="chip chip--lado">TR</span></p>
-<h4>Jump-up</h4>
-<p class="where">De: Elbow</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="9838" data-src="guia">Ver em <time>2:43:58</time></button></p>
-</li>
-<li class="nade" data-lado="TR" data-tipo="Molotov" data-area="meio" data-busca="meio de perto (+ he pesada) elbow molotov tr">
-<p class="nade__tag"><span class="chip chip--molotov">Molotov</span><span class="chip chip--lado">TR</span></p>
-<h4>Meio de perto (+ HE pesada)</h4>
-<p class="where">De: Elbow</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="9851" data-src="guia">Ver em <time>2:44:11</time></button></p>
-</li>
-<li class="nade" data-lado="TR" data-tipo="HE" data-area="meio" data-busca="cruzando o donut elbow he tr">
-<p class="nade__tag"><span class="chip chip--he">HE</span><span class="chip chip--lado">TR</span></p>
-<h4>Cruzando o donut</h4>
-<p class="where">De: Elbow</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="9866" data-src="guia">Ver em <time>2:44:26</time></button></p>
-</li>
-<li class="nade nade--key" data-lado="TR" data-tipo="Smoke" data-area="meio" data-busca="red, pop flash no elbow e he na smoke do elbow fora do elbow smoke tr">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
-<h4>Red, pop flash no elbow e HE na smoke do elbow</h4>
-<p class="where">De: Fora do elbow</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="9881" data-src="guia">Ver em <time>2:44:41</time></button></p>
-</li>
-<li class="nade" data-lado="TR" data-tipo="Molotov" data-area="meio" data-busca="cubby elbow molotov tr">
-<p class="nade__tag"><span class="chip chip--molotov">Molotov</span><span class="chip chip--lado">TR</span></p>
-<h4>Cubby</h4>
-<p class="where">De: Elbow</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="9915" data-src="guia">Ver em <time>2:45:15</time></button></p>
-</li>
-<li class="nade" data-lado="TR" data-tipo="Smoke" data-area="meio" data-busca="red elbow smoke tr">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
-<h4>Red</h4>
-<p class="where">De: Elbow</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="9928" data-src="guia">Ver em <time>2:45:28</time></button></p>
-</li>
-<li class="nade" data-lado="TR" data-tipo="Flash" data-area="meio" data-busca="self pop flash elbow flash tr">
-<p class="nade__tag"><span class="chip chip--flash">Flash</span><span class="chip chip--lado">TR</span></p>
-<h4>Self pop flash</h4>
-<p class="where">De: Elbow</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="9939" data-src="guia">Ver em <time>2:45:39</time></button></p>
-</li>
-<li class="nade" data-lado="TR" data-tipo="Molotov" data-area="meio" data-busca="fundo do donut (+ flash no donut) meio molotov tr">
-<p class="nade__tag"><span class="chip chip--molotov">Molotov</span><span class="chip chip--lado">TR</span></p>
-<h4>Fundo do donut (+ flash no donut)</h4>
-<p class="where">De: Meio</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="9951" data-src="guia">Ver em <time>2:45:51</time></button></p>
-</li>
-<li class="nade nade--key" data-lado="CT" data-tipo="Smoke" data-area="meio" data-busca="elbow, instantaneas dos cinco spawns spawn ct smoke ct">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">CT</span></p>
-<h4>Elbow, instantâneas dos cinco spawns</h4>
-<p class="where">De: Spawn CT</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="10187" data-src="guia">Ver em <time>2:49:47</time></button></p>
-</li>
-<li class="nade" data-lado="CT" data-tipo="Molotov" data-area="meio" data-busca="meio, rapido (+ he) red molotov ct">
-<p class="nade__tag"><span class="chip chip--molotov">Molotov</span><span class="chip chip--lado">CT</span></p>
-<h4>Meio, rápido (+ HE)</h4>
-<p class="where">De: Red</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="10628" data-src="guia">Ver em <time>2:57:08</time></button></p>
-</li>
-<li class="nade" data-lado="CT" data-tipo="Flash" data-area="meio" data-busca="meio meio flash ct">
-<p class="nade__tag"><span class="chip chip--flash">Flash</span><span class="chip chip--lado">CT</span></p>
-<h4>Meio</h4>
-<p class="where">De: Meio</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="10647" data-src="guia">Ver em <time>2:57:27</time></button></p>
-</li>
-<li class="nade" data-lado="CT" data-tipo="Molotov" data-area="meio" data-busca="elbow red molotov ct">
-<p class="nade__tag"><span class="chip chip--molotov">Molotov</span><span class="chip chip--lado">CT</span></p>
-<h4>Elbow</h4>
-<p class="where">De: Red</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="10678" data-src="guia">Ver em <time>2:57:58</time></button></p>
-</li>
-<li class="nade" data-lado="CT" data-tipo="Flash" data-area="meio" data-busca="shelf donut flash ct">
-<p class="nade__tag"><span class="chip chip--flash">Flash</span><span class="chip chip--lado">CT</span></p>
-<h4>Shelf</h4>
-<p class="where">De: Donut</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="10708" data-src="guia">Ver em <time>2:58:28</time></button></p>
-</li>
-<li class="nade" data-lado="CT" data-tipo="Flash" data-area="meio" data-busca="self flashes donut flash ct">
-<p class="nade__tag"><span class="chip chip--flash">Flash</span><span class="chip chip--lado">CT</span></p>
-<h4>Self flashes</h4>
-<p class="where">De: Donut</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="10726" data-src="guia">Ver em <time>2:58:46</time></button></p>
-</li></ul></div>
-  </div>
-</section>
-
-
-<section id="geral" class="sec sec--well">
-  <div class="container">
-    <div class="sec__head"><h2>O que vale para o mapa inteiro</h2></div>
-<div class="sides"><div class="group group--ct"><h3>De CT</h3><ul class="rows"><li>Rotação cedo, no primeiro contato: A → B pela alley.</li><li>No retake, caia atrás de pillar e square e jogue o tempo. O CT é favorito no retake da Ancient.</li></ul></div></div>
-<div class="group"><h3>Callouts: Lado CT</h3><table class="tbl">
-<thead><tr>
-<th scope="col">Como se fala</th>
-<th scope="col">O que é</th>
-</tr></thead><tbody>
-<tr><td>Base do CT (CT Spawn)</td><td>Spawn CT ao norte; liga temple, CT lane, snipers nest e alley</td></tr>
-<tr><td>Beco (Alley)</td><td>Corredor do CT spawn para os back halls (e para o B)</td></tr>
-<tr><td>Corredor do fundo (Back Halls)</td><td>Corredor entre alley e square, atrás do B</td></tr>
-<tr><td>Templo (Temple)</td><td>Passagem do CT spawn para o A, com hold longo sobre o main</td></tr>
-<tr><td>Corredor do CT (CT Lane)</td><td>Liga o CT spawn ao A. Uma das duas entradas rápidas do CT</td></tr>
-<tr><td>Ninho (Snipers Nest)</td><td>Portas duplas com visão total do meio</td></tr>
-<tr><td>Praça (Square)</td><td>Estrutura grande entre back halls e B; dá duas rotas para dentro do B</td></tr>
-</tbody></table></div>
-<div class="group"><h3>Notas</h3><ul class="rows"><li>Contagem de callouts: csdb 45 (17 oficiais + 28 da comunidade), totalcsgo 39.</li><li><b>Donut</b> só aparece no csdb; o totalcsgo não lista. Conferir no jogo.</li><li>A posição exata de <b>Heaven</b> é descrita de formas diferentes pelas duas fontes.</li><li>Nenhuma mudança de geometria confirmada em 2025-2026 nas fontes lidas.</li><li>As calls estão em português, do jeito que se fala em pug e campeonato brasileiro. O nome em inglês vem entre parênteses, porque é o que você vê em guia, demo e transmissão. Alguns ficaram em inglês de propósito, como banana, pit, xbox e catwalk: ninguém traduz esses. Nome de lugar varia de grupo para grupo; combine com o seu time antes da partida.</li></ul></div>
+<button type="button" class="area__nades" data-area="meio">Ver as 19 granadas: Meio e rotas</button>
+</div>
   </div>
 </section>
 
@@ -709,11 +265,17 @@
   <div class="container">
     <div class="sec__head">
       <h2>Todas as granadas</h2>
-      <p class="lead">As 70 granadas do vídeo-guia, cada uma no seu segundo. A mira e o arremesso estão no vídeo: clique no horário. As de barra grossa são as essenciais.</p>
+      <p class="lead">As 70 granadas do vídeo-guia, cada uma no seu segundo. A mira e o arremesso estão no vídeo: clique no horário. As essenciais vêm marcadas.</p>
     </div>
     <div class="filtros" role="group" aria-label="Filtrar granadas">
       <label class="busca"><span>Buscar</span>
         <input type="search" id="f-busca" placeholder="janela, cave, banana…" autocomplete="off"></label>
+      <div class="pills" data-filtro="area">
+        <button type="button" data-v="" aria-pressed="true">Todas</button>
+        <button type="button" data-v="a" aria-pressed="false">A</button>
+        <button type="button" data-v="b" aria-pressed="false">B</button>
+        <button type="button" data-v="meio" aria-pressed="false">Meio</button>
+      </div>
       <div class="pills" data-filtro="lado">
         <button type="button" data-v="" aria-pressed="true">TR e CT</button>
         <button type="button" data-v="TR" aria-pressed="false">TR</button>
@@ -729,7 +291,7 @@
       <p class="conta" id="conta" aria-live="polite"></p>
     </div>
 <ul class="nades"><li class="nade nade--key" data-lado="TR" data-tipo="Smoke" data-area="meio" data-busca="red, instantaneas spawn tr smoke tr">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
+<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span><span class="chip chip--key">Essencial</span></p>
 <h4>Red, instantâneas</h4>
 <p class="where">De: Spawn TR</p>
 <p class="nade__ver"><button type="button" class="seek" data-seg="9288" data-src="guia">Ver em <time>2:34:48</time></button></p>
@@ -741,7 +303,7 @@
 <p class="nade__ver"><button type="button" class="seek" data-seg="9320" data-src="guia">Ver em <time>2:35:20</time></button></p>
 </li>
 <li class="nade nade--key" data-lado="TR" data-tipo="Smoke" data-area="b" data-busca="cave, com brecha para o shelf spawn tr smoke tr">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
+<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span><span class="chip chip--key">Essencial</span></p>
 <h4>Cave, com brecha para o shelf</h4>
 <p class="where">De: Spawn TR</p>
 <p class="nade__ver"><button type="button" class="seek" data-seg="9348" data-src="guia">Ver em <time>2:35:48</time></button></p>
@@ -753,7 +315,7 @@
 <p class="nade__ver"><button type="button" class="seek" data-seg="9361" data-src="guia">Ver em <time>2:36:01</time></button></p>
 </li>
 <li class="nade nade--key" data-lado="TR" data-tipo="Smoke" data-area="b" data-busca="bubble: tranca cave e shelf spawn tr smoke tr">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
+<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span><span class="chip chip--key">Essencial</span></p>
 <h4>Bubble: tranca cave e shelf</h4>
 <p class="where">De: Spawn TR</p>
 <p class="nade__ver"><button type="button" class="seek" data-seg="9374" data-src="guia">Ver em <time>2:36:14</time></button></p>
@@ -783,19 +345,19 @@
 <p class="nade__ver"><button type="button" class="seek" data-seg="9454" data-src="guia">Ver em <time>2:37:34</time></button></p>
 </li>
 <li class="nade nade--key" data-lado="TR" data-tipo="Smoke" data-area="b" data-busca="cave, rapida fora do b doors smoke tr">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
+<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span><span class="chip chip--key">Essencial</span></p>
 <h4>Cave, rápida</h4>
 <p class="where">De: Fora do B doors</p>
 <p class="nade__ver"><button type="button" class="seek" data-seg="9472" data-src="guia">Ver em <time>2:37:52</time></button></p>
 </li>
 <li class="nade nade--key" data-lado="TR" data-tipo="Molotov" data-area="b" data-busca="pillar, no rush de b (+ self flashes) fora do b doors molotov tr">
-<p class="nade__tag"><span class="chip chip--molotov">Molotov</span><span class="chip chip--lado">TR</span></p>
+<p class="nade__tag"><span class="chip chip--molotov">Molotov</span><span class="chip chip--lado">TR</span><span class="chip chip--key">Essencial</span></p>
 <h4>Pillar, no rush de B (+ self flashes)</h4>
 <p class="where">De: Fora do B doors</p>
 <p class="nade__ver"><button type="button" class="seek" data-seg="9489" data-src="guia">Ver em <time>2:38:09</time></button></p>
 </li>
 <li class="nade nade--key" data-lado="TR" data-tipo="Smoke" data-area="b" data-busca="execucao do b: short, long, molotov no cubby e flashes altas fora do b doors smoke tr">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
+<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span><span class="chip chip--key">Essencial</span></p>
 <h4>Execução do B: short, long, molotov no cubby e flashes altas</h4>
 <p class="where">De: Fora do B doors</p>
 <p class="nade__ver"><button type="button" class="seek" data-seg="9528" data-src="guia">Ver em <time>2:38:48</time></button></p>
@@ -897,7 +459,7 @@
 <p class="nade__ver"><button type="button" class="seek" data-seg="9866" data-src="guia">Ver em <time>2:44:26</time></button></p>
 </li>
 <li class="nade nade--key" data-lado="TR" data-tipo="Smoke" data-area="meio" data-busca="red, pop flash no elbow e he na smoke do elbow fora do elbow smoke tr">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
+<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span><span class="chip chip--key">Essencial</span></p>
 <h4>Red, pop flash no elbow e HE na smoke do elbow</h4>
 <p class="where">De: Fora do elbow</p>
 <p class="nade__ver"><button type="button" class="seek" data-seg="9881" data-src="guia">Ver em <time>2:44:41</time></button></p>
@@ -927,7 +489,7 @@
 <p class="nade__ver"><button type="button" class="seek" data-seg="9951" data-src="guia">Ver em <time>2:45:51</time></button></p>
 </li>
 <li class="nade nade--key" data-lado="TR" data-tipo="Smoke" data-area="a" data-busca="ct, rapidas fora do elbow smoke tr">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
+<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span><span class="chip chip--key">Essencial</span></p>
 <h4>CT, rápidas</h4>
 <p class="where">De: Fora do elbow</p>
 <p class="nade__ver"><button type="button" class="seek" data-seg="9967" data-src="guia">Ver em <time>2:46:07</time></button></p>
@@ -945,7 +507,7 @@
 <p class="nade__ver"><button type="button" class="seek" data-seg="10011" data-src="guia">Ver em <time>2:46:51</time></button></p>
 </li>
 <li class="nade nade--key" data-lado="TR" data-tipo="Smoke" data-area="a" data-busca="ct e donut fora do a main smoke tr">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
+<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span><span class="chip chip--key">Essencial</span></p>
 <h4>CT e donut</h4>
 <p class="where">De: Fora do A main</p>
 <p class="nade__ver"><button type="button" class="seek" data-seg="10053" data-src="guia">Ver em <time>2:47:33</time></button></p>
@@ -963,7 +525,7 @@
 <p class="nade__ver"><button type="button" class="seek" data-seg="10121" data-src="guia">Ver em <time>2:48:41</time></button></p>
 </li>
 <li class="nade nade--key" data-lado="TR" data-tipo="Smoke" data-area="a" data-busca="ct + molotov no default a main smoke tr">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
+<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span><span class="chip chip--key">Essencial</span></p>
 <h4>CT + molotov no default</h4>
 <p class="where">De: A main</p>
 <p class="nade__ver"><button type="button" class="seek" data-seg="10131" data-src="guia">Ver em <time>2:48:51</time></button></p>
@@ -975,19 +537,19 @@
 <p class="nade__ver"><button type="button" class="seek" data-seg="10160" data-src="guia">Ver em <time>2:49:20</time></button></p>
 </li>
 <li class="nade nade--key" data-lado="CT" data-tipo="Smoke" data-area="meio" data-busca="elbow, instantaneas dos cinco spawns spawn ct smoke ct">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">CT</span></p>
+<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">CT</span><span class="chip chip--key">Essencial</span></p>
 <h4>Elbow, instantâneas dos cinco spawns</h4>
 <p class="where">De: Spawn CT</p>
 <p class="nade__ver"><button type="button" class="seek" data-seg="10187" data-src="guia">Ver em <time>2:49:47</time></button></p>
 </li>
 <li class="nade nade--key" data-lado="CT" data-tipo="Molotov" data-area="b" data-busca="ramp, rapido spawn ct molotov ct">
-<p class="nade__tag"><span class="chip chip--molotov">Molotov</span><span class="chip chip--lado">CT</span></p>
+<p class="nade__tag"><span class="chip chip--molotov">Molotov</span><span class="chip chip--lado">CT</span><span class="chip chip--key">Essencial</span></p>
 <h4>Ramp, rápido</h4>
 <p class="where">De: Spawn CT</p>
 <p class="nade__ver"><button type="button" class="seek" data-seg="10234" data-src="guia">Ver em <time>2:50:34</time></button></p>
 </li>
 <li class="nade nade--key" data-lado="CT" data-tipo="HE" data-area="b" data-busca="anti-rush (+ flashes) long he ct">
-<p class="nade__tag"><span class="chip chip--he">HE</span><span class="chip chip--lado">CT</span></p>
+<p class="nade__tag"><span class="chip chip--he">HE</span><span class="chip chip--lado">CT</span><span class="chip chip--key">Essencial</span></p>
 <h4>Anti-rush (+ flashes)</h4>
 <p class="where">De: Long</p>
 <p class="nade__ver"><button type="button" class="seek" data-seg="10257" data-src="guia">Ver em <time>2:50:57</time></button></p>
@@ -1041,7 +603,7 @@
 <p class="nade__ver"><button type="button" class="seek" data-seg="10432" data-src="guia">Ver em <time>2:53:52</time></button></p>
 </li>
 <li class="nade nade--key" data-lado="CT" data-tipo="Smoke" data-area="b" data-busca="b doors, duas instantaneas spawn ct smoke ct">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">CT</span></p>
+<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">CT</span><span class="chip chip--key">Essencial</span></p>
 <h4>B doors, duas instantâneas</h4>
 <p class="where">De: Spawn CT</p>
 <p class="nade__ver"><button type="button" class="seek" data-seg="10446" data-src="guia">Ver em <time>2:54:06</time></button></p>
@@ -1077,7 +639,7 @@
 <p class="nade__ver"><button type="button" class="seek" data-seg="10539" data-src="guia">Ver em <time>2:55:39</time></button></p>
 </li>
 <li class="nade nade--key" data-lado="CT" data-tipo="Smoke" data-area="b" data-busca="retake do b: cave, molotov e he no pillar, smoke na ramp e flashes b smoke ct">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">CT</span></p>
+<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">CT</span><span class="chip chip--key">Essencial</span></p>
 <h4>Retake do B: cave, molotov e HE no pillar, smoke na ramp e flashes</h4>
 <p class="where">De: B</p>
 <p class="nade__ver"><button type="button" class="seek" data-seg="10566" data-src="guia">Ver em <time>2:56:06</time></button></p>
@@ -1125,7 +687,7 @@
 <p class="nade__ver"><button type="button" class="seek" data-seg="10740" data-src="guia">Ver em <time>2:59:00</time></button></p>
 </li>
 <li class="nade nade--key" data-lado="CT" data-tipo="Smoke" data-area="a" data-busca="retake do a: smoke no a main + god flash spawn ct smoke ct">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">CT</span></p>
+<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">CT</span><span class="chip chip--key">Essencial</span></p>
 <h4>Retake do A: smoke no A main + god flash</h4>
 <p class="where">De: Spawn CT</p>
 <p class="nade__ver"><button type="button" class="seek" data-seg="10751" data-src="guia">Ver em <time>2:59:11</time></button></p>
@@ -1149,6 +711,28 @@
 <p class="nade__ver"><button type="button" class="seek" data-seg="10810" data-src="guia">Ver em <time>3:00:10</time></button></p>
 </li></ul>
     <p class="vazio" id="vazio" hidden>Nenhuma granada com esses filtros.</p>
+  </div>
+</section>
+
+
+<section id="geral" class="sec sec--well">
+  <div class="container">
+    <div class="sec__head"><h2>O que vale para o mapa inteiro</h2></div>
+<div class="sides"><div class="group group--ct"><h3>De CT</h3><ul class="rows"><li>Rotação cedo, no primeiro contato: A → B pela alley.</li><li>No retake, caia atrás de pillar e square e jogue o tempo. O CT é favorito no retake da Ancient.</li></ul></div></div>
+<div class="group"><h3>Callouts: Lado CT</h3><table class="tbl">
+<thead><tr>
+<th scope="col">Como se fala</th>
+<th scope="col">O que é</th>
+</tr></thead><tbody>
+<tr><td>Base do CT (CT Spawn)</td><td>Spawn CT ao norte; liga temple, CT lane, snipers nest e alley</td></tr>
+<tr><td>Beco (Alley)</td><td>Corredor do CT spawn para os back halls (e para o B)</td></tr>
+<tr><td>Corredor do fundo (Back Halls)</td><td>Corredor entre alley e square, atrás do B</td></tr>
+<tr><td>Templo (Temple)</td><td>Passagem do CT spawn para o A, com hold longo sobre o main</td></tr>
+<tr><td>Corredor do CT (CT Lane)</td><td>Liga o CT spawn ao A. Uma das duas entradas rápidas do CT</td></tr>
+<tr><td>Ninho (Snipers Nest)</td><td>Portas duplas com visão total do meio</td></tr>
+<tr><td>Praça (Square)</td><td>Estrutura grande entre back halls e B; dá duas rotas para dentro do B</td></tr>
+</tbody></table></div>
+<div class="group"><h3>Notas</h3><ul class="rows"><li>Contagem de callouts: csdb 45 (17 oficiais + 28 da comunidade), totalcsgo 39.</li><li><b>Donut</b> só aparece no csdb; o totalcsgo não lista. Conferir no jogo.</li><li>A posição exata de <b>Heaven</b> é descrita de formas diferentes pelas duas fontes.</li><li>Nenhuma mudança de geometria confirmada em 2025-2026 nas fontes lidas.</li><li>As calls estão em português, do jeito que se fala em pug e campeonato brasileiro. O nome em inglês vem entre parênteses, porque é o que você vê em guia, demo e transmissão. Alguns ficaram em inglês de propósito, como banana, pit, xbox e catwalk: ninguém traduz esses. Nome de lugar varia de grupo para grupo; combine com o seu time antes da partida.</li></ul></div>
   </div>
 </section>
 

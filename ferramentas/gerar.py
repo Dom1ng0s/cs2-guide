@@ -171,7 +171,11 @@ def h_tabela(cab, corpo):
     o += ['<th scope="col">%s</th>' % inline(c) for c in cab]
     o.append("</tr></thead><tbody>")
     for r in corpo:
-        o.append("<tr>" + "".join("<td>%s</td>" % inline(c) for c in r) + "</tr>")
+        # no celular a linha vira bloco, e cada valor leva o nome da coluna
+        o.append("<tr>" + "".join(
+            '<td data-th="%s">%s</td>' % (esc(limpa(cab[i])), inline(c))
+            if i and len(cab) > 2 and i < len(cab) else "<td>%s</td>" % inline(c)
+            for i, c in enumerate(r)) + "</tr>")
     o.append("</tbody></table>")
     return "\n".join(o)
 
@@ -204,6 +208,8 @@ def h_nade(g, vid_smokes=None):
     o.append('<p class="nade__tag"><span class="chip chip--%s">%s</span>'
              '<span class="chip chip--lado">%s</span></p>'
              % (ICONE.get(g["tipo"], "smoke"), esc(g["tipo"]), esc(g["lado"])))
+    if g.get("essencial"):
+        o[-1] = o[-1].replace("</p>", '<span class="chip chip--key">Essencial</span></p>')
     o.append("<h4>%s</h4>" % esc(limpa(g["alvo"])))
     o.append('<p class="where">De: %s</p>' % esc(limpa(g["de_onde"])))
     if g.get("mira"):
@@ -266,10 +272,12 @@ def h_video(v, mid):
     <div class="sec__head">
       <h2>O vídeo</h2>
       <p class="lead">Dois vídeos ficam neste player: o guia do mapa e o das smokes.
-      Todo horário desta página — capítulo, tática ou granada — abre aqui, no segundo certo.</p>
+      Todo horário desta página (capítulo, tática ou granada) abre no segundo certo, sem tirar você do lugar.</p>
     </div>
     <div class="teatro">
       <div class="teatro__palco">
+        <div class="frame-slot" id="slot">
+        <div class="dock" id="dock">
         <div class="frame" id="palco"
              data-guia="%(gid)s" data-smokes="%(sid)s"
              data-guia-titulo="%(gtit)s" data-smokes-titulo="%(stit)s">
@@ -278,6 +286,12 @@ def h_video(v, mid):
             <span>Abrir o guia do mapa</span>
           </button>
           <p class="frame__nota">O player carrega do YouTube só quando você pede.</p>
+        </div>
+        <div class="dock__bar" id="dock-bar" hidden>
+          <button type="button" data-dock="voltar">Ir para o vídeo</button>
+          <button type="button" data-dock="fechar">Fechar</button>
+        </div>
+        </div>
         </div>
         <p class="teatro__creditos" id="creditos">
           Guia: <a href="https://www.youtube.com/watch?v=%(gid)s">%(gtit)s</a>, de %(gcan)s.
@@ -408,7 +422,9 @@ def espalha(s, por_area, geral, lado):
                 a = area_prioridade(it)
                 (por_area[a][lado] if a else geral[lado]).append(it)
         elif tipo == "p":
-            geral[lado].append(dado)
+            # "Variações:" só apresenta a lista, e a lista vai para cada área
+            if not str(dado).rstrip().endswith(":"):
+                geral[lado].append(dado)
         else:
             geral["resto"].append((limpa(s["titulo"]), [(tipo, dado)]))
     for sb in s["subs"]:
@@ -419,6 +435,12 @@ def espalha(s, por_area, geral, lado):
                 itens += dado
             elif tipo == "p":
                 itens.append(dado)
+        # jogadas solo nao tem uma area so: cada uma vai para a que ela cita
+        if not a and sem_acento(sb["titulo"]).startswith("jogadas solo"):
+            for it in itens:
+                dela = area_prioridade(it)
+                (por_area[dela][lado] if dela else geral[lado]).append("**Jogada solo.** " + it)
+            continue
         cabeca = "**%s:**" % rotulo(sb["titulo"])
         if a:
             por_area[a][lado].append(cabeca + " " + (itens[0] if itens else ""))
@@ -447,21 +469,33 @@ def h_area(mid, chave, titulo, bloco, granadas, v):
         lados.append('<div class="group group--tr"><h3>De TR</h3>%s</div>' % h_itens(bloco["tr"]))
     if lados:
         partes.append('<div class="sides">' + "\n".join(lados) + "</div>")
-    nades = h_granadas(granadas, chave) if granadas else ""
-    if nades:
-        partes.append('<div class="group"><h3>Granadas desta área</h3>%s</div>' % nades)
+    n = sum(1 for g in granadas if AREA_GRANADA.get(str(g.get("area", "")).lower(), "meio") == chave)
+    if n:
+        quantas = "Ver a granada" if n == 1 else "Ver as %d granadas" % n
+        partes.append('<button type="button" class="area__nades" data-area="%s">%s: %s</button>'
+                      % (chave, quantas, esc(titulo)))
     if not partes:
         return ""
     return """
-<section id="%(id)s" class="sec sec--area">
-  <div class="container">
-    <div class="sec__head">
-      <p class="eyebrow">%(nome)s</p>
-      <h2>%(titulo)s</h2>
-    </div>
+<div class="area" id="%(id)s" role="tabpanel" aria-labelledby="seg-%(id)s">
+<h2>%(titulo)s</h2>
 %(corpo)s
+</div>""" % dict(id=chave, titulo=esc(titulo), corpo="\n".join(partes))
+
+def h_areas(paineis):
+    """Uma secao so: um controle segmentado escolhe o bombsite ou o meio."""
+    if not paineis:
+        return ""
+    botoes = "".join(
+        '<button type="button" role="tab" id="seg-%s" aria-controls="%s" aria-selected="false">%s</button>'
+        % (c, c, esc(t)) for c, t, _ in paineis)
+    return """
+<section id="areas" class="sec sec--area">
+  <div class="container">
+    <div class="seg" role="tablist" aria-label="Área do mapa" hidden>%s</div>
+%s
   </div>
-</section>""" % dict(id=chave, nome=esc(NOME[mid]), titulo=esc(titulo), corpo="\n".join(partes))
+</section>""" % (botoes, "\n".join(h for _, _, h in paineis))
 
 # -------------------------------------------------- pagina
 
@@ -503,9 +537,59 @@ def monta(mid):
               or h_granadas(granadas, a)]
 
     corpo = [h_video(videos, mid)]
-    for chave, titulo in AREAS:
-        if chave in usadas:
-            corpo.append(h_area(mid, chave, titulo, por_area[chave], granadas, videos))
+    paineis = [(c, t, h_area(mid, c, t, por_area[c], granadas, videos)) for c, t in AREAS if c in usadas]
+    paineis = [p for p in paineis if p[2]]
+    corpo.append(h_areas(paineis))
+
+    # todas as granadas, com filtro
+    if granadas:
+        com_mira = sum(1 for g in granadas if g.get("mira"))
+        if do_video:
+            nota = ("As %d granadas do vídeo de smokes, cada uma no seu segundo. "
+                    "A mira e o arremesso estão no vídeo: clique no horário." % len(granadas))
+        else:
+            nota = ("As %d granadas do vídeo-guia, cada uma no seu segundo." % len(granadas))
+            if com_mira == len(granadas):
+                nota += " Todas com mira e arremesso escritos."
+            elif com_mira:
+                nota += (" %d delas com mira e arremesso escritos; nas outras, "
+                         "o lineup está no vídeo." % com_mira)
+            else:
+                nota += " A mira e o arremesso estão no vídeo: clique no horário."
+        corpo.append("""
+<section id="granadas" class="sec sec--sheet">
+  <div class="container">
+    <div class="sec__head">
+      <h2>Todas as granadas</h2>
+      <p class="lead">%(nota)s As essenciais vêm marcadas.</p>
+    </div>
+    <div class="filtros" role="group" aria-label="Filtrar granadas">
+      <label class="busca"><span>Buscar</span>
+        <input type="search" id="f-busca" placeholder="janela, cave, banana…" autocomplete="off"></label>
+      <div class="pills" data-filtro="area">
+        <button type="button" data-v="" aria-pressed="true">Todas</button>
+        <button type="button" data-v="a" aria-pressed="false">A</button>
+        <button type="button" data-v="b" aria-pressed="false">B</button>
+        <button type="button" data-v="meio" aria-pressed="false">Meio</button>
+      </div>
+      <div class="pills" data-filtro="lado">
+        <button type="button" data-v="" aria-pressed="true">TR e CT</button>
+        <button type="button" data-v="TR" aria-pressed="false">TR</button>
+        <button type="button" data-v="CT" aria-pressed="false">CT</button>
+      </div>
+      <div class="pills" data-filtro="tipo">
+        <button type="button" data-v="" aria-pressed="true">Tudo</button>
+        <button type="button" data-v="Smoke" aria-pressed="false">Smoke</button>
+        <button type="button" data-v="Flash" aria-pressed="false">Flash</button>
+        <button type="button" data-v="Molotov" aria-pressed="false">Molotov</button>
+        <button type="button" data-v="HE" aria-pressed="false">HE</button>
+      </div>
+      <p class="conta" id="conta" aria-live="polite"></p>
+    </div>
+%(lista)s
+    <p class="vazio" id="vazio" hidden>Nenhuma granada com esses filtros.</p>
+  </div>
+</section>""" % dict(nota=esc(nota), lista=h_granadas(granadas)))
 
     # o que nao e de um site so
     gerais = []
@@ -546,56 +630,12 @@ def monta(mid):
   </div>
 </section>""" % "\n".join(gerais))
 
-    # todas as granadas, com filtro
-    if granadas:
-        com_mira = sum(1 for g in granadas if g.get("mira"))
-        if do_video:
-            nota = ("As %d granadas do vídeo de smokes, cada uma no seu segundo. "
-                    "A mira e o arremesso estão no vídeo: clique no horário." % len(granadas))
-        else:
-            nota = ("As %d granadas do vídeo-guia, cada uma no seu segundo." % len(granadas))
-            if com_mira == len(granadas):
-                nota += " Todas com mira e arremesso escritos."
-            elif com_mira:
-                nota += (" %d delas com mira e arremesso escritos; nas outras, "
-                         "o lineup está no vídeo." % com_mira)
-            else:
-                nota += " A mira e o arremesso estão no vídeo: clique no horário."
-        corpo.append("""
-<section id="granadas" class="sec sec--sheet">
-  <div class="container">
-    <div class="sec__head">
-      <h2>Todas as granadas</h2>
-      <p class="lead">%(nota)s As de barra grossa são as essenciais.</p>
-    </div>
-    <div class="filtros" role="group" aria-label="Filtrar granadas">
-      <label class="busca"><span>Buscar</span>
-        <input type="search" id="f-busca" placeholder="janela, cave, banana…" autocomplete="off"></label>
-      <div class="pills" data-filtro="lado">
-        <button type="button" data-v="" aria-pressed="true">TR e CT</button>
-        <button type="button" data-v="TR" aria-pressed="false">TR</button>
-        <button type="button" data-v="CT" aria-pressed="false">CT</button>
-      </div>
-      <div class="pills" data-filtro="tipo">
-        <button type="button" data-v="" aria-pressed="true">Tudo</button>
-        <button type="button" data-v="Smoke" aria-pressed="false">Smoke</button>
-        <button type="button" data-v="Flash" aria-pressed="false">Flash</button>
-        <button type="button" data-v="Molotov" aria-pressed="false">Molotov</button>
-        <button type="button" data-v="HE" aria-pressed="false">HE</button>
-      </div>
-      <p class="conta" id="conta" aria-live="polite"></p>
-    </div>
-%(lista)s
-    <p class="vazio" id="vazio" hidden>Nenhuma granada com esses filtros.</p>
-  </div>
-</section>""" % dict(nota=esc(nota), lista=h_granadas(granadas)))
-
     saltos = [("video", "O vídeo")]
     saltos += [(a, AREA_NOME[a]) for a, _ in AREAS if a in usadas]
-    if gerais:
-        saltos.append(("geral", "Mapa inteiro"))
     if granadas:
         saltos.append(("granadas", "Granadas"))
+    if gerais:
+        saltos.append(("geral", "Mapa inteiro"))
     saltos_html = "\n".join('<li><a href="#%s">%s</a></li>' % (i, esc(t)) for i, t in saltos)
 
     fontes = limpa(meta.get("fontes", meta.get("origem do conteúdo", "")))
@@ -610,9 +650,6 @@ def monta(mid):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>%(nome)s: guia de CS2</title>
 <meta name="description" content="%(desc)s">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@500;600&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/site.css">
 <link rel="stylesheet" href="css/mapas/%(mid)s.css">
 </head>
@@ -639,7 +676,7 @@ def monta(mid):
       <h1>%(nome)s</h1>
       <p class="lead">%(lead)s</p>
       %(resto)s
-      <p class="mhero__meta">%(carater)s</p>
+%(carater)s
     </div>
 %(radar)s
   </div>
@@ -647,6 +684,7 @@ def monta(mid):
 
 <nav class="jump" id="jump" aria-label="Seções desta página">
   <div class="container">
+    <a class="jump__mapa" href="#main">%(nome)s</a>
     <ul>
 %(saltos)s
     </ul>
@@ -669,7 +707,7 @@ def monta(mid):
 </body>
 </html>
 """ % dict(nome=esc(nome), mid=mid, desc=esc(desc[:155]), nav=nav(mid), lead=lead,
-           carater=esc(carater), resto=resto, saltos=saltos_html,
+           carater=('<p class="mhero__meta">%s</p>' % esc(carater)) if carater else "", resto=resto, saltos=saltos_html,
            radar=h_radar(mid, mapa_json, usadas),
            corpo="\n\n".join(corpo), fontes=inline(fontes), status=inline(status))
 

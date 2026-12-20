@@ -5,9 +5,6 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Nuke: guia de CS2</title>
 <meta name="description" content="A Nuke é vertical.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@500;600&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/site.css">
 <link rel="stylesheet" href="css/mapas/nuke.css">
 </head>
@@ -40,7 +37,7 @@
       <h1>Nuke</h1>
       <p class="lead">A Nuke é vertical.</p>
       <p>O A fica em cima, o B fica embaixo, e os dois estão dentro do mesmo prédio. O TR escolhe entre <b>interior</b> (lobby → squeaky/hut para o A, ou radio → trophy → control → ramp para o B) e <b>outside</b> (o pátio, que leva a secret e garage). Não existe round bom na Nuke sem decidir isso cedo e alternar entre os dois para o CT não empilhar.</p>
-      <p class="mhero__meta">Dois bombs empilhados, um em cima do outro. Historicamente o mais CT-sided do pool.</p>
+<p class="mhero__meta">Dois bombs empilhados, um em cima do outro. Historicamente o mais CT-sided do pool.</p>
     </div>
 <figure class="mhero__radar"><div class="radar" data-andar="0"><img src="dados/mapas/de_nuke_radar_psd.png" width="1024" height="1024" alt="Radar oficial" fetchpriority="high"><a class="pin pin--a" href="#a" style="left:58.0%;top:48.0%"><span>A</span></a><p class='radar__cap'>Andar de cima, bomb A</p></div>
 <div class="radar" data-andar="1"><img src="dados/mapas/de_nuke_lower_radar_psd.png" width="1024" height="1024" alt="Radar oficial" loading="lazy"><a class="pin pin--b" href="#b" style="left:58.0%;top:58.0%"><span>B</span></a><p class='radar__cap'>Andar de baixo, bomb B</p></div><div class="andares" role="group" aria-label="Andar"><button type="button" data-andar="0" aria-pressed="true">Andar de cima</button><button type="button" data-andar="1" aria-pressed="false">Andar de baixo</button></div></figure>
@@ -49,13 +46,14 @@
 
 <nav class="jump" id="jump" aria-label="Seções desta página">
   <div class="container">
+    <a class="jump__mapa" href="#main">Nuke</a>
     <ul>
 <li><a href="#video">O vídeo</a></li>
 <li><a href="#a">Bomb A</a></li>
 <li><a href="#b">Bomb B</a></li>
 <li><a href="#meio">Meio e rotas</a></li>
-<li><a href="#geral">Mapa inteiro</a></li>
 <li><a href="#granadas">Granadas</a></li>
+<li><a href="#geral">Mapa inteiro</a></li>
     </ul>
   </div>
 </nav>
@@ -66,10 +64,12 @@
     <div class="sec__head">
       <h2>O vídeo</h2>
       <p class="lead">Dois vídeos ficam neste player: o guia do mapa e o das smokes.
-      Todo horário desta página — capítulo, tática ou granada — abre aqui, no segundo certo.</p>
+      Todo horário desta página (capítulo, tática ou granada) abre no segundo certo, sem tirar você do lugar.</p>
     </div>
     <div class="teatro">
       <div class="teatro__palco">
+        <div class="frame-slot" id="slot">
+        <div class="dock" id="dock">
         <div class="frame" id="palco"
              data-guia="cSt82Pr6c2I" data-smokes="6_WAimVYF0I"
              data-guia-titulo="Como vencer partidas na Nuke de verdade: guia do mapa" data-smokes-titulo="Essential CS2 Nuke Nades Guide (2026)">
@@ -78,6 +78,12 @@
             <span>Abrir o guia do mapa</span>
           </button>
           <p class="frame__nota">O player carrega do YouTube só quando você pede.</p>
+        </div>
+        <div class="dock__bar" id="dock-bar" hidden>
+          <button type="button" data-dock="voltar">Ir para o vídeo</button>
+          <button type="button" data-dock="fechar">Fechar</button>
+        </div>
+        </div>
         </div>
         <p class="teatro__creditos" id="creditos">
           Guia: <a href="https://www.youtube.com/watch?v=cSt82Pr6c2I">Como vencer partidas na Nuke de verdade: guia do mapa</a>, de Tigerr.
@@ -101,7 +107,7 @@
 <li><button type="button" class="seek" data-seg="40" data-src="smokes"><time>0:40</time><span>Granadas do yard</span></button></li>
 <li><button type="button" class="seek" data-seg="101" data-src="smokes"><time>1:41</time><span>Parede de smokes da FaZe</span></button></li>
 <li><button type="button" class="seek" data-seg="120" data-src="smokes"><time>2:00</time><span>Parede do outside sozinho</span></button></li>
-<li><button type="button" class="seek" data-seg="133" data-src="smokes"><time>2:13</time><span>Parede do outside facil</span></button></li>
+<li><button type="button" class="seek" data-seg="133" data-src="smokes"><time>2:13</time><span>Parede do outside fácil</span></button></li>
 <li><button type="button" class="seek" data-seg="151" data-src="smokes"><time>2:31</time><span>Parede do outside</span></button></li>
 <li><button type="button" class="seek" data-seg="170" data-src="smokes"><time>2:50</time><span>Parede secreta</span></button></li>
 <li><button type="button" class="seek" data-seg="181" data-src="smokes"><time>3:01</time><span>Parede padrao</span></button></li>
@@ -114,10 +120,10 @@
 <li><button type="button" class="seek" data-seg="250" data-src="smokes"><time>4:10</time><span>Granadas do outside</span></button></li>
 <li><button type="button" class="seek" data-seg="379" data-src="smokes"><time>6:19</time><span>Granadas do andar de cima</span></button></li>
 <li><button type="button" class="seek" data-seg="384" data-src="smokes"><time>6:24</time><span>Lurk da porta</span></button></li>
-<li><button type="button" class="seek" data-seg="414" data-src="smokes"><time>6:54</time><span>Molotov rapido no top hut</span></button></li>
+<li><button type="button" class="seek" data-seg="414" data-src="smokes"><time>6:54</time><span>Molotov rápido no top hut</span></button></li>
 <li><button type="button" class="seek" data-seg="428" data-src="smokes"><time>7:08</time><span>Molotov no top hut</span></button></li>
 <li><button type="button" class="seek" data-seg="443" data-src="smokes"><time>7:23</time><span>Como molotar o top hut</span></button></li>
-<li><button type="button" class="seek" data-seg="467" data-src="smokes"><time>7:47</time><span>Granadas de execucao no andar de cima</span></button></li>
+<li><button type="button" class="seek" data-seg="467" data-src="smokes"><time>7:47</time><span>Granadas de execução no andar de cima</span></button></li>
 <li><button type="button" class="seek" data-seg="655" data-src="smokes"><time>10:55</time><span>Granadas da Nuke</span></button></li>
 <li><button type="button" class="seek" data-seg="698" data-src="smokes"><time>11:38</time><span>Granadas da ramp</span></button></li>
 <li><button type="button" class="seek" data-seg="751" data-src="smokes"><time>12:31</time><span>Granadas do andar de baixo</span></button></li>
@@ -129,12 +135,12 @@
 </section>
 
 
-<section id="a" class="sec sec--area">
+<section id="areas" class="sec sec--area">
   <div class="container">
-    <div class="sec__head">
-      <p class="eyebrow">Nuke</p>
-      <h2>Bomb A</h2>
-    </div>
+    <div class="seg" role="tablist" aria-label="Área do mapa" hidden><button type="button" role="tab" id="seg-a" aria-controls="a" aria-selected="false">Bomb A</button><button type="button" role="tab" id="seg-b" aria-controls="b" aria-selected="false">Bomb B</button><button type="button" role="tab" id="seg-meio" aria-controls="meio" aria-selected="false">Meio e rotas</button></div>
+
+<div class="area" id="a" role="tabpanel" aria-labelledby="seg-a">
+<h2>Bomb A</h2>
 <div class="verno"><p>Ver no vídeo</p><ul><li><button type="button" class="seek" data-seg="64" data-src="guia"><time>1:04</time> Outside: lado TR</button></li><li><button type="button" class="seek" data-seg="406" data-src="guia"><time>6:46</time> Outside: lado CT</button></li></ul></div>
 <div class="group-set"><h3 class="group-set__t">Como se fala</h3><div class="group"><h3>Outside, secret, garage</h3><table class="tbl">
 <thead><tr>
@@ -170,46 +176,11 @@
 </tbody></table></div></div>
 <div class="sides"><div class="group group--ct"><h3>De CT</h3><ul class="rows"><li>O jogador do outside é o alarme do time. Morrer cedo ali entrega o pátio e o secret juntos.</li><li>Heaven e hell são a mesma função: alterne. Quem fica parado em heaven morre para a smoke e a flash.</li><li>Retake do A vem de heaven e hut com flash. Do B, vem pelo drop de vents ou por doors/window, com flash da rampa.</li><li><b>Dois no A:</b> um em heaven/site, um em hut/squeaky.</li><li><b>Um no outside ou garage</b> (AWP em garage/CT red é o padrão).</li><li><b>Um flex entre B e secret.</b></li><li>O time segura pontos de informação (squeaky, ramp, lobby, janela do garage) e gasta granada para manter o TR fora do lobby e fora do pátio.</li></ul></div>
 <div class="group group--tr"><h3>De TR</h3><ul class="rows"><li>Alterne interior e outside entre os rounds. Se você repetir, o CT empilha e você não passa.</li><li>Travessia do pátio é em grupo, com uma parede dupla de smoke em garage e no corredor do CT red.</li><li>Execução de A é smoke em main e heaven, molotov no hut, flash no lobby, e entrar por squeaky e hut ao mesmo tempo.</li><li><b>Controle de outside:</b> parede dupla de smoke em garage e no corredor do CT red, travessia em grupo até secret e garage, flashes nos ângulos do lado do silo. Abre as entradas de secret e garage.</li><li><b>Execução padrão de A:</b> smoke em main e heaven, molotov no hut, flash no lobby, entrada por squeaky e hut juntos. Plant atrás do tetris; segure o retake das caixas do site e de squeaky.</li><li><b>Outside → split de secret:</b> fechar garage e CT red com smoke, atravessar para secret, apertar o B por secret e ramp ao mesmo tempo.</li><li><b>Ordem de limpeza do A:</b> hut → sandbags → tetris → heaven → rafters → mustang.</li></ul></div></div>
-<div class="group"><h3>Granadas desta área</h3><ul class="nades"><li class="nade" data-lado="TR" data-tipo="Smoke" data-area="a" data-busca="parede do outside sozinho nartouthere mostra o lineup no video smoke tr">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
-<h4>Parede do outside sozinho</h4>
-<p class="where">De: NartOutHere mostra o lineup no vídeo</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="120" data-src="smokes">Ver em <time>2:00</time></button></p>
-</li>
-<li class="nade" data-lado="TR" data-tipo="Smoke" data-area="a" data-busca="parede do outside facil nartouthere mostra o lineup no video smoke tr">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
-<h4>Parede do outside facil</h4>
-<p class="where">De: NartOutHere mostra o lineup no vídeo</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="133" data-src="smokes">Ver em <time>2:13</time></button></p>
-</li>
-<li class="nade" data-lado="TR" data-tipo="Smoke" data-area="a" data-busca="parede do outside nartouthere mostra o lineup no video smoke tr">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
-<h4>Parede do outside</h4>
-<p class="where">De: NartOutHere mostra o lineup no vídeo</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="151" data-src="smokes">Ver em <time>2:31</time></button></p>
-</li>
-<li class="nade" data-lado="TR" data-tipo="Smoke" data-area="a" data-busca="smokes do outside nartouthere mostra o lineup no video smoke tr">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
-<h4>Smokes do outside</h4>
-<p class="where">De: NartOutHere mostra o lineup no vídeo</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="192" data-src="smokes">Ver em <time>3:12</time></button></p>
-</li>
-<li class="nade" data-lado="TR" data-tipo="HE" data-area="a" data-busca="granadas do outside nartouthere mostra o lineup no video he tr">
-<p class="nade__tag"><span class="chip chip--he">HE</span><span class="chip chip--lado">TR</span></p>
-<h4>Granadas do outside</h4>
-<p class="where">De: NartOutHere mostra o lineup no vídeo</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="250" data-src="smokes">Ver em <time>4:10</time></button></p>
-</li></ul></div>
-  </div>
-</section>
+<button type="button" class="area__nades" data-area="a">Ver as 5 granadas: Bomb A</button>
+</div>
 
-
-<section id="b" class="sec sec--area">
-  <div class="container">
-    <div class="sec__head">
-      <p class="eyebrow">Nuke</p>
-      <h2>Bomb B</h2>
-    </div>
+<div class="area" id="b" role="tabpanel" aria-labelledby="seg-b">
+<h2>Bomb B</h2>
 <div class="group-set"><h3 class="group-set__t">Como se fala</h3><div class="group"><h3>Ramp</h3><table class="tbl">
 <thead><tr>
 <th scope="col">Como se fala</th>
@@ -242,154 +213,13 @@
 <p class="warn">Possíveis duplicatas de nome: Observation (oficial) x Window (comunidade); Locker Room x Lockers; Roof x T Roof.</p></div></div>
 <div class="sides"><div class="group group--ct"><h3>De CT</h3><ul class="rows"><li>Se ouvir os vents, não mande todo mundo: pode ser fake de A.</li><li><b>Um na ramp.</b></li></ul></div>
 <div class="group group--tr"><h3>De TR</h3><ul class="rows"><li>O drop de vents só funciona com barulho por cima. Faça o fake de A valer.</li><li>No pós-plant do B, alguém olha a escada do secret. Sempre.</li><li><b>Fake de A → drop de vents:</b> gasta toda a granada no A, dois corpos fazendo barulho no hut, o resto cai pelos vents no B.</li><li><b>Tomada de ramp → B:</b> limpar a rampa com flash de control, molotov no headshot, bater no B com smoke nas doors, pós-plant em dark e no fundo da rampa.</li><li><b>Pós-plant do B:</b> dark, atrás do big box, fundo da rampa: e um olho na escada do secret.</li></ul></div></div>
-<div class="group"><h3>Granadas desta área</h3><ul class="nades"><li class="nade" data-lado="TR" data-tipo="HE" data-area="b" data-busca="granadas da ramp nartouthere mostra o lineup no video he tr">
-<p class="nade__tag"><span class="chip chip--he">HE</span><span class="chip chip--lado">TR</span></p>
-<h4>Granadas da ramp</h4>
-<p class="where">De: NartOutHere mostra o lineup no vídeo</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="698" data-src="smokes">Ver em <time>11:38</time></button></p>
-</li></ul></div>
-  </div>
-</section>
+<button type="button" class="area__nades" data-area="b">Ver a granada: Bomb B</button>
+</div>
 
-
-<section id="meio" class="sec sec--area">
-  <div class="container">
-    <div class="sec__head">
-      <p class="eyebrow">Nuke</p>
-      <h2>Meio e rotas</h2>
-    </div>
-<div class="group"><h3>Granadas desta área</h3><ul class="nades"><li class="nade" data-lado="TR" data-tipo="HE" data-area="meio" data-busca="granadas do yard nartouthere mostra o lineup no video he tr">
-<p class="nade__tag"><span class="chip chip--he">HE</span><span class="chip chip--lado">TR</span></p>
-<h4>Granadas do yard</h4>
-<p class="where">De: NartOutHere mostra o lineup no vídeo</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="40" data-src="smokes">Ver em <time>0:40</time></button></p>
-</li>
-<li class="nade" data-lado="TR" data-tipo="Smoke" data-area="meio" data-busca="parede de smokes da faze nartouthere mostra o lineup no video smoke tr">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
-<h4>Parede de smokes da FaZe</h4>
-<p class="where">De: NartOutHere mostra o lineup no vídeo</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="101" data-src="smokes">Ver em <time>1:41</time></button></p>
-</li>
-<li class="nade" data-lado="TR" data-tipo="Smoke" data-area="meio" data-busca="parede secreta nartouthere mostra o lineup no video smoke tr">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
-<h4>Parede secreta</h4>
-<p class="where">De: NartOutHere mostra o lineup no vídeo</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="170" data-src="smokes">Ver em <time>2:50</time></button></p>
-</li>
-<li class="nade" data-lado="TR" data-tipo="Smoke" data-area="meio" data-busca="parede padrao nartouthere mostra o lineup no video smoke tr">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
-<h4>Parede padrao</h4>
-<p class="where">De: NartOutHere mostra o lineup no vídeo</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="181" data-src="smokes">Ver em <time>3:01</time></button></p>
-</li>
-<li class="nade" data-lado="TR" data-tipo="Smoke" data-area="meio" data-busca="top main nartouthere mostra o lineup no video smoke tr">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
-<h4>Top main</h4>
-<p class="where">De: NartOutHere mostra o lineup no vídeo</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="198" data-src="smokes">Ver em <time>3:18</time></button></p>
-</li>
-<li class="nade" data-lado="TR" data-tipo="Smoke" data-area="meio" data-busca="main nartouthere mostra o lineup no video smoke tr">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
-<h4>Main</h4>
-<p class="where">De: NartOutHere mostra o lineup no vídeo</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="212" data-src="smokes">Ver em <time>3:32</time></button></p>
-</li>
-<li class="nade" data-lado="TR" data-tipo="Smoke" data-area="meio" data-busca="mini nartouthere mostra o lineup no video smoke tr">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
-<h4>Mini</h4>
-<p class="where">De: NartOutHere mostra o lineup no vídeo</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="222" data-src="smokes">Ver em <time>3:42</time></button></p>
-</li>
-<li class="nade" data-lado="TR" data-tipo="Smoke" data-area="meio" data-busca="locker nartouthere mostra o lineup no video smoke tr">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
-<h4>Locker</h4>
-<p class="where">De: NartOutHere mostra o lineup no vídeo</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="231" data-src="smokes">Ver em <time>3:51</time></button></p>
-</li>
-<li class="nade" data-lado="TR" data-tipo="Smoke" data-area="meio" data-busca="window nartouthere mostra o lineup no video smoke tr">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
-<h4>Window</h4>
-<p class="where">De: NartOutHere mostra o lineup no vídeo</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="239" data-src="smokes">Ver em <time>3:59</time></button></p>
-</li>
-<li class="nade" data-lado="TR" data-tipo="HE" data-area="meio" data-busca="granadas do andar de cima nartouthere mostra o lineup no video he tr">
-<p class="nade__tag"><span class="chip chip--he">HE</span><span class="chip chip--lado">TR</span></p>
-<h4>Granadas do andar de cima</h4>
-<p class="where">De: NartOutHere mostra o lineup no vídeo</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="379" data-src="smokes">Ver em <time>6:19</time></button></p>
-</li>
-<li class="nade" data-lado="TR" data-tipo="Smoke" data-area="meio" data-busca="lurk da porta nartouthere mostra o lineup no video smoke tr">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
-<h4>Lurk da porta</h4>
-<p class="where">De: NartOutHere mostra o lineup no vídeo</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="384" data-src="smokes">Ver em <time>6:24</time></button></p>
-</li>
-<li class="nade" data-lado="TR" data-tipo="Molotov" data-area="meio" data-busca="molotov rapido no top hut nartouthere mostra o lineup no video molotov tr">
-<p class="nade__tag"><span class="chip chip--molotov">Molotov</span><span class="chip chip--lado">TR</span></p>
-<h4>Molotov rapido no top hut</h4>
-<p class="where">De: NartOutHere mostra o lineup no vídeo</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="414" data-src="smokes">Ver em <time>6:54</time></button></p>
-</li>
-<li class="nade" data-lado="TR" data-tipo="Molotov" data-area="meio" data-busca="molotov no top hut nartouthere mostra o lineup no video molotov tr">
-<p class="nade__tag"><span class="chip chip--molotov">Molotov</span><span class="chip chip--lado">TR</span></p>
-<h4>Molotov no top hut</h4>
-<p class="where">De: NartOutHere mostra o lineup no vídeo</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="428" data-src="smokes">Ver em <time>7:08</time></button></p>
-</li>
-<li class="nade" data-lado="TR" data-tipo="Molotov" data-area="meio" data-busca="como molotar o top hut nartouthere mostra o lineup no video molotov tr">
-<p class="nade__tag"><span class="chip chip--molotov">Molotov</span><span class="chip chip--lado">TR</span></p>
-<h4>Como molotar o top hut</h4>
-<p class="where">De: NartOutHere mostra o lineup no vídeo</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="443" data-src="smokes">Ver em <time>7:23</time></button></p>
-</li>
-<li class="nade" data-lado="TR" data-tipo="HE" data-area="meio" data-busca="granadas de execucao no andar de cima nartouthere mostra o lineup no video he tr">
-<p class="nade__tag"><span class="chip chip--he">HE</span><span class="chip chip--lado">TR</span></p>
-<h4>Granadas de execucao no andar de cima</h4>
-<p class="where">De: NartOutHere mostra o lineup no vídeo</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="467" data-src="smokes">Ver em <time>7:47</time></button></p>
-</li>
-<li class="nade" data-lado="TR" data-tipo="HE" data-area="meio" data-busca="granadas da nuke nartouthere mostra o lineup no video he tr">
-<p class="nade__tag"><span class="chip chip--he">HE</span><span class="chip chip--lado">TR</span></p>
-<h4>Granadas da Nuke</h4>
-<p class="where">De: NartOutHere mostra o lineup no vídeo</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="655" data-src="smokes">Ver em <time>10:55</time></button></p>
-</li>
-<li class="nade" data-lado="TR" data-tipo="HE" data-area="meio" data-busca="granadas do andar de baixo nartouthere mostra o lineup no video he tr">
-<p class="nade__tag"><span class="chip chip--he">HE</span><span class="chip chip--lado">TR</span></p>
-<h4>Granadas do andar de baixo</h4>
-<p class="where">De: NartOutHere mostra o lineup no vídeo</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="751" data-src="smokes">Ver em <time>12:31</time></button></p>
-</li>
-<li class="nade" data-lado="TR" data-tipo="HE" data-area="meio" data-busca="granadas de ct nartouthere mostra o lineup no video he tr">
-<p class="nade__tag"><span class="chip chip--he">HE</span><span class="chip chip--lado">TR</span></p>
-<h4>Granadas de CT</h4>
-<p class="where">De: NartOutHere mostra o lineup no vídeo</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="781" data-src="smokes">Ver em <time>13:01</time></button></p>
-</li></ul></div>
-  </div>
-</section>
-
-
-<section id="geral" class="sec sec--well">
-  <div class="container">
-    <div class="sec__head"><h2>O que vale para o mapa inteiro</h2></div>
-<div class="sides"><div class="group group--ct"><h3>De CT</h3><ul class="rows"><li>Você não precisa matar: precisa que o TR gaste tempo e granada. A Nuke é o mapa onde ficar vivo vale mais.</li><li>Molotov no hut mata o rush antes de ele existir. Tenha uma.</li></ul></div>
-<div class="group group--tr"><h3>De TR</h3><ul class="rows"><li>Na rampa, o headshot é molotov obrigatória.</li></ul></div></div>
-<div class="group"><h3>Callouts: Interior do lado TR</h3><table class="tbl">
-<thead><tr>
-<th scope="col">Como se fala</th>
-<th scope="col">O que é</th>
-</tr></thead><tbody>
-<tr><td>Base do TR (T Spawn)</td><td>Spawn TR no canto do pátio, com saída para o lobby ou em volta para o outside</td></tr>
-<tr><td>Saguão (Lobby)</td><td>Primeira sala interior vinda do TR spawn. Liga squeaky, radio e o caminho da rampa</td></tr>
-<tr><td>Squeaky</td><td>Sala com a porta que rangue, abrindo para o A. O som entrega a entrada</td></tr>
-<tr><td>Radio</td><td>Sala entre lobby e trophy, com máquinas de venda</td></tr>
-<tr><td>Máquina (Vending)</td><td>As máquinas de venda da sala radio. Referência no caminho da rampa</td></tr>
-<tr><td>Trophy</td><td>Sala dos troféus, entre radio e control</td></tr>
-<tr><td>Telhado (T Roof / Roof)</td><td>Teto acima do lobby, alcançado por escada perto do TR spawn</td></tr>
-<tr><td>Silo</td><td>O silo alto do lado TR do pátio, escalável do T roof</td></tr>
-</tbody></table></div>
-<div class="group"><h3>Notas</h3><ul class="rows"><li>Contagem de callouts: csdb 48 (27 oficiais + 21 da comunidade), totalcsgo 41.</li><li>Nenhuma mudança de geometria da Nuke em 2025-2026 foi confirmada nas fontes lidas.</li><li>O radar da Nuke tem dois níveis; o guia precisa de um alternador entre andar de cima e de baixo.</li><li>As calls estão em português, do jeito que se fala em pug e campeonato brasileiro. O nome em inglês vem entre parênteses, porque é o que você vê em guia, demo e transmissão. Alguns ficaram em inglês de propósito, como banana, pit, xbox e catwalk: ninguém traduz esses. Nome de lugar varia de grupo para grupo; combine com o seu time antes da partida.</li></ul></div>
+<div class="area" id="meio" role="tabpanel" aria-labelledby="seg-meio">
+<h2>Meio e rotas</h2>
+<button type="button" class="area__nades" data-area="meio">Ver as 18 granadas: Meio e rotas</button>
+</div>
   </div>
 </section>
 
@@ -398,11 +228,17 @@
   <div class="container">
     <div class="sec__head">
       <h2>Todas as granadas</h2>
-      <p class="lead">As 24 granadas do vídeo de smokes, cada uma no seu segundo. A mira e o arremesso estão no vídeo: clique no horário. As de barra grossa são as essenciais.</p>
+      <p class="lead">As 24 granadas do vídeo de smokes, cada uma no seu segundo. A mira e o arremesso estão no vídeo: clique no horário. As essenciais vêm marcadas.</p>
     </div>
     <div class="filtros" role="group" aria-label="Filtrar granadas">
       <label class="busca"><span>Buscar</span>
         <input type="search" id="f-busca" placeholder="janela, cave, banana…" autocomplete="off"></label>
+      <div class="pills" data-filtro="area">
+        <button type="button" data-v="" aria-pressed="true">Todas</button>
+        <button type="button" data-v="a" aria-pressed="false">A</button>
+        <button type="button" data-v="b" aria-pressed="false">B</button>
+        <button type="button" data-v="meio" aria-pressed="false">Meio</button>
+      </div>
       <div class="pills" data-filtro="lado">
         <button type="button" data-v="" aria-pressed="true">TR e CT</button>
         <button type="button" data-v="TR" aria-pressed="false">TR</button>
@@ -437,7 +273,7 @@
 </li>
 <li class="nade" data-lado="TR" data-tipo="Smoke" data-area="a" data-busca="parede do outside facil nartouthere mostra o lineup no video smoke tr">
 <p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
-<h4>Parede do outside facil</h4>
+<h4>Parede do outside fácil</h4>
 <p class="where">De: NartOutHere mostra o lineup no vídeo</p>
 <p class="nade__ver"><button type="button" class="seek" data-seg="133" data-src="smokes">Ver em <time>2:13</time></button></p>
 </li>
@@ -515,7 +351,7 @@
 </li>
 <li class="nade" data-lado="TR" data-tipo="Molotov" data-area="meio" data-busca="molotov rapido no top hut nartouthere mostra o lineup no video molotov tr">
 <p class="nade__tag"><span class="chip chip--molotov">Molotov</span><span class="chip chip--lado">TR</span></p>
-<h4>Molotov rapido no top hut</h4>
+<h4>Molotov rápido no top hut</h4>
 <p class="where">De: NartOutHere mostra o lineup no vídeo</p>
 <p class="nade__ver"><button type="button" class="seek" data-seg="414" data-src="smokes">Ver em <time>6:54</time></button></p>
 </li>
@@ -533,7 +369,7 @@
 </li>
 <li class="nade" data-lado="TR" data-tipo="HE" data-area="meio" data-busca="granadas de execucao no andar de cima nartouthere mostra o lineup no video he tr">
 <p class="nade__tag"><span class="chip chip--he">HE</span><span class="chip chip--lado">TR</span></p>
-<h4>Granadas de execucao no andar de cima</h4>
+<h4>Granadas de execução no andar de cima</h4>
 <p class="where">De: NartOutHere mostra o lineup no vídeo</p>
 <p class="nade__ver"><button type="button" class="seek" data-seg="467" data-src="smokes">Ver em <time>7:47</time></button></p>
 </li>
@@ -562,6 +398,30 @@
 <p class="nade__ver"><button type="button" class="seek" data-seg="781" data-src="smokes">Ver em <time>13:01</time></button></p>
 </li></ul>
     <p class="vazio" id="vazio" hidden>Nenhuma granada com esses filtros.</p>
+  </div>
+</section>
+
+
+<section id="geral" class="sec sec--well">
+  <div class="container">
+    <div class="sec__head"><h2>O que vale para o mapa inteiro</h2></div>
+<div class="sides"><div class="group group--ct"><h3>De CT</h3><ul class="rows"><li>Você não precisa matar: precisa que o TR gaste tempo e granada. A Nuke é o mapa onde ficar vivo vale mais.</li><li>Molotov no hut mata o rush antes de ele existir. Tenha uma.</li></ul></div>
+<div class="group group--tr"><h3>De TR</h3><ul class="rows"><li>Na rampa, a molotov no headshot é obrigatória.</li></ul></div></div>
+<div class="group"><h3>Callouts: Interior do lado TR</h3><table class="tbl">
+<thead><tr>
+<th scope="col">Como se fala</th>
+<th scope="col">O que é</th>
+</tr></thead><tbody>
+<tr><td>Base do TR (T Spawn)</td><td>Spawn TR no canto do pátio, com saída para o lobby ou em volta para o outside</td></tr>
+<tr><td>Saguão (Lobby)</td><td>Primeira sala interior vinda do TR spawn. Liga squeaky, radio e o caminho da rampa</td></tr>
+<tr><td>Squeaky</td><td>Sala com a porta que rangue, abrindo para o A. O som entrega a entrada</td></tr>
+<tr><td>Radio</td><td>Sala entre lobby e trophy, com máquinas de venda</td></tr>
+<tr><td>Máquina (Vending)</td><td>As máquinas de venda da sala radio. Referência no caminho da rampa</td></tr>
+<tr><td>Trophy</td><td>Sala dos troféus, entre radio e control</td></tr>
+<tr><td>Telhado (T Roof / Roof)</td><td>Teto acima do lobby, alcançado por escada perto do TR spawn</td></tr>
+<tr><td>Silo</td><td>O silo alto do lado TR do pátio, escalável do T roof</td></tr>
+</tbody></table></div>
+<div class="group"><h3>Notas</h3><ul class="rows"><li>Contagem de callouts: csdb 48 (27 oficiais + 21 da comunidade), totalcsgo 41.</li><li>Nenhuma mudança de geometria da Nuke em 2025-2026 foi confirmada nas fontes lidas.</li><li>O radar da Nuke tem dois níveis; o guia precisa de um alternador entre andar de cima e de baixo.</li><li>As calls estão em português, do jeito que se fala em pug e campeonato brasileiro. O nome em inglês vem entre parênteses, porque é o que você vê em guia, demo e transmissão. Alguns ficaram em inglês de propósito, como banana, pit, xbox e catwalk: ninguém traduz esses. Nome de lugar varia de grupo para grupo; combine com o seu time antes da partida.</li></ul></div>
   </div>
 </section>
 

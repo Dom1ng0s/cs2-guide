@@ -10,9 +10,11 @@ Cada página se divide pelas áreas do mapa, e não por tipo de conteúdo:
 
 1. **Herói** — radar oficial com alfinetes clicáveis para bomb A, bomb B e meio. A Nuke troca de andar.
 2. **O vídeo** — um player só, com dois vídeos: o guia do mapa e o das smokes. Todo horário da página (capítulo, tática ou granada) abre nesse player, no segundo certo, sem sair do site.
-3. **Bomb A**, **Bomb B**, **Meio e rotas** — para cada área: os capítulos do vídeo que falam dela, os callouts, o que fazer de CT, o que fazer de TR, e as granadas daquela área.
-4. **O que vale para o mapa inteiro** — timings, setup de CT, o que não é de um site só.
-5. **Todas as granadas** — grade filtrável por lado, tipo e busca. Cada cartão abre o vídeo no segundo da granada.
+3. **Bomb A**, **Bomb B**, **Meio e rotas** — uma seção só, com um controle segmentado. Para cada área: os capítulos do vídeo que falam dela, os callouts, o que fazer de CT e o que fazer de TR.
+4. **Todas as granadas** — lista única, filtrável por área, lado, tipo e busca. Acompanha a área escolhida acima.
+5. **O que vale para o mapa inteiro** — timings, setup de CT, o que não é de um site só.
+
+Com o vídeo aberto e fora da tela, o player vira um miniplayer no canto.
 
 ## Os vídeos
 

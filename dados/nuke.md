@@ -92,7 +92,7 @@ A Nuke é vertical. O A fica em cima, o B fica embaixo, e os dois estão dentro 
 - Travessia do pátio é em grupo, com uma parede dupla de smoke em garage e no corredor do CT red.
 - Execução de A é smoke em main e heaven, molotov no hut, flash no lobby, e entrar por squeaky e hut ao mesmo tempo.
 - O drop de vents só funciona com barulho por cima. Faça o fake de A valer.
-- Na rampa, o headshot é molotov obrigatória.
+- Na rampa, a molotov no headshot é obrigatória.
 - No pós-plant do B, alguém olha a escada do secret. Sempre.
 
 ## Setup CT padrão (2–1–2 "com torção")

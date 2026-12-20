@@ -46,8 +46,8 @@
   --shade: color-mix(in srgb, var(--m-dust2) 22%, transparent);
 
   /* o azulejo: duas famílias de linha cruzadas desenham o octógono */
-  --tile-line: color-mix(in srgb, var(--m-mirage) 26%, transparent);
-  --tile-line-2: color-mix(in srgb, var(--m-inferno) 18%, transparent);
+  --tile-line: color-mix(in srgb, var(--m-mirage) 9%, transparent);
+  --tile-line-2: color-mix(in srgb, var(--m-inferno) 6%, transparent);
   --well-wash: color-mix(in srgb, var(--courtyard) 84%, transparent);
 
   /* a costura do meio, entre CT e TR */

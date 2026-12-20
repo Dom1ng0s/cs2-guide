@@ -5,9 +5,6 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cache: guia de CS2</title>
 <meta name="description" content="Três pistas paralelas e um meio que liga todas.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@500;600&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/site.css">
 <link rel="stylesheet" href="css/mapas/cache.css">
 </head>
@@ -40,7 +37,7 @@
       <h1>Cache</h1>
       <p class="lead">Três pistas paralelas e um meio que liga todas.</p>
       <p>Do meio, o TR chega no A pela <b>highway</b>, no B pelos <b>vents</b> e no lado CT pelo <b>connector (Z)</b>. Perder o meio não custa um site: custa os dois. Por isso a primeira prioridade de todo round, dos dois lados, é o meio.</p>
-      <p class="mhero__meta">Três pistas paralelas (A, meio, B) com o meio como entroncamento. Um nível só, visual mais limpo e neutro que o original (o tom esverdeado saiu).</p>
+<p class="mhero__meta">Três pistas paralelas (A, meio, B) com o meio como entroncamento. Um nível só, visual mais limpo e neutro que o original (o tom esverdeado saiu).</p>
     </div>
 <figure class="mhero__radar"><div class="radar"><img src="dados/mapas/de_cache_radar_psd.png" width="1024" height="1024" alt="Radar oficial" fetchpriority="high"><a class="pin pin--a" href="#a" style="left:32.5%;top:26.0%"><span>A</span></a>
 <a class="pin pin--b" href="#b" style="left:34.5%;top:79.0%"><span>B</span></a>
@@ -50,13 +47,14 @@
 
 <nav class="jump" id="jump" aria-label="Seções desta página">
   <div class="container">
+    <a class="jump__mapa" href="#main">Cache</a>
     <ul>
 <li><a href="#video">O vídeo</a></li>
 <li><a href="#a">Bomb A</a></li>
 <li><a href="#b">Bomb B</a></li>
 <li><a href="#meio">Meio e rotas</a></li>
-<li><a href="#geral">Mapa inteiro</a></li>
 <li><a href="#granadas">Granadas</a></li>
+<li><a href="#geral">Mapa inteiro</a></li>
     </ul>
   </div>
 </nav>
@@ -67,10 +65,12 @@
     <div class="sec__head">
       <h2>O vídeo</h2>
       <p class="lead">Dois vídeos ficam neste player: o guia do mapa e o das smokes.
-      Todo horário desta página — capítulo, tática ou granada — abre aqui, no segundo certo.</p>
+      Todo horário desta página (capítulo, tática ou granada) abre no segundo certo, sem tirar você do lugar.</p>
     </div>
     <div class="teatro">
       <div class="teatro__palco">
+        <div class="frame-slot" id="slot">
+        <div class="dock" id="dock">
         <div class="frame" id="palco"
              data-guia="LnJGzAojC7U" data-smokes="eI6EnqTgi0E"
              data-guia-titulo="Como vencer partidas na Cache de verdade: guia do mapa" data-smokes-titulo="CS2 Cache Smokes You Need to Know in 2026">
@@ -79,6 +79,12 @@
             <span>Abrir o guia do mapa</span>
           </button>
           <p class="frame__nota">O player carrega do YouTube só quando você pede.</p>
+        </div>
+        <div class="dock__bar" id="dock-bar" hidden>
+          <button type="button" data-dock="voltar">Ir para o vídeo</button>
+          <button type="button" data-dock="fechar">Fechar</button>
+        </div>
+        </div>
         </div>
         <p class="teatro__creditos" id="creditos">
           Guia: <a href="https://www.youtube.com/watch?v=LnJGzAojC7U">Como vencer partidas na Cache de verdade: guia do mapa</a>, de Tigerr.
@@ -108,8 +114,8 @@
 <li><button type="button" class="seek" data-seg="83" data-src="smokes"><time>1:23</time><span>Boost</span></button></li>
 <li><button type="button" class="seek" data-seg="93" data-src="smokes"><time>1:33</time><span>Boost (variante)</span></button></li>
 <li><button type="button" class="seek" data-seg="102" data-src="smokes"><time>1:42</time><span>Parede de smokes do A</span></button></li>
-<li><button type="button" class="seek" data-seg="117" data-src="smokes"><time>1:57</time><span>Cross do A rapida</span></button></li>
-<li><button type="button" class="seek" data-seg="124" data-src="smokes"><time>2:04</time><span>Fundo do site rapida</span></button></li>
+<li><button type="button" class="seek" data-seg="117" data-src="smokes"><time>1:57</time><span>Cross do A rápida</span></button></li>
+<li><button type="button" class="seek" data-seg="124" data-src="smokes"><time>2:04</time><span>Fundo do site rápida</span></button></li>
 <li><button type="button" class="seek" data-seg="141" data-src="smokes"><time>2:21</time><span>Parede fundo do A da FaZe</span></button></li>
 <li><button type="button" class="seek" data-seg="157" data-src="smokes"><time>2:37</time><span>Highway</span></button></li>
 <li><button type="button" class="seek" data-seg="167" data-src="smokes"><time>2:47</time><span>Highway (variante)</span></button></li>
@@ -133,12 +139,12 @@
 </section>
 
 
-<section id="a" class="sec sec--area">
+<section id="areas" class="sec sec--area">
   <div class="container">
-    <div class="sec__head">
-      <p class="eyebrow">Cache</p>
-      <h2>Bomb A</h2>
-    </div>
+    <div class="seg" role="tablist" aria-label="Área do mapa" hidden><button type="button" role="tab" id="seg-a" aria-controls="a" aria-selected="false">Bomb A</button><button type="button" role="tab" id="seg-b" aria-controls="b" aria-selected="false">Bomb B</button><button type="button" role="tab" id="seg-meio" aria-controls="meio" aria-selected="false">Meio e rotas</button></div>
+
+<div class="area" id="a" role="tabpanel" aria-labelledby="seg-a">
+<h2>Bomb A</h2>
 <div class="group-set"><h3 class="group-set__t">Como se fala</h3><div class="group"><h3>A site</h3><table class="tbl">
 <thead><tr>
 <th scope="col">Como se fala</th>
@@ -170,94 +176,11 @@
 </tbody></table></div></div>
 <div class="sides"><div class="group group--ct"><h3>De CT</h3><ul class="rows"><li>Molotov na saída do squeaky e smoke funda no main compram tempo no A sem ninguém morrer.</li><li>Sem smoke no heaven, ninguém sobe pelo B main. Ele é o seu seguro: não o entregue.</li><li>A flash de cima do heaven é o abridor padrão do retake de B.</li><li><b>Dois no A:</b> um do lado squeaky/quad, um do lado truck/highway, de longe.</li></ul></div>
 <div class="group group--tr"><h3>De TR</h3><ul class="rows"><li>Execução de A: smoke em highway e truck (as duas rotações), molotov no quad, flash por cima do main.</li><li>Execução de B: smoke em heaven é obrigatória; smoke no lado CT (hell e tree room) corta a rotação.</li><li>Depois do plant no A, espalhe-se entre quad, shroud e main: uma flash não pode limpar todo mundo.</li><li><b>Execução no A:</b> 1. Três no A main e um no squeaky. Um no meio olhando a highway. 2. Smoke na <b>highway</b> (corta a rotação do meio) e no <b>truck</b> (corta a rotação do spawn). 3. Molotov no <b>quad</b> para tirar o âncora. Flash por cima do main, cegando forklift e o fundo do site. 4. Main e squeaky entram juntos. Limpar forklift, depois corner (NBK) desde o squeaky. 5. Plant default; hold de quad, shroud e main.</li><li><i>Tempos aproximados sugeridos pela fonte:</i> reunir em 0:30-0:40, smokes em 0:45, molotov +1s, entrada +2s.</li></ul></div></div>
-<div class="group"><h3>Granadas desta área</h3><ul class="nades"><li class="nade" data-lado="TR" data-tipo="Smoke" data-area="a" data-busca="z de fora do a main nartouthere mostra o lineup no video smoke tr">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
-<h4>Z de fora do A main</h4>
-<p class="where">De: NartOutHere mostra o lineup no vídeo</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="22" data-src="smokes">Ver em <time>0:22</time></button></p>
-</li>
-<li class="nade" data-lado="TR" data-tipo="Smoke" data-area="a" data-busca="parede de smokes do a nartouthere mostra o lineup no video smoke tr">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
-<h4>Parede de smokes do A</h4>
-<p class="where">De: NartOutHere mostra o lineup no vídeo</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="102" data-src="smokes">Ver em <time>1:42</time></button></p>
-</li>
-<li class="nade" data-lado="TR" data-tipo="Smoke" data-area="a" data-busca="cross do a rapida nartouthere mostra o lineup no video smoke tr">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
-<h4>Cross do A rapida</h4>
-<p class="where">De: NartOutHere mostra o lineup no vídeo</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="117" data-src="smokes">Ver em <time>1:57</time></button></p>
-</li>
-<li class="nade" data-lado="TR" data-tipo="Smoke" data-area="a" data-busca="parede fundo do a da faze nartouthere mostra o lineup no video smoke tr">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
-<h4>Parede fundo do A da FaZe</h4>
-<p class="where">De: NartOutHere mostra o lineup no vídeo</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="141" data-src="smokes">Ver em <time>2:21</time></button></p>
-</li>
-<li class="nade" data-lado="TR" data-tipo="Smoke" data-area="a" data-busca="highway nartouthere mostra o lineup no video smoke tr">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
-<h4>Highway</h4>
-<p class="where">De: NartOutHere mostra o lineup no vídeo</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="157" data-src="smokes">Ver em <time>2:37</time></button></p>
-</li>
-<li class="nade" data-lado="TR" data-tipo="Smoke" data-area="a" data-busca="highway (variante) nartouthere mostra o lineup no video smoke tr">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
-<h4>Highway (variante)</h4>
-<p class="where">De: NartOutHere mostra o lineup no vídeo</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="167" data-src="smokes">Ver em <time>2:47</time></button></p>
-</li>
-<li class="nade" data-lado="TR" data-tipo="Smoke" data-area="a" data-busca="tree a partir do a main nartouthere mostra o lineup no video smoke tr">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
-<h4>Tree a partir do A main</h4>
-<p class="where">De: NartOutHere mostra o lineup no vídeo</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="257" data-src="smokes">Ver em <time>4:17</time></button></p>
-</li>
-<li class="nade" data-lado="TR" data-tipo="Smoke" data-area="a" data-busca="heaven nartouthere mostra o lineup no video smoke tr">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
-<h4>Heaven</h4>
-<p class="where">De: NartOutHere mostra o lineup no vídeo</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="267" data-src="smokes">Ver em <time>4:27</time></button></p>
-</li>
-<li class="nade" data-lado="TR" data-tipo="Smoke" data-area="a" data-busca="garage nartouthere mostra o lineup no video smoke tr">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
-<h4>Garage</h4>
-<p class="where">De: NartOutHere mostra o lineup no vídeo</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="276" data-src="smokes">Ver em <time>4:36</time></button></p>
-</li>
-<li class="nade" data-lado="TR" data-tipo="Smoke" data-area="a" data-busca="garage instantanea nartouthere mostra o lineup no video smoke tr">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
-<h4>Garage instantanea</h4>
-<p class="where">De: NartOutHere mostra o lineup no vídeo</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="283" data-src="smokes">Ver em <time>4:43</time></button></p>
-</li>
-<li class="nade" data-lado="TR" data-tipo="Smoke" data-area="a" data-busca="a main nartouthere mostra o lineup no video smoke tr">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
-<h4>A main</h4>
-<p class="where">De: NartOutHere mostra o lineup no vídeo</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="295" data-src="smokes">Ver em <time>4:55</time></button></p>
-</li>
-<li class="nade" data-lado="TR" data-tipo="Smoke" data-area="a" data-busca="a main fundo nartouthere mostra o lineup no video smoke tr">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
-<h4>A main fundo</h4>
-<p class="where">De: NartOutHere mostra o lineup no vídeo</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="308" data-src="smokes">Ver em <time>5:08</time></button></p>
-</li>
-<li class="nade" data-lado="TR" data-tipo="Smoke" data-area="a" data-busca="smokes de split do a nartouthere mostra o lineup no video smoke tr">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
-<h4>Smokes de split do A</h4>
-<p class="where">De: NartOutHere mostra o lineup no vídeo</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="356" data-src="smokes">Ver em <time>5:56</time></button></p>
-</li></ul></div>
-  </div>
-</section>
+<button type="button" class="area__nades" data-area="a">Ver as 13 granadas: Bomb A</button>
+</div>
 
-
-<section id="b" class="sec sec--area">
-  <div class="container">
-    <div class="sec__head">
-      <p class="eyebrow">Cache</p>
-      <h2>Bomb B</h2>
-    </div>
+<div class="area" id="b" role="tabpanel" aria-labelledby="seg-b">
+<h2>Bomb B</h2>
 <div class="group-set"><h3 class="group-set__t">Como se fala</h3><div class="group"><h3>B site</h3><table class="tbl">
 <thead><tr>
 <th scope="col">Como se fala</th>
@@ -292,40 +215,11 @@
 </tbody></table></div></div>
 <div class="sides"><div class="group group--ct"><h3>De CT</h3><ul class="rows"><li>Granada nos B halls atrasa rush. Você não precisa ver o TR para atrasá-lo.</li><li><b>Dois no B:</b> um no site (new boxes) e um do lado checkers/vents. O heaven é o apoio e o abridor do retake.</li></ul></div>
 <div class="group group--tr"><h3>De TR</h3><ul class="rows"><li>A batida no B é mais lenta que a do A por causa da subida para o site. Conte com isso no relógio.</li><li><b>Execução no B:</b> <b>Squeeze B main + vents:</b> três no B main atrás das smokes de heaven e do lado CT, enquanto dois descem pelos vents para checkers e pinçam o âncora dos dois lados.</li><li><b>Rush rápido:</b> direto pelos B halls com onda de flash na entrada e smoke no heaven, antes de checkers e heaven estarem montados.</li><li><b>Versão padrão:</b> smoke no heaven, smoke no lado CT (hell e tree room), granada pela janela do sun room no site enquanto o grosso espera nos B halls, e a onda pelos vents em checkers quando o B main se compromete.</li></ul></div></div>
-<div class="group"><h3>Granadas desta área</h3><ul class="nades"><li class="nade" data-lado="TR" data-tipo="Smoke" data-area="b" data-busca="lurk do b main nartouthere mostra o lineup no video smoke tr">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
-<h4>Lurk do B main</h4>
-<p class="where">De: NartOutHere mostra o lineup no vídeo</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="198" data-src="smokes">Ver em <time>3:18</time></button></p>
-</li>
-<li class="nade" data-lado="TR" data-tipo="Smoke" data-area="b" data-busca="lurk do b main (variante) nartouthere mostra o lineup no video smoke tr">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
-<h4>Lurk do B main (variante)</h4>
-<p class="where">De: NartOutHere mostra o lineup no vídeo</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="211" data-src="smokes">Ver em <time>3:31</time></button></p>
-</li>
-<li class="nade" data-lado="TR" data-tipo="Smoke" data-area="b" data-busca="b main nartouthere mostra o lineup no video smoke tr">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
-<h4>B main</h4>
-<p class="where">De: NartOutHere mostra o lineup no vídeo</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="323" data-src="smokes">Ver em <time>5:23</time></button></p>
-</li>
-<li class="nade" data-lado="TR" data-tipo="HE" data-area="b" data-busca="granadas do b nartouthere mostra o lineup no video he tr">
-<p class="nade__tag"><span class="chip chip--he">HE</span><span class="chip chip--lado">TR</span></p>
-<h4>Granadas do B</h4>
-<p class="where">De: NartOutHere mostra o lineup no vídeo</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="346" data-src="smokes">Ver em <time>5:46</time></button></p>
-</li></ul></div>
-  </div>
-</section>
+<button type="button" class="area__nades" data-area="b">Ver as 4 granadas: Bomb B</button>
+</div>
 
-
-<section id="meio" class="sec sec--area">
-  <div class="container">
-    <div class="sec__head">
-      <p class="eyebrow">Cache</p>
-      <h2>Meio e rotas</h2>
-    </div>
+<div class="area" id="meio" role="tabpanel" aria-labelledby="seg-meio">
+<h2>Meio e rotas</h2>
 <div class="verno"><p>Ver no vídeo</p><ul><li><button type="button" class="seek" data-seg="29" data-src="guia"><time>0:29</time> Meio: lado TR</button></li><li><button type="button" class="seek" data-seg="289" data-src="guia"><time>4:49</time> Meio: lado CT</button></li></ul></div>
 <div class="group-set"><h3 class="group-set__t">Como se fala</h3><div class="group"><h3>Meio</h3><table class="tbl">
 <thead><tr>
@@ -345,118 +239,8 @@
 </tbody></table></div></div>
 <div class="sides"><div class="group group--ct"><h3>De CT</h3><ul class="rows"><li>O meio é a primeira prioridade. Segure white box ou sandbags com a AWP e chame os vents.</li><li><b>Um no meio:</b> white box ou sandbags, normalmente com AWP, chamando os vents.</li><li><b>AWP no meio (A2 / meio 1+1 / B1):</b> a AWP dá o primeiro tiro no meio; o rifle do meio e o jogador do B seguram o B juntos.</li><li><b>A agressivo (A3 / meio 1 / B1):</b> push com flash no A main por informação e recuo. Só contra default lento.</li></ul></div>
 <div class="group group--tr"><h3>De TR</h3><ul class="rows"><li>Ganhar o meio abre highway (A), vents (B) e picks do boost. Perder o meio fecha os três.</li><li>Para atravessar o meio: smoke em white box e connector.</li><li><b>Controle de meio:</b> Smoke em white box e connector para atravessar. Use garage e red para olhar o meio. Um jogador no boost ou no mid roof dá informação. Fake na pista de fora e bata por highway ou vents.</li></ul></div></div>
-<div class="group"><h3>Granadas desta área</h3><ul class="nades"><li class="nade" data-lado="TR" data-tipo="Smoke" data-area="meio" data-busca="connector nartouthere mostra o lineup no video smoke tr">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
-<h4>Connector</h4>
-<p class="where">De: NartOutHere mostra o lineup no vídeo</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="0" data-src="smokes">Ver em <time>0:00</time></button></p>
-</li>
-<li class="nade" data-lado="TR" data-tipo="Smoke" data-area="meio" data-busca="connector a partir do spawn tr nartouthere mostra o lineup no video smoke tr">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
-<h4>Connector a partir do spawn TR</h4>
-<p class="where">De: NartOutHere mostra o lineup no vídeo</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="10" data-src="smokes">Ver em <time>0:10</time></button></p>
-</li>
-<li class="nade" data-lado="TR" data-tipo="Smoke" data-area="meio" data-busca="lurk do meio nartouthere mostra o lineup no video smoke tr">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
-<h4>Lurk do meio</h4>
-<p class="where">De: NartOutHere mostra o lineup no vídeo</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="35" data-src="smokes">Ver em <time>0:35</time></button></p>
-</li>
-<li class="nade" data-lado="TR" data-tipo="Smoke" data-area="meio" data-busca="parede de smokes do meio nartouthere mostra o lineup no video smoke tr">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
-<h4>Parede de smokes do meio</h4>
-<p class="where">De: NartOutHere mostra o lineup no vídeo</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="53" data-src="smokes">Ver em <time>0:53</time></button></p>
-</li>
-<li class="nade" data-lado="TR" data-tipo="Smoke" data-area="meio" data-busca="boost instantanea nartouthere mostra o lineup no video smoke tr">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
-<h4>Boost instantanea</h4>
-<p class="where">De: NartOutHere mostra o lineup no vídeo</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="70" data-src="smokes">Ver em <time>1:10</time></button></p>
-</li>
-<li class="nade" data-lado="TR" data-tipo="Smoke" data-area="meio" data-busca="boost nartouthere mostra o lineup no video smoke tr">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
-<h4>Boost</h4>
-<p class="where">De: NartOutHere mostra o lineup no vídeo</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="83" data-src="smokes">Ver em <time>1:23</time></button></p>
-</li>
-<li class="nade" data-lado="TR" data-tipo="Smoke" data-area="meio" data-busca="boost (variante) nartouthere mostra o lineup no video smoke tr">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
-<h4>Boost (variante)</h4>
-<p class="where">De: NartOutHere mostra o lineup no vídeo</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="93" data-src="smokes">Ver em <time>1:33</time></button></p>
-</li>
-<li class="nade" data-lado="TR" data-tipo="Smoke" data-area="meio" data-busca="fundo do site rapida nartouthere mostra o lineup no video smoke tr">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
-<h4>Fundo do site rapida</h4>
-<p class="where">De: NartOutHere mostra o lineup no vídeo</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="124" data-src="smokes">Ver em <time>2:04</time></button></p>
-</li>
-<li class="nade" data-lado="TR" data-tipo="Smoke" data-area="meio" data-busca="tree nartouthere mostra o lineup no video smoke tr">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
-<h4>Tree</h4>
-<p class="where">De: NartOutHere mostra o lineup no vídeo</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="227" data-src="smokes">Ver em <time>3:47</time></button></p>
-</li>
-<li class="nade" data-lado="TR" data-tipo="Smoke" data-area="meio" data-busca="tree (variante) nartouthere mostra o lineup no video smoke tr">
-<p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
-<h4>Tree (variante)</h4>
-<p class="where">De: NartOutHere mostra o lineup no vídeo</p>
-<p class="nade__ver"><button type="button" class="seek" data-seg="244" data-src="smokes">Ver em <time>4:04</time></button></p>
-</li></ul></div>
-  </div>
-</section>
-
-
-<section id="geral" class="sec sec--well">
-  <div class="container">
-    <div class="sec__head"><h2>O que vale para o mapa inteiro</h2></div>
-<div class="sides"><div class="group group--ct"><h3>De CT</h3><ul class="rows"><li>Rotações do CT são curtas. Ouviu batida cedo? Dá para empilhar.</li><li>Variações:</li></ul></div>
-<div class="group group--tr"><h3>De TR</h3><ul class="rows"><li><b>Defaults:</b> Dois para garage/mid, um para o A main pela parte externa do squeaky, dois para os B halls.</li><li><b>Garage take → mid split:</b> smoke na white box e flash do garage para tomar o meio, depois split para A (highway/connector) ou B (vents) conforme o CT reagir.</li><li>Cuidado com a chamada: “três no garage” e “três no outside A” são coisas diferentes. Garage leva ao meio; outside A só leva ao A.</li></ul></div></div>
-<div class="group"><h3>Callouts: Lado CT</h3><table class="tbl">
-<thead><tr>
-<th scope="col">Como se fala</th>
-<th scope="col">O que é</th>
-</tr></thead><tbody>
-<tr><td>Base do CT (CT Spawn)</td><td>Spawn CT, atrás dos CT halls e do connector</td></tr>
-<tr><td>Corredores do CT (CT Halls)</td><td>O grande conector entre truck e hell. A “rodovia” do CT</td></tr>
-<tr><td>Connector / “Z”</td><td>Sala ligando meio, CT halls e spawn. O hub central de rotação</td></tr>
-<tr><td>Corredor do CT (CT Lane)</td><td>Pista do CT spawn em direção ao connector e à metade B</td></tr>
-<tr><td>Corredor do fundo (Back Hall)</td><td>Corredor atrás do lado CT, fora da vista dos dois sites</td></tr>
-<tr><td>Ponto de ônibus (Bus Stop)</td><td>Ponto de ônibus na rua fora do CT spawn. Referência de rotação</td></tr>
-<tr><td>Inferno (Hell)</td><td>Área no nível do chão abaixo do heaven. A metade de baixo da pinça de retake no B</td></tr>
-<tr><td>Sala da árvore (Tree Room / Tree)</td><td>Sala com a árvore grande no fundo do hell. Ponto de partida do retake</td></tr>
-<tr><td>Madeira (Wood)</td><td>Caixas de madeira no hell perto do heaven</td></tr>
-</tbody></table></div>
-<div class="group"><h3>Callouts: Lado TR</h3><table class="tbl">
-<thead><tr>
-<th scope="col">Como se fala</th>
-<th scope="col">O que é</th>
-</tr></thead><tbody>
-<tr><td>Base do TR (T Spawn)</td><td>Spawn TR, com rotas para A long, garage/mid e B halls</td></tr>
-<tr><td>Pátio do TR (T Yard)</td><td>O pátio saindo do spawn onde as rotas A e B se separam</td></tr>
-<tr><td>Caminhão do TR (T Truck)</td><td>Caminhão entre o T spawn e o A long. Referência e boost</td></tr>
-<tr><td>Fora do A (Outside A)</td><td>Chão aberto do TR fora do A, entre o T truck e a aproximação do A main</td></tr>
-<tr><td>Garagem</td><td>Prédio grande entre o T spawn e o meio. A chave do TR para o meio</td></tr>
-<tr><td>Vermelho (Red / T Red)</td><td>Contêiner vermelho dentro do garage, escalável para ângulos no meio</td></tr>
-<tr><td>Caixas do TR (T Boxes)</td><td>Grupo de caixas entre o T spawn e os B halls (uma fonte diz que não há caixas de verdade ali)</td></tr>
-</tbody></table></div>
-<div class="group"><h3>Mudanças do remake (2026)</h3><table class="tbl">
-<thead><tr>
-<th scope="col">Data</th>
-<th scope="col">O que mudou</th>
-</tr></thead><tbody>
-<tr><td>28/04/2026</td><td>“Return of Cache” adicionada ao CS2 (competitivo, casual, DM, retakes)</td></tr>
-<tr><td>~29/04/2026</td><td>Partes da parede do meio do lado TR viraram janelas de vidro (wallbang mais eficaz); cano bloqueia o self-boost do lado esquerdo do B; self-boost para o shroud por cima da placa do squeaky removido; lâmpada ao lado do heaven no B removida; sem wallbang entre squeaky e quad pelo vidro (a AWP ainda passa pelo concreto abaixo)</td></tr>
-<tr><td>29/04/2026</td><td>E-box do A e porta do checkers retrabalhados (fonte única)</td></tr>
-<tr><td>14-15/05/2026</td><td>Buracos tapados, tipos de superfície corrigidos, grades em algumas janelas para bloquear tiro, ajustes de clipping</td></tr>
-<tr><td>08/07/2026</td><td>Entrou na Active Duty (Premier Season 5), substituindo a Overpass. Mesma data: a Valve redesenhou alcance e dano da explosão da C4 em todos os mapas: posições de pós-plant que eram seguras na Cache antiga podem não ser mais</td></tr>
-<tr><td>08/2026</td><td>Boost no outside A removido</td></tr>
-<tr><td>09/09/2026</td><td>Wallbang no B corrigido e um spawn de CT faltante adicionado (fonte única)</td></tr>
-<tr><td>22/09/2026</td><td>Correções de vãos e clipping em volta das portas azuis do meio</td></tr>
-</tbody></table></div>
-<div class="group"><h3>Notas</h3><ul class="rows"><li>Contagem de callouts: csdb 67 (43 oficiais + 24 da comunidade); skinsmonkey cobre 50.</li><li>As divergências apontadas nos avisos acima são reais e numerosas. Como o mapa é novo, as fontes ainda não convergiram. <b>Recomendação: conferir os callouts marcados dentro do jogo antes de publicar.</b></li><li>Criadores: FMPONE e Volcano (uma fonte acrescenta penE). A Valve comprou os direitos em março de 2026.</li><li>As calls estão em português, do jeito que se fala em pug e campeonato brasileiro. O nome em inglês vem entre parênteses, porque é o que você vê em guia, demo e transmissão. Alguns ficaram em inglês de propósito, como banana, pit, xbox e catwalk: ninguém traduz esses. Nome de lugar varia de grupo para grupo; combine com o seu time antes da partida.</li></ul></div>
+<button type="button" class="area__nades" data-area="meio">Ver as 10 granadas: Meio e rotas</button>
+</div>
   </div>
 </section>
 
@@ -465,11 +249,17 @@
   <div class="container">
     <div class="sec__head">
       <h2>Todas as granadas</h2>
-      <p class="lead">As 27 granadas do vídeo de smokes, cada uma no seu segundo. A mira e o arremesso estão no vídeo: clique no horário. As de barra grossa são as essenciais.</p>
+      <p class="lead">As 27 granadas do vídeo de smokes, cada uma no seu segundo. A mira e o arremesso estão no vídeo: clique no horário. As essenciais vêm marcadas.</p>
     </div>
     <div class="filtros" role="group" aria-label="Filtrar granadas">
       <label class="busca"><span>Buscar</span>
         <input type="search" id="f-busca" placeholder="janela, cave, banana…" autocomplete="off"></label>
+      <div class="pills" data-filtro="area">
+        <button type="button" data-v="" aria-pressed="true">Todas</button>
+        <button type="button" data-v="a" aria-pressed="false">A</button>
+        <button type="button" data-v="b" aria-pressed="false">B</button>
+        <button type="button" data-v="meio" aria-pressed="false">Meio</button>
+      </div>
       <div class="pills" data-filtro="lado">
         <button type="button" data-v="" aria-pressed="true">TR e CT</button>
         <button type="button" data-v="TR" aria-pressed="false">TR</button>
@@ -540,13 +330,13 @@
 </li>
 <li class="nade" data-lado="TR" data-tipo="Smoke" data-area="a" data-busca="cross do a rapida nartouthere mostra o lineup no video smoke tr">
 <p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
-<h4>Cross do A rapida</h4>
+<h4>Cross do A rápida</h4>
 <p class="where">De: NartOutHere mostra o lineup no vídeo</p>
 <p class="nade__ver"><button type="button" class="seek" data-seg="117" data-src="smokes">Ver em <time>1:57</time></button></p>
 </li>
 <li class="nade" data-lado="TR" data-tipo="Smoke" data-area="meio" data-busca="fundo do site rapida nartouthere mostra o lineup no video smoke tr">
 <p class="nade__tag"><span class="chip chip--smoke">Smoke</span><span class="chip chip--lado">TR</span></p>
-<h4>Fundo do site rapida</h4>
+<h4>Fundo do site rápida</h4>
 <p class="where">De: NartOutHere mostra o lineup no vídeo</p>
 <p class="nade__ver"><button type="button" class="seek" data-seg="124" data-src="smokes">Ver em <time>2:04</time></button></p>
 </li>
@@ -647,6 +437,58 @@
 <p class="nade__ver"><button type="button" class="seek" data-seg="356" data-src="smokes">Ver em <time>5:56</time></button></p>
 </li></ul>
     <p class="vazio" id="vazio" hidden>Nenhuma granada com esses filtros.</p>
+  </div>
+</section>
+
+
+<section id="geral" class="sec sec--well">
+  <div class="container">
+    <div class="sec__head"><h2>O que vale para o mapa inteiro</h2></div>
+<div class="sides"><div class="group group--ct"><h3>De CT</h3><ul class="rows"><li>Rotações do CT são curtas. Ouviu batida cedo? Dá para empilhar.</li></ul></div>
+<div class="group group--tr"><h3>De TR</h3><ul class="rows"><li><b>Defaults:</b> Dois para garage/mid, um para o A main pela parte externa do squeaky, dois para os B halls.</li><li><b>Garage take → mid split:</b> smoke na white box e flash do garage para tomar o meio, depois split para A (highway/connector) ou B (vents) conforme o CT reagir.</li><li>Cuidado com a chamada: “três no garage” e “três no outside A” são coisas diferentes. Garage leva ao meio; outside A só leva ao A.</li></ul></div></div>
+<div class="group"><h3>Callouts: Lado CT</h3><table class="tbl">
+<thead><tr>
+<th scope="col">Como se fala</th>
+<th scope="col">O que é</th>
+</tr></thead><tbody>
+<tr><td>Base do CT (CT Spawn)</td><td>Spawn CT, atrás dos CT halls e do connector</td></tr>
+<tr><td>Corredores do CT (CT Halls)</td><td>O grande conector entre truck e hell. A “rodovia” do CT</td></tr>
+<tr><td>Connector / “Z”</td><td>Sala ligando meio, CT halls e spawn. O hub central de rotação</td></tr>
+<tr><td>Corredor do CT (CT Lane)</td><td>Pista do CT spawn em direção ao connector e à metade B</td></tr>
+<tr><td>Corredor do fundo (Back Hall)</td><td>Corredor atrás do lado CT, fora da vista dos dois sites</td></tr>
+<tr><td>Ponto de ônibus (Bus Stop)</td><td>Ponto de ônibus na rua fora do CT spawn. Referência de rotação</td></tr>
+<tr><td>Inferno (Hell)</td><td>Área no nível do chão abaixo do heaven. A metade de baixo da pinça de retake no B</td></tr>
+<tr><td>Sala da árvore (Tree Room / Tree)</td><td>Sala com a árvore grande no fundo do hell. Ponto de partida do retake</td></tr>
+<tr><td>Madeira (Wood)</td><td>Caixas de madeira no hell perto do heaven</td></tr>
+</tbody></table></div>
+<div class="group"><h3>Callouts: Lado TR</h3><table class="tbl">
+<thead><tr>
+<th scope="col">Como se fala</th>
+<th scope="col">O que é</th>
+</tr></thead><tbody>
+<tr><td>Base do TR (T Spawn)</td><td>Spawn TR, com rotas para A long, garage/mid e B halls</td></tr>
+<tr><td>Pátio do TR (T Yard)</td><td>O pátio saindo do spawn onde as rotas A e B se separam</td></tr>
+<tr><td>Caminhão do TR (T Truck)</td><td>Caminhão entre o T spawn e o A long. Referência e boost</td></tr>
+<tr><td>Fora do A (Outside A)</td><td>Chão aberto do TR fora do A, entre o T truck e a aproximação do A main</td></tr>
+<tr><td>Garagem</td><td>Prédio grande entre o T spawn e o meio. A chave do TR para o meio</td></tr>
+<tr><td>Vermelho (Red / T Red)</td><td>Contêiner vermelho dentro do garage, escalável para ângulos no meio</td></tr>
+<tr><td>Caixas do TR (T Boxes)</td><td>Grupo de caixas entre o T spawn e os B halls (uma fonte diz que não há caixas de verdade ali)</td></tr>
+</tbody></table></div>
+<div class="group"><h3>Mudanças do remake (2026)</h3><table class="tbl">
+<thead><tr>
+<th scope="col">Data</th>
+<th scope="col">O que mudou</th>
+</tr></thead><tbody>
+<tr><td>28/04/2026</td><td>“Return of Cache” adicionada ao CS2 (competitivo, casual, DM, retakes)</td></tr>
+<tr><td>~29/04/2026</td><td>Partes da parede do meio do lado TR viraram janelas de vidro (wallbang mais eficaz); cano bloqueia o self-boost do lado esquerdo do B; self-boost para o shroud por cima da placa do squeaky removido; lâmpada ao lado do heaven no B removida; sem wallbang entre squeaky e quad pelo vidro (a AWP ainda passa pelo concreto abaixo)</td></tr>
+<tr><td>29/04/2026</td><td>E-box do A e porta do checkers retrabalhados (fonte única)</td></tr>
+<tr><td>14-15/05/2026</td><td>Buracos tapados, tipos de superfície corrigidos, grades em algumas janelas para bloquear tiro, ajustes de clipping</td></tr>
+<tr><td>08/07/2026</td><td>Entrou na Active Duty (Premier Season 5), substituindo a Overpass. Mesma data: a Valve redesenhou alcance e dano da explosão da C4 em todos os mapas: posições de pós-plant que eram seguras na Cache antiga podem não ser mais</td></tr>
+<tr><td>08/2026</td><td>Boost no outside A removido</td></tr>
+<tr><td>09/09/2026</td><td>Wallbang no B corrigido e um spawn de CT faltante adicionado (fonte única)</td></tr>
+<tr><td>22/09/2026</td><td>Correções de vãos e clipping em volta das portas azuis do meio</td></tr>
+</tbody></table></div>
+<div class="group"><h3>Notas</h3><ul class="rows"><li>Contagem de callouts: csdb 67 (43 oficiais + 24 da comunidade); skinsmonkey cobre 50.</li><li>As divergências apontadas nos avisos acima são reais e numerosas. Como o mapa é novo, as fontes ainda não convergiram. <b>Recomendação: conferir os callouts marcados dentro do jogo antes de publicar.</b></li><li>Criadores: FMPONE e Volcano (uma fonte acrescenta penE). A Valve comprou os direitos em março de 2026.</li><li>As calls estão em português, do jeito que se fala em pug e campeonato brasileiro. O nome em inglês vem entre parênteses, porque é o que você vê em guia, demo e transmissão. Alguns ficaram em inglês de propósito, como banana, pit, xbox e catwalk: ninguém traduz esses. Nome de lugar varia de grupo para grupo; combine com o seu time antes da partida.</li></ul></div>
   </div>
 </section>
 

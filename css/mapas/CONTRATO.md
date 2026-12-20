@@ -54,7 +54,8 @@ as lavagens, tudo) vai dentro de `.m-<mapa>`.
 .pin               alfinete de bombsite         .pin--a  .pin--b  .pin--meio
 .andares           troca de andar (só Nuke)
 .sec               seção comum                  .sec__head  .sec h2  .sec h3
-.sec--area         seção de um bombsite         .eyebrow   o nome do mapa acima do h2
+.sec--area         os bombsites e o meio        .seg  .area  controle A / B / Meio e seus painéis
+.dock              o player (vira .dock--mini fora da tela)
 .sec--sheet        seção sobre a folha clara    .sec--well   seção sobre papel 2
 .sec--dark         a seção do vídeo, fundo escuro
 .teatro            player + índice              .frame  .frame__icon  .caps  .tabs
