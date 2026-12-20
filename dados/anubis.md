@@ -12,76 +12,76 @@ A Anubis tem mais caminhos do que mãos para segurá-los. O meio é dividido em 
 ## Callouts
 
 ### A site
-| Nome | O que é |
+| Como se fala | O que é |
 |---|---|
-| A Site | A praça do bomb A, em volta de um pilar central |
-| Fountain | Área elevada com fonte ao lado do pilar, em frente ao A main. Cobertura e pós-plant |
-| Heaven (A) | Plataforma elevada do CT olhando o A, vigiando quem entra pelo main |
-| Plateau | Área elevada ampla ao chegar pelo A connector, dá acesso ao heaven |
+| A (A Site) | A praça do bomb A, em volta de um pilar central |
+| Fonte (Fountain) | Área elevada com fonte ao lado do pilar, em frente ao A main. Cobertura e pós-plant |
+| Céu do A (Heaven) | Plataforma elevada do CT olhando o A, vigiando quem entra pelo main |
+| Platô (Plateau) | Área elevada ampla ao chegar pelo A connector, dá acesso ao heaven |
 | Headshot | Ângulo atrás de umas caixas no A, segurando quem sai do main em direção à água |
-| Back Site (A) | Fundo do A em direção ao lado CT, junto a uma porta gradeada |
-| Tunnel | Corredor interno do CT spawn até o A heaven |
-| Tunnel Stairs | Escada dentro do túnel do CT, subindo para o heaven |
+| Fundo do A (Back Site) | Fundo do A em direção ao lado CT, junto a uma porta gradeada |
+| Túnel (Tunnel) | Corredor interno do CT spawn até o A heaven |
+| Escada do túnel (Tunnel Stairs) | Escada dentro do túnel do CT, subindo para o heaven |
 
 ### A main e aproximação
-| Nome | O que é |
+| Como se fala | O que é |
 |---|---|
-| Main (A Main) | Entre o A e a água. A entrada mais usada do TR no A |
-| Boat | Área alagada ao lado do canal. Liga main, water e T upper |
+| Main do A | Entre o A e a água. A entrada mais usada do TR no A |
+| Barco (Boat) | Área alagada ao lado do canal. Liga main, water e T upper |
 | Drop | A queda do T upper para a região do boat/canal |
-| Wood | Canto de piso de madeira perto do boat, ao lado de uma porta fechada |
-| T Side Upper | Terreno elevado do TR na metade do A, acima do canal |
-| T Stairs | Escada do nível da rua do TR para o T side upper |
-| CT Side Upper | Terreno elevado saindo do CT spawn, acima do lower tunnel |
+| Madeira (Wood) | Canto de piso de madeira perto do boat, ao lado de uma porta fechada |
+| Cima do TR (T Side Upper) | Terreno elevado do TR na metade do A, acima do canal |
+| Escada do TR (T Stairs) | Escada do nível da rua do TR para o T side upper |
+| Cima do CT (CT Side Upper) | Terreno elevado saindo do CT spawn, acima do lower tunnel |
 
 ### Meio, água e canais
-| Nome | O que é |
+| Como se fala | O que é |
 |---|---|
-| Top Mid | Entrada do TR no meio, em direção à bridge e às double doors |
-| Bridge | Passarela elevada cruzando o meio, acima da água |
-| Double Doors / Mid Doors | As duas portas no centro do mapa, entre bridge e middle |
-| Middle | Área central grande do lado CT, atrás das double doors |
-| Water | Região baixa do canal central, por baixo da bridge |
+| Cima do meio (Top Mid) | Entrada do TR no meio, em direção à bridge e às double doors |
+| Ponte (Bridge) | Passarela elevada cruzando o meio, acima da água |
+| Portas do meio (Double Doors / Mid Doors) | As duas portas no centro do mapa, entre bridge e middle |
+| Meio (Middle) | Área central grande do lado CT, atrás das double doors |
+| Água (Water) | Região baixa do canal central, por baixo da bridge |
 | Canal | O sistema de vias de água que alimenta water, boat e as travessias do lado B |
-| Stairs | Escada da alley descendo para o nível da água. Rota mais rápida do TR spawn ao canal |
-| Upper | Área elevada do TR acima do drop, usada para controlar a entrada da água |
-| Arches | Dois arcos na região do canal levando ao lado A |
-| A Connector | Passarela estreita do middle para o A. A segunda entrada do site |
-| Walkway | Trecho elevado estreito na ponta do connector junto ao A |
-| Palace | Salão grande com estátua, ligando middle, lado TR e B |
+| Escada (Stairs) | Escada da alley descendo para o nível da água. Rota mais rápida do TR spawn ao canal |
+| Parte de cima (Upper) | Área elevada do TR acima do drop, usada para controlar a entrada da água |
+| Arcos (Arches) | Dois arcos na região do canal levando ao lado A |
+| Ligação do A (A Connector) | Passarela estreita do middle para o A. A segunda entrada do site |
+| Passarela (Walkway) | Trecho elevado estreito na ponta do connector junto ao A |
+| Palácio (Palace) | Salão grande com estátua, ligando middle, lado TR e B |
 
 ### B site
-| Nome | O que é |
+| Como se fala | O que é |
 |---|---|
-| B Site | Praça com pilares, entrada por B long/gate, palace e street |
-| Pillar | Pilar logo à direita entrando pelo long. Limpar antes de atravessar |
-| Back of B / Back Site | Fundo do B atrás dos pilares grandes |
-| Bricks | Pilha de tijolos na borda norte do B. Cobertura dura virada para o gate |
-| Corner | Triângulo à esquerda entrando pelo long/gate. Off-angle clássico de âncora |
-| Default (B) | Plant mais comum, do lado do gate, escondido de quem está na street |
+| B (B Site) | Praça com pilares, entrada por B long/gate, palace e street |
+| Pilar (Pillar) | Pilar logo à direita entrando pelo long. Limpar antes de atravessar |
+| Fundo do B (Back of B / Back Site) | Fundo do B atrás dos pilares grandes |
+| Tijolos (Bricks) | Pilha de tijolos na borda norte do B. Cobertura dura virada para o gate |
+| Esquina (Corner) | Triângulo à esquerda entrando pelo long/gate. Off-angle clássico de âncora |
+| Plant comum do B (Default) | Plant mais comum, do lado do gate, escondido de quem está na street |
 | Ninja | Canto escondido ao lado do back site. Confira antes de plantar |
 | E Box | Nicho interno perto do pillar ligando middle ao B |
-| Sniper / Snipers Nest | Janela elevada olhando a entrada do B e o gate. O ângulo mais forte do B |
+| Ninho (Sniper / Snipers Nest) | Janela elevada olhando a entrada do B e o gate. O ângulo mais forte do B |
 
 ### B main
-| Nome | O que é |
+| Como se fala | O que é |
 |---|---|
-| B Long / Outside Long | Rota a céu aberto das ruins até o B, terminando no gate |
-| Gate | O arco grande do B long para dentro do B |
-| Ivy | Nicho coberto de vegetação fora do gate. Cobertura para montar a batida |
-| Ruins | Ruínas entre o TR spawn e o B long, ligando a top mid e ao B |
-| Heaven (Ruins) | Ponto elevado nas ruins olhando o B long. Pick do TR antes da batida |
-| Street | Pista comprida abaixo do sniper, do CT spawn até o B |
-| Cave | Caverna do CT spawn para o lado B do mapa |
+| Longo do B (B Long / Outside Long) | Rota a céu aberto das ruins até o B, terminando no gate |
+| Portão (Gate) | O arco grande do B long para dentro do B |
+| Hera (Ivy) | Nicho coberto de vegetação fora do gate. Cobertura para montar a batida |
+| Ruínas (Ruins) | Ruínas entre o TR spawn e o B long, ligando a top mid e ao B |
+| Céu das ruínas (Heaven) | Ponto elevado nas ruins olhando o B long. Pick do TR antes da batida |
+| Rua (Street) | Pista comprida abaixo do sniper, do CT spawn até o B |
+| Caverna | Caverna do CT spawn para o lado B do mapa |
 
 ### Lados CT e TR
-| Nome | O que é |
+| Como se fala | O que é |
 |---|---|
-| CT Spawn | Spawn CT ao norte; A pelo tunnel, B por street/cave |
-| Beach | Faixa de areia atrás do CT spawn, com um barco encalhado. Raramente disputada |
-| Lower Tunnel | O mais baixo dos dois túneis do CT, rota de rotação |
-| T Spawn | Spawn TR ao sul, dividindo para A main, top mid e B long/ruins |
-| Alley | Pista saindo do TR spawn em direção ao meio e à metade B |
+| Base do CT (CT Spawn) | Spawn CT ao norte; A pelo tunnel, B por street/cave |
+| Praia (Beach) | Faixa de areia atrás do CT spawn, com um barco encalhado. Raramente disputada |
+| Túnel de baixo (Lower Tunnel) | O mais baixo dos dois túneis do CT, rota de rotação |
+| Base do TR (T Spawn) | Spawn TR ao sul, dividindo para A main, top mid e B long/ruins |
+| Beco (Alley) | Pista saindo do TR spawn em direção ao meio e à metade B |
 
 > ⚠️ **Heaven** tem dois lugares: a plataforma do A e o ponto elevado das ruins. **Double Doors** e **Mid Doors** provavelmente são o mesmo lugar com dois nomes.
 
@@ -138,3 +138,4 @@ A Anubis tem mais caminhos do que mãos para segurá-los. O meio é dividido em 
 - Contagem de callouts: csdb 54 (27 oficiais + 27 da comunidade), totalcsgo 40 linhas / 39 nomes.
 - Nenhum patch note específico da Anubis em 2025–2026 apareceu nas fontes lidas.
 - Divergências entre fontes em: Heaven, Double/Mid Doors, Back of B × Back Site, lado do plant default.
+- As calls estão em português, do jeito que se fala em pug e campeonato brasileiro. O nome em inglês vem entre parênteses, porque é o que você vê em guia, demo e transmissão. Alguns ficaram em inglês de propósito, como banana, pit, xbox e catwalk: ninguém traduz esses. Nome de lugar varia de grupo para grupo; combine com o seu time antes da partida.

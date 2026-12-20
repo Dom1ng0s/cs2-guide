@@ -11,69 +11,69 @@ A Dust II é o mapa mais honesto do pool: três pistas, poucas rotas escondidas,
 ## Callouts
 
 ### Lado A (long, short, site)
-| Nome | O que é |
+| Como se fala | O que é |
 |---|---|
-| A Site | A plataforma elevada do bomb A |
-| A Long | O corredor comprido das long doors até o A |
-| A Ramp | Rampa do A Cross para cima da plataforma |
-| Pit | Área rebaixada no fim do A Long, perto das portas. Hold de CT e pós-plant de TR |
-| Side Pit (Side) | Chão entre o pit e as long doors. Ângulo baixo subindo o long |
-| Pit Plat | Plataforma ao lado do pit, com ângulo elevado para o A |
-| A Cross | Chão aberto entre o A Long e o site. Exposto ao site, ao CT e ao short |
-| A Car | Carro no A Long perto do site. Cobre long e short, bom pós-plant |
-| Long Corner | Canto do prédio mais perto das long doors |
-| A Default | Borda da plataforma mais perto do A Long. Plant padrão |
+| A (A Site) | A plataforma elevada do bomb A |
+| Longo (A Long) | O corredor comprido das long doors até o A |
+| Rampa do A (A Ramp) | Rampa do A Cross para cima da plataforma |
+| Poço (Pit) | Área rebaixada no fim do A Long, perto das portas. Hold de CT e pós-plant de TR |
+| Lado do poço (Side Pit) | Chão entre o pit e as long doors. Ângulo baixo subindo o long |
+| Plataforma do poço (Pit Plat) | Plataforma ao lado do pit, com ângulo elevado para o A |
+| Travessia do A (A Cross) | Chão aberto entre o A Long e o site. Exposto ao site, ao CT e ao short |
+| Carro do A (A Car) | Carro no A Long perto do site. Cobre long e short, bom pós-plant |
+| Esquina do longo (Long Corner) | Canto do prédio mais perto das long doors |
+| Plant comum do A (A Default) | Borda da plataforma mais perto do A Long. Plant padrão |
 | Goose | Canto fechado atrás da plataforma, com o grafite do ganso |
-| Barrels | Barris atrás do A, ao lado do goose |
-| Elevator | Canto da plataforma mais perto do CT spawn. Off-angle e boost de retake |
+| Barris (Barrels) | Barris atrás do A, ao lado do goose |
+| Elevador (Elevator) | Canto da plataforma mais perto do CT spawn. Off-angle e boost de retake |
 | A Ninja | Buraco atrás das caixas do lado do short, para defuse ninja |
-| Short Boost | Caçambas fora do CT spawn, usadas para subir ao A Short |
-| Extended A / Under A | Extensão baixa do site em direção ao CT spawn, rota de reentrada |
-| Outside Long | Área aberta entre o TR spawn e as long doors |
-| Long Doors | As portas duplas. A primeira briga do long |
+| Boost do curto (Short Boost) | Caçambas fora do CT spawn, usadas para subir ao A Short |
+| Embaixo do A (Extended A / Under A) | Extensão baixa do site em direção ao CT spawn, rota de reentrada |
+| Fora do longo (Outside Long) | Área aberta entre o TR spawn e as long doors |
+| Portas do longo (Long Doors) | As portas duplas. A primeira briga do long |
 | Blue | Contêiner azul em frente às long doors. Cobertura e boost do TR |
 
 ### Meio
-| Nome | O que é |
+| Como se fala | O que é |
 |---|---|
-| Mid | O corredor central, do top of mid até a mid doors |
-| Top of Mid | Boca do meio do lado TR, perto das caixas do suicide |
-| Suicide | A descida do TR spawn para o meio, de frente para a mid doors |
-| Mid Doors | As portas no meio do corredor. O duelo de AWP do começo do round |
-| Close Mid Doors | Canto logo atrás da mid doors, lado CT. Apelidado "Hiko" |
-| Right Side Mid | Reentrância à direita do meio, olhando da mid doors para o TR |
-| Palm | A palmeira perto do topo do meio, junto ao catwalk. Referência |
+| Meio (Mid) | O corredor central, do top of mid até a mid doors |
+| Cima do meio (Top of Mid) | Boca do meio do lado TR, perto das caixas do suicide |
+| Suicídio (Suicide) | A descida do TR spawn para o meio, de frente para a mid doors |
+| Portas do meio (Mid Doors) | As portas no meio do corredor. O duelo de AWP do começo do round |
+| Perto das portas (Close Mid Doors) | Canto logo atrás da mid doors, lado CT. Apelidado "Hiko" |
+| Direita do meio (Right Side Mid) | Reentrância à direita do meio, olhando da mid doors para o TR |
+| Palmeira | A palmeira perto do topo do meio, junto ao catwalk. Referência |
 | Xbox | A caixa do meio, usada para subir ao catwalk e ao A Short |
-| Catwalk | Passarela do topo do meio até as short stairs |
-| A Short | A subida elevada do meio para o A |
-| Short Stairs | A escada no fim do A Short, sem cobertura |
-| CT Mid | Área entre mid doors, B doors e CT spawn |
+| Catwalk (curto) | Passarela do topo do meio até as short stairs |
+| Curto (A Short) | A subida elevada do meio para o A |
+| Escada do curto (Short Stairs) | A escada no fim do A Short, sem cobertura |
+| Meio do CT (CT Mid) | Área entre mid doors, B doors e CT spawn |
 
 ### Lado B (túneis, site)
-| Nome | O que é |
+| Como se fala | O que é |
 |---|---|
-| T Ramp | Rampa do TR spawn para o outside tunnels |
-| Outside Tunnels | Área aberta entre a T ramp e a entrada dos upper tunnels |
-| Upper Tunnels | Túnel principal do TR até o B, terminando no gargalo |
-| Lower Tunnels | Túnel inferior, liga a área dos túneis ao meio |
-| Tunnel Stairs | Escada que liga upper e lower tunnels |
-| T Plat | Plataforma elevada ao lado do TR spawn, olha os túneis |
-| B Site | O bomb B, fechado |
-| B Default | Plant padrão do B, perto das caixas da frente, abaixo da window |
-| Close | Canto imediato à esquerda saindo do túnel |
-| B Car | Carro do B, à direita de quem sai do túnel |
-| B Closet | Nicho ao lado do carro, na borda do site |
-| Fence | Trecho de cerca com esconderijo no fundo |
-| B Plat | Plataforma elevada perto da zona de plant, do lado oposto ao túnel |
-| Back Plat | Ponta mais funda da B Plat |
-| Big Box | Caixa grande do B, cobertura de retake e pós-plant |
-| Double Stack | Duas caixas empilhadas no meio do site |
-| B Back Site | Fundo do B atrás das caixas |
-| B Doors | Portas duplas do CT Mid para o B |
-| B Boxes | Caixas entre o CT Mid e as B doors |
-| B Window | Buraco na parede olhando o B. Posição de apoio e retake |
-| Scaffolding | Andaime do lado de fora do B, escalável |
-| CT Spawn | Spawn CT, atrás do A; rotação por CT Mid e A Ramp |
+| Rampa do TR (T Ramp) | Rampa do TR spawn para o outside tunnels |
+| Fora do túnel (Outside Tunnels) | Área aberta entre a T ramp e a entrada dos upper tunnels |
+| Túnel de cima (Upper Tunnels) | Túnel principal do TR até o B, terminando no gargalo |
+| Túnel de baixo (Lower Tunnels) | Túnel inferior, liga a área dos túneis ao meio |
+| Escada do túnel (Tunnel Stairs) | Escada que liga upper e lower tunnels |
+| Plataforma do TR (T Plat) | Plataforma elevada ao lado do TR spawn, olha os túneis |
+| B (B Site) | O bomb B, fechado |
+| Plant comum do B (B Default) | Plant padrão do B, perto das caixas da frente, abaixo da window |
+| Perto (Close) | Canto imediato à esquerda saindo do túnel |
+| Carro do B (B Car) | Carro do B, à direita de quem sai do túnel |
+| Armário (B Closet) | Nicho ao lado do carro, na borda do site |
+| Cerca (Fence) | Trecho de cerca com esconderijo no fundo |
+| Plataforma do B (B Plat) | Plataforma elevada perto da zona de plant, do lado oposto ao túnel |
+| Fundo da plataforma (Back Plat) | Ponta mais funda da B Plat |
+| Caixa grande (Big Box) | Caixa grande do B, cobertura de retake e pós-plant |
+| Caixa dupla (Double Stack) | Duas caixas empilhadas no meio do site |
+| Fundo do B (B Back Site) | Fundo do B atrás das caixas |
+| Portas do B (B Doors) | Portas duplas do CT Mid para o B |
+| Caixas do B (B Boxes) | Caixas entre o CT Mid e as B doors |
+| Janela do B (B Window) | Buraco na parede olhando o B. Posição de apoio e retake |
+| Andaime (Scaffolding) | Andaime do lado de fora do B, escalável |
+| Base do CT (CT Spawn) | Spawn CT, atrás do A; rotação por CT Mid e A Ramp |
 
 > ⚠️ Divergência nas fontes: **Xbox** (meio junto ao catwalk ou meio junto às portas), **B Window** (buraco visto do CT Mid ou buraco na parede do site), **Pit** e **Side Pit** (posições trocadas entre as duas fontes), **B Car / B Closet** (qual é qual).
 
@@ -138,3 +138,4 @@ A Dust II é o mapa mais honesto do pool: três pistas, poucas rotas escondidas,
 - Contagem de callouts: csdb 56, totalcsgo 51.
 - Equilíbrio: csdb diz levemente TR-sided; totalcsgo diz equilibrado.
 - Várias divergências de posição entre as duas fontes estão marcadas com ⚠️ acima — vale conferir no jogo antes de publicar.
+- As calls estão em português, do jeito que se fala em pug e campeonato brasileiro. O nome em inglês vem entre parênteses, porque é o que você vê em guia, demo e transmissão. Alguns ficaram em inglês de propósito, como banana, pit, xbox e catwalk: ninguém traduz esses. Nome de lugar varia de grupo para grupo; combine com o seu time antes da partida.

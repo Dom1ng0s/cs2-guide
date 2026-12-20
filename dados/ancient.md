@@ -11,66 +11,66 @@ A Ancient é compacta. O meio é pequeno e fica entre dois acessos aos bombs: o 
 ## Callouts
 
 ### Lado CT
-| Nome | O que é |
+| Como se fala | O que é |
 |---|---|
-| CT Spawn | Spawn CT ao norte; liga temple, CT lane, snipers nest e alley |
-| Alley | Corredor do CT spawn para os back halls (e para o B) |
-| Back Halls | Corredor entre alley e square, atrás do B |
-| Temple | Passagem do CT spawn para o A, com hold longo sobre o main |
-| CT Lane | Liga o CT spawn ao A. Uma das duas entradas rápidas do CT |
-| Snipers Nest | Portas duplas com visão total do meio |
-| Square | Estrutura grande entre back halls e B; dá duas rotas para dentro do B |
+| Base do CT (CT Spawn) | Spawn CT ao norte; liga temple, CT lane, snipers nest e alley |
+| Beco (Alley) | Corredor do CT spawn para os back halls (e para o B) |
+| Corredor do fundo (Back Halls) | Corredor entre alley e square, atrás do B |
+| Templo (Temple) | Passagem do CT spawn para o A, com hold longo sobre o main |
+| Corredor do CT (CT Lane) | Liga o CT spawn ao A. Uma das duas entradas rápidas do CT |
+| Ninho (Snipers Nest) | Portas duplas com visão total do meio |
+| Praça (Square) | Estrutura grande entre back halls e B; dá duas rotas para dentro do B |
 
 ### A site
-| Nome | O que é |
+| Como se fala | O que é |
 |---|---|
-| A Site | Região entre CT lane, short e big box |
-| Triple Box | Três caixas no fundo do A. Plant seguro, âncora e cobertura de retake |
-| Big Box | Caixa grande ao lado do A. Cobertura de entrada e proteção do plant |
-| Single | Caixa mais estreita, perto do plat |
-| Plat | Plataforma elevada no canto do A, olhando a zona de plant |
-| Donut | Sala circular ao lado do A ligando em direção ao CT. Limpar ou smokar sempre |
+| A (A Site) | Região entre CT lane, short e big box |
+| Caixa tripla (Triple Box) | Três caixas no fundo do A. Plant seguro, âncora e cobertura de retake |
+| Caixa grande (Big Box) | Caixa grande ao lado do A. Cobertura de entrada e proteção do plant |
+| Caixa única (Single) | Caixa mais estreita, perto do plat |
+| Plataforma | Plataforma elevada no canto do A, olhando a zona de plant |
+| Rosquinha (Donut) | Sala circular ao lado do A ligando em direção ao CT. Limpar ou smokar sempre |
 | Boost | Ponto elevado à direita do long ao entrar pelo main |
-| Short | Entrada do A vinda do meio, pelos tunnels |
+| Curto (Short) | Entrada do A vinda do meio, pelos tunnels |
 
 ### A main
-| Nome | O que é |
+| Como se fala | O que é |
 |---|---|
-| Main Hall / A Main | O corredor em arco dos A halls até o site. Entrada principal do TR |
-| Long | Trecho final do main, abrindo no A |
-| A Halls | Corredor entre stairs e A main. Área de montagem e lurk do TR |
-| Stairs | Degraus ligando split aos A halls |
-| Outside | Chão aberto do lado TR entre o spawn e os corredores do A |
+| Main do A (Main Hall / A Main) | O corredor em arco dos A halls até o site. Entrada principal do TR |
+| Longo | Trecho final do main, abrindo no A |
+| Corredores do A (A Halls) | Corredor entre stairs e A main. Área de montagem e lurk do TR |
+| Escada (Stairs) | Degraus ligando split aos A halls |
+| Fora (Outside) | Chão aberto do lado TR entre o spawn e os corredores do A |
 
 ### Meio
-| Nome | O que é |
+| Como se fala | O que é |
 |---|---|
-| Mid | A área central entre elbow, doors e snipers nest. Hub de rotação |
-| Top Mid | Escada e túnel ligando o meio às portas do snipers nest |
-| Pit | Reentrância grande em frente aos tunnels. Cobertura para brigas e lurk |
-| Tunnels | Passagem do meio para o short |
+| Meio (Mid) | A área central entre elbow, doors e snipers nest. Hub de rotação |
+| Cima do meio (Top Mid) | Escada e túnel ligando o meio às portas do snipers nest |
+| Poço (Pit) | Reentrância grande em frente aos tunnels. Cobertura para brigas e lurk |
+| Túnel (Tunnels) | Passagem do meio para o short |
 | Xbox | Par de caixas ao lado de heaven, no meio. Cobertura e boost |
-| Elbow | Corredor em cotovelo ligando split ao meio. A porta do TR para o mid |
-| Heaven | Ligação elevada entre T lower, lamp room e mid |
-| Lamp Room | Sala iluminada ligando heaven a dark |
-| Dark | Passagem escura entre lamp room e house |
-| House | Estrutura ligando lamp room/dark ao B. Entrada estreita e difícil |
-| Side Entrance | Entrada lateral do B vinda de house/dark |
+| Cotovelo (Elbow) | Corredor em cotovelo ligando split ao meio. A porta do TR para o mid |
+| Céu (Heaven) | Ligação elevada entre T lower, lamp room e mid |
+| Sala da lâmpada (Lamp Room) | Sala iluminada ligando heaven a dark |
+| Escuro (Dark) | Passagem escura entre lamp room e house |
+| Casa (House) | Estrutura ligando lamp room/dark ao B. Entrada estreita e difícil |
+| Entrada lateral (Side Entrance) | Entrada lateral do B vinda de house/dark |
 
 ### B site e lado TR
-| Nome | O que é |
+| Como se fala | O que é |
 |---|---|
-| B Site | Região entre ramp, house e square |
-| Pillar | Pilar de pedra e madeira no B. Cobertura central de âncora e pós-plant |
-| Ramp | Rampa do T lower até o B. Entrada principal / rota de rush |
-| T Lower | Região entre ramp e heaven, o ponto mais baixo entre os dois |
-| T Side Upper | Terreno elevado do lado TR entre heaven e a pista da ramp |
-| Doors | Portas duplas das ruins para o T lower |
-| Ruins | Estruturas quebradas entre water e doors. Rota rápida para a ramp |
-| T Spawn | Spawn TR ao sul; liga tunnel e split |
-| Split | Cruzamento ligando o TR spawn a elbow e stairs |
-| Tunnel | Passagem do TR spawn para o water (≠ "tunnels" do meio) |
-| Water | Trecho de riacho entre tunnel e ruins |
+| B (B Site) | Região entre ramp, house e square |
+| Pilar (Pillar) | Pilar de pedra e madeira no B. Cobertura central de âncora e pós-plant |
+| Rampa | Rampa do T lower até o B. Entrada principal / rota de rush |
+| Baixo do TR (T Lower) | Região entre ramp e heaven, o ponto mais baixo entre os dois |
+| Cima do TR (T Side Upper) | Terreno elevado do lado TR entre heaven e a pista da ramp |
+| Portas (Doors) | Portas duplas das ruins para o T lower |
+| Ruínas (Ruins) | Estruturas quebradas entre water e doors. Rota rápida para a ramp |
+| Base do TR (T Spawn) | Spawn TR ao sul; liga tunnel e split |
+| Bifurcação (Split) | Cruzamento ligando o TR spawn a elbow e stairs |
+| Túnel (Tunnel) | Passagem do TR spawn para o water (≠ "tunnels" do meio) |
+| Água (Water) | Trecho de riacho entre tunnel e ruins |
 
 > ⚠️ Cuidado com **Tunnel** (TR spawn → water) e **Tunnels** (meio → short): nomes parecidos, lugares opostos.
 
@@ -130,3 +130,4 @@ A Ancient é compacta. O meio é pequeno e fica entre dois acessos aos bombs: o 
 - **Donut** só aparece no csdb; o totalcsgo não lista. Conferir no jogo.
 - A posição exata de **Heaven** é descrita de formas diferentes pelas duas fontes.
 - Nenhuma mudança de geometria confirmada em 2025–2026 nas fontes lidas.
+- As calls estão em português, do jeito que se fala em pug e campeonato brasileiro. O nome em inglês vem entre parênteses, porque é o que você vê em guia, demo e transmissão. Alguns ficaram em inglês de propósito, como banana, pit, xbox e catwalk: ninguém traduz esses. Nome de lugar varia de grupo para grupo; combine com o seu time antes da partida.

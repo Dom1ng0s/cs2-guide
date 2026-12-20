@@ -11,70 +11,70 @@ A Inferno não tem meio aberto: tem duas artérias estreitas. **Banana** leva ao
 ## Callouts
 
 ### Lado A (site, apartamentos, pit, cemitério)
-| Nome | O que é |
+| Como se fala | O que é |
 |---|---|
-| A Site | A praça do bomb A, abaixo da varanda |
-| Pit | Fosso na borda do A, abaixo da varanda. Âncora clássico e pós-plant do TR |
+| A (A Site) | A praça do bomb A, abaixo da varanda |
+| Poço (Pit) | Fosso na borda do A, abaixo da varanda. Âncora clássico e pós-plant do TR |
 | Dosia | O canto mais fundo do pit, batizado por uma granada famosa |
-| Cemetery | Trecho murado no fundo do pit, de frente para a varanda |
-| Graveyard | Área cercada atrás do A, para o lado da biblioteca. Cobertura de retake |
-| Library (biblioteca) | Sala que olha o A Long e o site. Crossfire e ângulo de AWP |
-| Kitchen (cozinha) | Sala ao lado da biblioteca, mais perto do CT. Caminho de rotação |
-| Close Left | Primeira caixa à esquerda ao entrar pelo short/truck |
-| Back Site | Fundo do A, para o lado do graveyard |
-| Truck | O caminhão do A Short. Serve de boost para a varanda e de cobertura |
-| Patio | Trecho coberto do A Short que olha para o top mid |
-| A Short | Caminho do top mid, passando pelo truck, até o A |
-| A Long | Pista do meio, passando por arco e biblioteca, até o A |
-| Long Corner | Canto do A Long oposto à biblioteca. Quase sempre pede molotov |
-| Arch (arco) | Arco entre A Long e speedway/CT. Smoke obrigatória na execução de A |
-| CT Apps | Apartamentos do lado CT, acima do second mid: window, boiler, stairs |
-| Window | Janela do CT Apps que olha o second mid |
+| Cemitério (Cemetery) | Trecho murado no fundo do pit, de frente para a varanda |
+| Cemitério de fora (Graveyard) | Área cercada atrás do A, para o lado da biblioteca. Cobertura de retake |
+| Biblioteca (Library) | Sala que olha o A Long e o site. Crossfire e ângulo de AWP |
+| Cozinha (Kitchen) | Sala ao lado da biblioteca, mais perto do CT. Caminho de rotação |
+| Esquerda da entrada (Close Left) | Primeira caixa à esquerda ao entrar pelo short/truck |
+| Fundo do A (Back Site) | Fundo do A, para o lado do graveyard |
+| Caminhão (Truck) | O caminhão do A Short. Serve de boost para a varanda e de cobertura |
+| Pátio (Patio) | Trecho coberto do A Short que olha para o top mid |
+| Curto do A (A Short) | Caminho do top mid, passando pelo truck, até o A |
+| Longo do A (A Long) | Pista do meio, passando por arco e biblioteca, até o A |
+| Esquina do longo (Long Corner) | Canto do A Long oposto à biblioteca. Quase sempre pede molotov |
+| Arco (Arch) | Arco entre A Long e speedway/CT. Smoke obrigatória na execução de A |
+| Apê do CT (CT Apps) | Apartamentos do lado CT, acima do second mid: window, boiler, stairs |
+| Janela (Window) | Janela do CT Apps que olha o second mid |
 | Boiler | Porta do CT Apps para o top mid. Pivô da defesa do lado A |
-| Stairs | Escada do second mid para os apartamentos do CT |
-| Close Apps | Corredor no fim do CT Apps que sai na varanda, acima do pit |
-| Balcony (CT) | Varanda acima do pit. O TR cai dela para o A |
+| Escada (Stairs) | Escada do second mid para os apartamentos do CT |
+| Saída do apê (Close Apps) | Corredor no fim do CT Apps que sai na varanda, acima do pit |
+| Varanda do CT (Balcony) | Varanda acima do pit. O TR cai dela para o A |
 
 ### Banana e B
-| Nome | O que é |
+| Como se fala | O que é |
 |---|---|
 | Banana | A curva do lado TR até o B. A pista mais disputada do mapa |
-| Car | Carro queimado no topo da banana. Ponto de molotov dos dois lados |
-| Sandbags | Pilha de sacos no meio da banana. Hold de CT e esconderijo de TR |
-| Logs | Toras no pé da banana, lado TR |
-| 1st | Primeiro vão da fileira de caixas entrando pela banana |
-| 2nd | Segundo vão, ao lado do quad, virado para a fonte |
+| Carro | Carro queimado no topo da banana. Ponto de molotov dos dois lados |
+| Sacos de areia (Sandbags) | Pilha de sacos no meio da banana. Hold de CT e esconderijo de TR |
+| Toras (Logs) | Toras no pé da banana, lado TR |
+| Primeira (1st) | Primeiro vão da fileira de caixas entrando pela banana |
+| Segunda (2nd) | Segundo vão, ao lado do quad, virado para a fonte |
 | Quad | Pilha de caixas no fundo do B |
-| New Box | Caixa na frente do B. Plant padrão e cobertura de pós-plant |
-| Fountain | A fonte no meio do B, divide o site em duas metades |
-| Dark | Canto escuro no fundo-esquerda do B |
-| Coffins | Sarcófagos no fundo do B, para o lado CT |
-| Grill | Grade logo fora do B, do lado CT. Alvo comum de wallbang |
-| CT (B) | A abertura do CT spawn para dentro do B. O TR tem de smokar |
-| Tree | Canto escuro perto da árvore, o mais próximo do CT |
-| Construction | Prédio inacabado ao lado do B. Onde o CT se posiciona e monta retake |
-| Garden | Faixa verde entre construction e B |
+| Caixa nova (New Box) | Caixa na frente do B. Plant padrão e cobertura de pós-plant |
+| Fonte (Fountain) | A fonte no meio do B, divide o site em duas metades |
+| Escuro (Dark) | Canto escuro no fundo-esquerda do B |
+| Caixões (Coffins) | Sarcófagos no fundo do B, para o lado CT |
+| Grade (Grill) | Grade logo fora do B, do lado CT. Alvo comum de wallbang |
+| CT do B | A abertura do CT spawn para dentro do B. O TR tem de smokar |
+| Árvore (Tree) | Canto escuro perto da árvore, o mais próximo do CT |
+| Construção (Construction) | Prédio inacabado ao lado do B. Onde o CT se posiciona e monta retake |
+| Jardim (Garden) | Faixa verde entre construction e B |
 | Speedway | Passagem do arco em direção ao B/construction. Rota principal de rotação |
-| Well | Poço perto do CT spawn, no caminho do B |
-| Terrace | Terraço florido ao lado do CT spawn |
+| Poço do fundo (Well) | Poço perto do CT spawn, no caminho do B |
+| Terraço (Terrace) | Terraço florido ao lado do CT spawn |
 
 ### Meio, second mid e lado TR
-| Nome | O que é |
+| Como se fala | O que é |
 |---|---|
-| Mid | O meio, entre T ramp e boiler/top mid |
-| Top Mid | Ponta CT do corredor do meio, em direção ao arco |
-| Lower / Bottom Mid | Ponta TR do corredor, perto do underpass e da T ramp |
-| Bench | Banco na lateral do meio. Referência de lurk |
-| Underpass | Túnel baixo (agachado) ligando mid e second mid. Rota de flanco |
-| Second Mid | Pista paralela entre os apartamentos TR e o mid |
-| Second Mid Door | Porta do T Apps para o second mid |
-| T Ramp | Rampa do TR spawn para o meio. Duelo de AWP clássico |
-| Ledge | Ponto elevado atrás da T ramp, olha o top mid de longe |
-| T Apartments | Prédio ao longo do second mid, por onde o TR sobe para a varanda |
-| Living Room | Sala de cima do T Apps, entre bridge e varanda |
-| Bridge | Ligação interna entre living room e T Apps, de frente para a window |
-| Balcony (TR) | Varanda do T Apps sobre o second mid. Ponto de flash |
-| Back Alley | Último trecho do T Apps em direção às stairs do CT Apps |
+| Meio (Mid) | O meio, entre T ramp e boiler/top mid |
+| Cima do meio (Top Mid) | Ponta CT do corredor do meio, em direção ao arco |
+| Baixo do meio (Lower / Bottom Mid) | Ponta TR do corredor, perto do underpass e da T ramp |
+| Banco (Bench) | Banco na lateral do meio. Referência de lurk |
+| Passagem de baixo (Underpass) | Túnel baixo (agachado) ligando mid e second mid. Rota de flanco |
+| Segundo meio (Second Mid) | Pista paralela entre os apartamentos TR e o mid |
+| Porta do segundo meio (Second Mid Door) | Porta do T Apps para o second mid |
+| Rampa do TR (T Ramp) | Rampa do TR spawn para o meio. Duelo de AWP clássico |
+| Beirada (Ledge) | Ponto elevado atrás da T ramp, olha o top mid de longe |
+| Apê do TR (T Apartments) | Prédio ao longo do second mid, por onde o TR sobe para a varanda |
+| Sala (Living Room) | Sala de cima do T Apps, entre bridge e varanda |
+| Ponte (Bridge) | Ligação interna entre living room e T Apps, de frente para a window |
+| Varanda do TR (Balcony) | Varanda do T Apps sobre o second mid. Ponto de flash |
+| Beco (Back Alley) | Último trecho do T Apps em direção às stairs do CT Apps |
 
 > ⚠️ **Balcony** e **Truck** têm dois significados cada. Balcony pode ser a varanda do TR (second mid) ou a varanda do CT acima do pit. Truck pode ser o do A Short ou um caminhão fora do construction.
 
@@ -154,3 +154,4 @@ A Inferno não tem meio aberto: tem duas artérias estreitas. **Banana** leva ao
 - Nenhuma mudança de geometria da Inferno em 2025–2026 foi confirmada nas fontes lidas.
 - Contagem de callouts diverge: csdb lista 59, totalcsgo lista 61 (com duplicatas de nome).
 - As seções de estratégia do csdb são editoriais, não oficiais. Tratar como ponto de partida.
+- As calls estão em português, do jeito que se fala em pug e campeonato brasileiro. O nome em inglês vem entre parênteses, porque é o que você vê em guia, demo e transmissão. Alguns ficaram em inglês de propósito, como banana, pit, xbox e catwalk: ninguém traduz esses. Nome de lugar varia de grupo para grupo; combine com o seu time antes da partida.

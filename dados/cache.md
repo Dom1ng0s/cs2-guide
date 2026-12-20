@@ -13,95 +13,95 @@ Três pistas paralelas e um meio que liga todas. Do meio, o TR chega no A pela *
 ## Callouts
 
 ### A site
-| Nome | O que é |
+| Como se fala | O que é |
 |---|---|
-| A Site | O bomb A, entre quad, forklift e a entrada do main. Aberto, com caixas fundas |
+| A (A Site) | O bomb A, entre quad, forklift e a entrada do main. Aberto, com caixas fundas |
 | Quad | Pilha de quatro caixas no fundo do A. Cobertura principal e âncora de pós-plant |
-| Forklift | Empilhadeira no A. Cobertura da frente do site ⚠️ (uma fonte a coloca na entrada do main, sob a balcony) |
-| Corner / NBK | Canto entre a porta do squeaky e o quad. Hold de curta distância |
-| Balcony | Plataforma de metal acima do forklift, olhando o site |
-| Electrical Box / E-Box / Elektro | Chão entre truck, highway e o A, do lado CT. A aproximação do CT e o caminho do retake |
-| Truck (CT) | Caminhão entre elektro e os CT halls |
-| Highway | Subida estreita ligando o meio ao A. Rotação do CT e ângulo forte de AWP |
-| Cubby | Nicho abaixo do boost, colado no A main ⚠️ (uma fonte coloca no meio) |
-| A Default | Plant padrão do A, protegido pelas caixas, visível para quem segura do main |
+| Empilhadeira (Forklift) | Empilhadeira no A. Cobertura da frente do site ⚠️ (uma fonte a coloca na entrada do main, sob a balcony) |
+| Esquina (Corner / NBK) | Canto entre a porta do squeaky e o quad. Hold de curta distância |
+| Varanda (Balcony) | Plataforma de metal acima do forklift, olhando o site |
+| Caixa de luz (Electrical Box / E-Box / Elektro) | Chão entre truck, highway e o A, do lado CT. A aproximação do CT e o caminho do retake |
+| Caminhão do CT (Truck) | Caminhão entre elektro e os CT halls |
+| Rodovia (Highway) | Subida estreita ligando o meio ao A. Rotação do CT e ângulo forte de AWP |
+| Nicho (Cubby) | Nicho abaixo do boost, colado no A main ⚠️ (uma fonte coloca no meio) |
+| Plant comum do A (A Default) | Plant padrão do A, protegido pelas caixas, visível para quem segura do main |
 
 ### A main / A long (lado TR)
-| Nome | O que é |
+| Como se fala | O que é |
 |---|---|
-| A Main | A entrada larga do A vinda do lado TR |
-| A Long | Pista até squeaky e A main ⚠️ (csdb: vem do T spawn/garage; skinsmonkey: vem do outside A) |
-| Lockers | Trecho de armários do A main, visível do site. Limpar antes do push |
+| Main do A (A Main) | A entrada larga do A vinda do lado TR |
+| Longo do A (A Long) | Pista até squeaky e A main ⚠️ (csdb: vem do T spawn/garage; skinsmonkey: vem do outside A) |
+| Armários (Lockers) | Trecho de armários do A main, visível do site. Limpar antes do push |
 | Squeaky | Sala com a porta azul que rangue, abrindo no A. A segunda entrada — e o som entrega |
-| A Halls | Corredores do lado TR que alimentam squeaky e A main |
-| A Boost | Posição de boost na boca do A, entre squeaky e A main |
+| Corredores do A (A Halls) | Corredores do lado TR que alimentam squeaky e A main |
+| Boost do A (A Boost) | Posição de boost na boca do A, entre squeaky e A main |
 | Shroud (Boost Boxes) | Caixas de canto entre squeaky e A main ⚠️ (csdb: hold do TR; skinsmonkey: posição de CT). O boost para o shroud por cima da placa do squeaky **foi removido** |
 
 ### Meio
-| Nome | O que é |
+| Como se fala | O que é |
 |---|---|
-| Mid | A pista central ligando garage, connector e highway. O eixo do mapa |
-| Middle | Chão central entre cubby, boost e a subida das A stairs |
-| A Stairs | Escada saindo do meio em direção ao A main |
-| Mid Roof | Telhado entre vents e sandbags, olhando o meio |
+| Meio (Mid) | A pista central ligando garage, connector e highway. O eixo do mapa |
+| Meio (Middle) | Chão central entre cubby, boost e a subida das A stairs |
+| Escada do A (A Stairs) | Escada saindo do meio em direção ao A main |
+| Telhado do meio (Mid Roof) | Telhado entre vents e sandbags, olhando o meio |
 | Boost | Telhado do lado TR só alcançável com boost de companheiro. Ponto famoso de pick sobre o meio |
-| Vents | Sistema de dutos ligando o meio a checkers. A rota de split para o B depois do meio tomado |
-| Sandbags | Pilha de sacos entre connector e mid roof. Cobertura do CT na briga de meio |
-| White Box | Caixa branca do lado da highway. O ponto clássico de AWP do CT |
-| Ledge | Borda elevada ao lado da white box, para off-angle |
-| Ladder | Escada da highway para a balcony |
+| Duto (Vents) | Sistema de dutos ligando o meio a checkers. A rota de split para o B depois do meio tomado |
+| Sacos de areia (Sandbags) | Pilha de sacos entre connector e mid roof. Cobertura do CT na briga de meio |
+| Caixa branca (White Box) | Caixa branca do lado da highway. O ponto clássico de AWP do CT |
+| Beirada (Ledge) | Borda elevada ao lado da white box, para off-angle |
+| Escada de mão (Ladder) | Escada da highway para a balcony |
 
 ### B site
-| Nome | O que é |
+| Como se fala | O que é |
 |---|---|
-| B Site | O bomb B, elevado, com entrada por B main e checkers e heaven olhando de cima |
-| B Default | Plant padrão atrás das caixas da frente, cobrível do B main |
-| New Boxes | Caixas cinzas altas do lado dos B halls ⚠️ (skinsmonkey coloca do lado do B main, acima do pit) |
-| B Ramp | A rampa que sobe para a plataforma do plant |
-| Pit | Depressão ao lado da rampa. Cobertura baixa de âncora e pós-plant |
-| Spray (Back Site) | Área atrás das caixas no fundo do B |
-| Close Left | Canto apertado à esquerda entrando pelo hell. Conferir em todo retake |
-| Back Checkers | Espaço atrás das caixas no fundo do checkers |
+| B (B Site) | O bomb B, elevado, com entrada por B main e checkers e heaven olhando de cima |
+| Plant comum do B (B Default) | Plant padrão atrás das caixas da frente, cobrível do B main |
+| Caixas novas (New Boxes) | Caixas cinzas altas do lado dos B halls ⚠️ (skinsmonkey coloca do lado do B main, acima do pit) |
+| Rampa do B (B Ramp) | A rampa que sobe para a plataforma do plant |
+| Poço (Pit) | Depressão ao lado da rampa. Cobertura baixa de âncora e pós-plant |
+| Fundo do B (Spray) | Área atrás das caixas no fundo do B |
+| Esquerda da entrada (Close Left) | Canto apertado à esquerda entrando pelo hell. Conferir em todo retake |
+| Fundo do xadrez (Back Checkers) | Espaço atrás das caixas no fundo do checkers |
 | Blue | Área sob os rafters, junto à parede azul |
 | Headshot | Ponto do lado hell/heaven com ângulo na altura da cabeça sobre o site |
-| Heaven | Plataforma de madeira acima do B, vinda dos CT halls. O ângulo defensivo mais forte do B |
-| Rafters | Passarela de metal elevada à qual o heaven leva |
+| Céu (Heaven) | Plataforma de madeira acima do B, vinda dos CT halls. O ângulo defensivo mais forte do B |
+| Vigas (Rafters) | Passarela de metal elevada à qual o heaven leva |
 
 ### B main / B halls (lado TR)
-| Nome | O que é |
+| Como se fala | O que é |
 |---|---|
-| B Main | Área entre B halls, checkers e o site. A entrada principal do B |
-| B Halls | Corredor interno entre T spawn, dumpster e B main |
-| Sun Room | Sala com o mural do sol, saindo dos B halls. Janela usada para granada no site (as janelas ao lado viraram vãos abertos) |
+| Main do B (B Main) | Área entre B halls, checkers e o site. A entrada principal do B |
+| Corredores do B (B Halls) | Corredor interno entre T spawn, dumpster e B main |
+| Sala do sol (Sun Room) | Sala com o mural do sol, saindo dos B halls. Janela usada para granada no site (as janelas ao lado viraram vãos abertos) |
 | Toxic | Canto dos barris amarelos no fundo do sun room |
-| Checkers | Sala de piso xadrez ligando vents e B main. O pivô das brigas do lado B |
-| B Main Boxes | Caixas perto da entrada do checkers onde o CT se esconde |
-| Dumpster | Sala ligando garage aos B halls. Elo entre a pista do meio e a do B |
-| Outside B | Chão aberto do lado TR fora do B, no caminho do T spawn para os B halls |
+| Xadrez (Checkers) | Sala de piso xadrez ligando vents e B main. O pivô das brigas do lado B |
+| Caixas do main do B (B Main Boxes) | Caixas perto da entrada do checkers onde o CT se esconde |
+| Lixeira (Dumpster) | Sala ligando garage aos B halls. Elo entre a pista do meio e a do B |
+| Fora do B (Outside B) | Chão aberto do lado TR fora do B, no caminho do T spawn para os B halls |
 
 ### Lado CT
-| Nome | O que é |
+| Como se fala | O que é |
 |---|---|
-| CT Spawn | Spawn CT, atrás dos CT halls e do connector |
-| CT Halls | O grande conector entre truck e hell. A "rodovia" do CT |
+| Base do CT (CT Spawn) | Spawn CT, atrás dos CT halls e do connector |
+| Corredores do CT (CT Halls) | O grande conector entre truck e hell. A "rodovia" do CT |
 | Connector / "Z" | Sala ligando meio, CT halls e spawn. O hub central de rotação |
-| CT Lane | Pista do CT spawn em direção ao connector e à metade B |
-| Back Hall | Corredor atrás do lado CT, fora da vista dos dois sites |
-| Bus Stop | Ponto de ônibus na rua fora do CT spawn. Referência de rotação |
-| Hell | Área no nível do chão abaixo do heaven. A metade de baixo da pinça de retake no B |
-| Tree Room / Tree | Sala com a árvore grande no fundo do hell. Ponto de partida do retake |
-| Wood | Caixas de madeira no hell perto do heaven |
+| Corredor do CT (CT Lane) | Pista do CT spawn em direção ao connector e à metade B |
+| Corredor do fundo (Back Hall) | Corredor atrás do lado CT, fora da vista dos dois sites |
+| Ponto de ônibus (Bus Stop) | Ponto de ônibus na rua fora do CT spawn. Referência de rotação |
+| Inferno (Hell) | Área no nível do chão abaixo do heaven. A metade de baixo da pinça de retake no B |
+| Sala da árvore (Tree Room / Tree) | Sala com a árvore grande no fundo do hell. Ponto de partida do retake |
+| Madeira (Wood) | Caixas de madeira no hell perto do heaven |
 
 ### Lado TR
-| Nome | O que é |
+| Como se fala | O que é |
 |---|---|
-| T Spawn | Spawn TR, com rotas para A long, garage/mid e B halls |
-| T Yard | O pátio saindo do spawn onde as rotas A e B se separam |
-| T Truck | Caminhão entre o T spawn e o A long. Referência e boost |
-| Outside A | Chão aberto do TR fora do A, entre o T truck e a aproximação do A main |
-| Garage | Prédio grande entre o T spawn e o meio. A chave do TR para o meio |
-| Red / T Red | Contêiner vermelho dentro do garage, escalável para ângulos no meio |
-| T Boxes | Grupo de caixas entre o T spawn e os B halls ⚠️ (uma fonte diz que não há caixas de verdade ali) |
+| Base do TR (T Spawn) | Spawn TR, com rotas para A long, garage/mid e B halls |
+| Pátio do TR (T Yard) | O pátio saindo do spawn onde as rotas A e B se separam |
+| Caminhão do TR (T Truck) | Caminhão entre o T spawn e o A long. Referência e boost |
+| Fora do A (Outside A) | Chão aberto do TR fora do A, entre o T truck e a aproximação do A main |
+| Garagem | Prédio grande entre o T spawn e o meio. A chave do TR para o meio |
+| Vermelho (Red / T Red) | Contêiner vermelho dentro do garage, escalável para ângulos no meio |
+| Caixas do TR (T Boxes) | Grupo de caixas entre o T spawn e os B halls ⚠️ (uma fonte diz que não há caixas de verdade ali) |
 
 ## Leia antes da partida
 
@@ -191,3 +191,4 @@ Smoke em white box e connector para atravessar. Use garage e red para olhar o me
 - Contagem de callouts: csdb 67 (43 oficiais + 24 da comunidade); skinsmonkey cobre 50.
 - As divergências marcadas com ⚠️ são reais e numerosas. Como o mapa é novo, as fontes ainda não convergiram. **Recomendação: conferir os callouts marcados dentro do jogo antes de publicar.**
 - Criadores: FMPONE e Volcano (uma fonte acrescenta penE). A Valve comprou os direitos em março de 2026.
+- As calls estão em português, do jeito que se fala em pug e campeonato brasileiro. O nome em inglês vem entre parênteses, porque é o que você vê em guia, demo e transmissão. Alguns ficaram em inglês de propósito, como banana, pit, xbox e catwalk: ninguém traduz esses. Nome de lugar varia de grupo para grupo; combine com o seu time antes da partida.

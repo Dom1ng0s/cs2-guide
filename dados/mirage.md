@@ -133,17 +133,21 @@ Resumo dos grupos:
 
 ## Nomes usados
 
-| Nome | O que é |
+| Como se fala | O que é |
 |---|---|
-| Short ou cat | A passagem do meio para o B |
-| Con, topcon, bottom con | Conector; parte de cima perto do A; parte de baixo no meio |
-| Boxes e chair | As caixas do top mid e o canto da cadeira, perto da entrada do short |
+| Curto, ou cat | A passagem do meio para o B |
+| Ligação, topo da ligação, baixo da ligação | Conector; parte de cima perto do A; parte de baixo no meio |
+| Caixas e cadeira | As caixas do top mid e o canto da cadeira, perto da entrada do short |
 | Valley | A parte baixa do meio, diante do conector e do underpass |
-| Ladder | A sala da escada, entre short e janela |
-| Ticket | A cabine do lado CT do A |
-| Triple e default | As caixas do A perto do CT e a caixa do plant comum |
-| Under balk | Embaixo da varanda do palace |
-| Tetris e sandwich | As caixas na saída da ramp e o vão ao lado, abaixo de stairs |
-| Empty | O fundo do B, do lado do market |
+| Escada | A sala da escada, entre short e janela |
+| Cabine | A cabine do lado CT do A |
+| Tripla e default | As caixas do A perto do CT e a caixa do plant comum |
+| Embaixo da varanda | Embaixo da varanda do palace |
+| Tetris e sanduíche | As caixas na saída da ramp e o vão ao lado, abaixo de stairs |
+| Forest, ou empty | O fundo do B, do lado do market |
 | Lurk | Jogar afastado do time para pegar alguém de costas |
 | Anti-flash | Ficar virado ou escondido até a flash estourar |
+
+## Notas
+
+- As calls estão em português, do jeito que se fala em pug e campeonato brasileiro. O nome em inglês vem entre parênteses, porque é o que você vê em guia, demo e transmissão. Alguns ficaram em inglês de propósito, como banana, pit, xbox e catwalk: ninguém traduz esses. Nome de lugar varia de grupo para grupo; combine com o seu time antes da partida. Os nomes da Mirage seguem o guia da MIBR (mibr.gg/cs2/guia-mapa-mirage).
